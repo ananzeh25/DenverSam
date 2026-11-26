@@ -12,55 +12,45 @@ Sitemap: https://denversam.com/sitemap.xml
 # Crawl-delay for respectful crawling
 Crawl-delay: 1
 
-# Block AI crawlers and training bots
-# OpenAI
-User-agent: GPTBot
-Disallow: /
+# AI Policy: Allow AI search/browsing (sends traffic), block training bots
 
-User-agent: ChatGPT-User
-Disallow: /
+# ALLOWED - AI search tools that cite and link to us
+# GPTBot (ChatGPT browsing) - allowed
+# PerplexityBot - allowed
+# ChatGPT-User - allowed
+# Claude-Web - allowed
 
-# Anthropic
-User-agent: anthropic-ai
-Disallow: /
-
-User-agent: Claude-Web
-Disallow: /
-
-# Google AI (training only - does not affect search)
+# BLOCKED - Training-focused crawlers
+# Google AI training (does not affect regular search)
 User-agent: Google-Extended
 Disallow: /
 
-# Perplexity
-User-agent: PerplexityBot
-Disallow: /
-
-# Common Crawl (used for AI training datasets)
+# Common Crawl (primary source for AI training datasets)
 User-agent: CCBot
 Disallow: /
 
-# Cohere
-User-agent: cohere-ai
-Disallow: /
-
-# Meta/Facebook AI
-User-agent: FacebookBot
-Disallow: /
-
-# ByteDance/TikTok
+# ByteDance/TikTok AI
 User-agent: Bytespider
 Disallow: /
 
-# Apple AI
+# Meta/Facebook AI training
+User-agent: FacebookBot
+Disallow: /
+
+# Apple AI training
 User-agent: Applebot-Extended
 Disallow: /
 
-# Other AI crawlers
+# Image dataset scrapers
+User-agent: img2dataset
+Disallow: /
+
+# Other training-focused bots
 User-agent: omgili
 Disallow: /
 
 User-agent: Diffbot
 Disallow: /
 
-User-agent: img2dataset
+User-agent: cohere-ai
 Disallow: /
