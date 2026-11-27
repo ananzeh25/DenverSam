@@ -337,10 +337,8 @@ select:focus {
 }
 
 .hero-weather .weather-widget {
-    background: rgba(255, 255, 255, 0.1);
-    border-radius: 16px;
-    padding: 30px;
-    backdrop-filter: blur(10px);
+    background: transparent;
+    padding: 0;
 }
 
 .hero-weather .weather-city {
@@ -372,8 +370,8 @@ select:focus {
 }
 
 .hero-weather .forecast-day {
-    background: rgba(255, 255, 255, 0.1);
-    border-color: rgba(255, 255, 255, 0.2);
+    background: rgba(255, 255, 255, 0.08);
+    border: none;
 }
 
 .hero-weather .forecast-day-name {
