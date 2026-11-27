@@ -318,6 +318,76 @@ select:focus {
     margin-bottom: 0;
 }
 
+/* Hero Weather Section */
+.hero-weather {
+    padding-bottom: 60px;
+}
+
+.hero-weather .hero-container {
+    max-width: 900px;
+}
+
+.hero-weather .hero-title {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.hero-weather .hero-subtitle {
+    margin-bottom: 30px;
+}
+
+.hero-weather .weather-widget {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    padding: 30px;
+    backdrop-filter: blur(10px);
+}
+
+.hero-weather .weather-city {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.hero-weather .weather-temp {
+    color: #fff;
+}
+
+.hero-weather .weather-desc {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.hero-weather .weather-details {
+    border-top-color: rgba(255, 255, 255, 0.2);
+}
+
+.hero-weather .weather-detail-label {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.hero-weather .weather-detail-value {
+    color: #fff;
+}
+
+.hero-weather .weather-forecast {
+    border-top-color: rgba(255, 255, 255, 0.2);
+}
+
+.hero-weather .forecast-day {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: rgba(255, 255, 255, 0.2);
+}
+
+.hero-weather .forecast-day-name {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.hero-weather .forecast-temp {
+    color: #fff;
+}
+
+.hero-weather .weather-loading {
+    color: rgba(255, 255, 255, 0.7);
+}
+
 /* Weather Section */
 .weather-section {
     padding: 60px 20px;
