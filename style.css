@@ -358,6 +358,37 @@ select:focus {
     margin: 0 auto;
 }
 
+/* Article images - full width on mobile, contained on desktop */
+.article-content figure,
+.article-text figure,
+figure.article-image {
+    margin: 30px 0;
+}
+
+.article-content figure img,
+.article-text figure img,
+figure.article-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+
+@media (max-width: 768px) {
+    .article-content figure,
+    .article-text figure,
+    figure.article-image {
+        margin-left: -20px;
+        margin-right: -20px;
+        width: calc(100% + 40px);
+    }
+
+    .article-content figure img,
+    .article-text figure img,
+    figure.article-image img {
+        border-radius: 0;
+    }
+}
+
 .article-text p {
     font-size: 1.1rem;
     line-height: 1.8;
