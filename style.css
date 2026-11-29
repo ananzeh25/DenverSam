@@ -258,10 +258,23 @@ select:focus {
     padding: 40px 20px;
 }
 
+.featured-articles-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+    .featured-articles-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
 .featured-article-card {
     display: block;
-    max-width: 800px;
-    margin: 0 auto;
+    max-width: 100%;
     text-decoration: none;
     color: inherit;
     background: #fff;
