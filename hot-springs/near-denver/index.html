@@ -41,6 +41,13 @@
         .info-card-row a:hover { text-decoration: underline; }
         .directions-btn { display: inline-flex; align-items: center; gap: 8px; background: #0369a1; color: #fff !important; padding: 12px 24px; border-radius: 8px; text-decoration: none; font-weight: 600; margin-top: 8px; transition: background 0.2s; }
         .directions-btn:hover { background: #0c4a6e; color: #fff !important; }
+        .quick-picks { max-width: 800px; margin: 30px auto; padding: 0 20px; }
+        .quick-picks-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; }
+        .quick-pick { background: #f0f9ff; border: 2px solid #bae6fd; border-radius: 10px; padding: 16px; text-decoration: none; color: inherit; transition: all 0.2s; text-align: center; }
+        .quick-pick:hover { border-color: #0369a1; background: #e0f2fe; }
+        .quick-pick-icon { font-size: 1.3rem; margin-bottom: 6px; }
+        .quick-pick-label { font-size: 0.75rem; color: #6b7280; margin-bottom: 2px; text-transform: uppercase; letter-spacing: 0.05em; }
+        .quick-pick-name { font-size: 0.95rem; font-weight: 600; color: #111827; }
         .related-springs { background: #f0f9ff; padding: 24px; border-radius: 12px; margin: 40px 0; }
         .related-springs h3 { margin: 0 0 16px 0; color: #0c4a6e; }
         .related-springs ul { margin: 0; padding-left: 20px; }
@@ -98,6 +105,31 @@
 
                     <p>Eight hot springs, ranked by drive time. Some are 45 minutes away. Others are worth a weekend trip. All of them deliver that steam-rising, mountain-view soak Colorado is known for.</p>
 
+<div class="quick-picks">
+    <div class="quick-picks-grid">
+        <a href="#2-indian-hot-springs" class="quick-pick">
+            <div class="quick-pick-icon">⏱️</div>
+            <div class="quick-pick-label">Quick Escape</div>
+            <div class="quick-pick-name">Indian Hot Springs</div>
+        </a>
+        <a href="#4-mount-princeton" class="quick-pick">
+            <div class="quick-pick-icon">👨‍👩‍👧</div>
+            <div class="quick-pick-label">Best for Families</div>
+            <div class="quick-pick-name">Mount Princeton</div>
+        </a>
+        <a href="#6-strawberry-park" class="quick-pick">
+            <div class="quick-pick-icon">💑</div>
+            <div class="quick-pick-label">Best for Couples</div>
+            <div class="quick-pick-name">Strawberry Park</div>
+        </a>
+        <a href="#6-strawberry-park" class="quick-pick">
+            <div class="quick-pick-icon">💰</div>
+            <div class="quick-pick-label">Best Value</div>
+            <div class="quick-pick-name">Strawberry Park</div>
+        </a>
+    </div>
+</div>
+
                     <figure class="article-image"><img src="/media/uploads/hot-spring-pool-picture.jpg" alt="Natural hot spring pool in the Colorado mountains near Denver" /></figure>
 
                     <h3>1. Eldorado Springs Pool (30 miles)</h3>
@@ -133,7 +165,7 @@
                         <blockquote class="instagram-media" style="width:100%; max-width:100%;" data-instgrm-permalink="https://www.instagram.com/p/C_lkKbKPbyY/?utm_source=ig_web_copy_link" data-instgrm-version="14"></blockquote>
                     </div>
 
-                    <h3>2. Indian Hot Springs (35 miles) - The Go-To Spot</h3>
+                    <h3 id="2-indian-hot-springs">2. Indian Hot Springs (35 miles) - The Go-To Spot</h3>
 
                     <div class="info-card">
                         <input type="checkbox" id="toggle-2" />
@@ -201,7 +233,7 @@
                         <blockquote class="instagram-media" style="width:100%; max-width:100%;" data-instgrm-permalink="https://www.instagram.com/p/C4BcnE8LkD_/?utm_source=ig_web_copy_link" data-instgrm-version="14"></blockquote>
                     </div>
 
-                    <h3>4. Mount Princeton Hot Springs (135 miles)</h3>
+                    <h3 id="4-mount-princeton">4. Mount Princeton Hot Springs (135 miles)</h3>
 
                     <div class="info-card">
                         <input type="checkbox" id="toggle-4" />
@@ -268,7 +300,7 @@
                         <blockquote class="instagram-media" style="width:100%; max-width:100%;" data-instgrm-permalink="https://www.instagram.com/p/DE0VqUnTCOf/?utm_source=ig_web_copy_link" data-instgrm-version="14"></blockquote>
                     </div>
 
-                    <h3>6. Strawberry Park Hot Springs (157 miles)</h3>
+                    <h3 id="6-strawberry-park">6. Strawberry Park Hot Springs (157 miles)</h3>
 
                     <div class="info-card">
                         <input type="checkbox" id="toggle-6" />
