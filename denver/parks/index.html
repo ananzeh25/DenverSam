@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Denver's best parks - where locals actually go. Quick picks for running, sunsets, families, and downtown escapes.">
+    <meta name="description" content="Denver's best parks - where locals actually go. Washington Park for running, Sloan's Lake for sunsets, City Park for families. Complete guide with hours, parking, and insider tips.">
     <link rel="icon" type="image/svg+xml" href="/favicon.svg">
     <link rel="icon" type="image/x-icon" href="/favicon.ico">
     <link rel="canonical" href="https://denversam.com/denver/parks/">
@@ -18,155 +18,33 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
     <style>
-        .parks-hero {
-            background: linear-gradient(135deg, #065f46 0%, #047857 50%, #10b981 100%);
-            padding: 80px 20px;
-            text-align: center;
-        }
-        .parks-hero h1 {
-            color: white;
-            font-size: 2.8rem;
-            font-weight: 700;
-            margin: 0 0 12px;
-        }
-        .parks-hero p {
-            color: rgba(255,255,255,0.9);
-            font-size: 1.2rem;
-            margin: 0;
-        }
-        @media (max-width: 600px) {
-            .parks-hero h1 { font-size: 2rem; }
-            .parks-hero p { font-size: 1rem; }
-        }
+        .info-card { margin: 20px 0; background: #fff; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); overflow: hidden; }
+        .info-card input[type="checkbox"] { display: none; }
+        .info-card-header { display: flex; justify-content: space-between; align-items: center; padding: 16px 20px; background: #f0fdf4; cursor: pointer; transition: background 0.2s; }
+        .info-card-header:hover { background: #dcfce7; }
+        .info-card-summary { flex: 1; }
+        .info-card-location { font-weight: 600; color: #1e293b; margin-bottom: 4px; display: flex; align-items: center; gap: 8px; }
+        .info-card-quick { font-size: 14px; color: #64748b; display: flex; gap: 16px; flex-wrap: wrap; }
+        .info-card-quick span { display: flex; align-items: center; gap: 4px; }
+        .info-card-arrow { font-size: 20px; color: #94a3b8; transition: transform 0.3s; }
+        .info-card input[type="checkbox"]:checked ~ .info-card-header .info-card-arrow { transform: rotate(180deg); }
+        .info-card-details { display: none; padding: 20px; border-top: 1px solid #e2e8f0; }
+        .info-card input[type="checkbox"]:checked ~ .info-card-details { display: block; }
+        .info-card-row { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 12px; font-size: 15px; }
+        .info-card-row:last-child { margin-bottom: 0; }
+        .info-card-icon { width: 20px; text-align: center; flex-shrink: 0; }
+        .info-card-row a { color: #16a34a; text-decoration: none; }
+        .info-card-row a:hover { text-decoration: underline; }
+        .directions-btn { display: inline-flex; align-items: center; gap: 8px; background: #16a34a; color: #fff !important; padding: 12px 24px; border-radius: 8px; text-decoration: none; font-weight: 600; margin-top: 8px; transition: background 0.2s; }
+        .directions-btn:hover { background: #15803d; color: #fff !important; }
 
-        .parks-intro {
-            max-width: 700px;
-            margin: 0 auto;
-            padding: 40px 20px 20px;
-            text-align: center;
-            font-size: 1.1rem;
-            color: #374151;
-        }
-
-        .quick-picks {
-            max-width: 900px;
-            margin: 0 auto 40px;
-            padding: 0 20px;
-        }
-        .quick-picks h2 {
-            font-size: 1.1rem;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            color: #6b7280;
-            margin: 0 0 20px;
-            text-align: center;
-        }
-        .quick-picks-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-            gap: 16px;
-        }
-        .quick-pick {
-            background: #f9fafb;
-            border: 2px solid #e5e7eb;
-            border-radius: 12px;
-            padding: 20px;
-            text-decoration: none;
-            color: inherit;
-            transition: all 0.2s;
-        }
-        .quick-pick:hover {
-            border-color: #10b981;
-            background: #ecfdf5;
-            transform: translateY(-2px);
-        }
-        .quick-pick-icon {
-            font-size: 1.5rem;
-            margin-bottom: 8px;
-        }
-        .quick-pick-label {
-            font-size: 0.85rem;
-            color: #6b7280;
-            margin-bottom: 4px;
-        }
-        .quick-pick-name {
-            font-size: 1.1rem;
-            font-weight: 600;
-            color: #111827;
-        }
-
-        .parks-section {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 40px 20px 60px;
-        }
-        .parks-section h2 {
-            font-size: 1.5rem;
-            color: #111827;
-            margin: 0 0 24px;
-            text-align: center;
-        }
-        .parks-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 24px;
-        }
-        .park-card {
-            background: white;
-            border-radius: 16px;
-            overflow: hidden;
-            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
-            border: 1px solid #e5e7eb;
-            text-decoration: none;
-            color: inherit;
-            transition: all 0.2s;
-        }
-        .park-card:hover {
-            box-shadow: 0 8px 25px rgba(0,0,0,0.12);
-            transform: translateY(-3px);
-        }
-        .park-card-image {
-            height: 180px;
-            background: linear-gradient(135deg, #d1fae5 0%, #a7f3d0 100%);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 3rem;
-        }
-        .park-card-content {
-            padding: 20px;
-        }
-        .park-card-name {
-            font-size: 1.25rem;
-            font-weight: 600;
-            color: #111827;
-            margin: 0 0 4px;
-        }
-        .park-card-tagline {
-            font-size: 0.9rem;
-            color: #10b981;
-            font-weight: 500;
-            margin: 0 0 12px;
-        }
-        .park-card-desc {
-            font-size: 0.95rem;
-            color: #4b5563;
-            margin: 0 0 16px;
-            line-height: 1.5;
-        }
-        .park-card-tags {
-            display: flex;
-            gap: 8px;
-            flex-wrap: wrap;
-        }
-        .park-tag {
-            background: #f3f4f6;
-            color: #374151;
-            padding: 4px 10px;
-            border-radius: 6px;
-            font-size: 0.8rem;
-            font-weight: 500;
-        }
+        .quick-picks { max-width: 800px; margin: 30px auto; padding: 0 20px; }
+        .quick-picks-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; }
+        .quick-pick { background: #f0fdf4; border: 2px solid #bbf7d0; border-radius: 10px; padding: 16px; text-decoration: none; color: inherit; transition: all 0.2s; text-align: center; }
+        .quick-pick:hover { border-color: #16a34a; background: #dcfce7; }
+        .quick-pick-icon { font-size: 1.3rem; margin-bottom: 6px; }
+        .quick-pick-label { font-size: 0.75rem; color: #6b7280; margin-bottom: 2px; text-transform: uppercase; letter-spacing: 0.05em; }
+        .quick-pick-name { font-size: 0.95rem; font-weight: 600; color: #111827; }
     </style>
 </head>
 <body>
@@ -204,183 +82,366 @@
     </header>
 
     <main class="site-main" id="main-content" role="main">
-        <section class="parks-hero">
-            <h1>Denver's Best Parks</h1>
-            <p>Where locals actually go</p>
+        <section class="hero-section" style="padding: 60px 20px;">
+            <div class="hero-container">
+                <h1 class="hero-title">Denver's Best Parks</h1>
+            </div>
         </section>
 
-        <p class="parks-intro">300 days of sunshine. Lakes, trails, mountain views. These are the parks Denver locals keep coming back to.</p>
+        <section class="content-section">
+            <div class="article-content">
+                <div class="article-text">
 
-        <div class="quick-picks">
-            <h2>Quick Picks</h2>
-            <div class="quick-picks-grid">
-                <a href="/denver/parks/washington-park/" class="quick-pick">
-                    <div class="quick-pick-icon">🏃</div>
-                    <div class="quick-pick-label">Best Running Loop</div>
-                    <div class="quick-pick-name">Washington Park</div>
-                </a>
-                <a href="/denver/parks/sloan-lake-park/" class="quick-pick">
-                    <div class="quick-pick-icon">🌅</div>
-                    <div class="quick-pick-label">Best Sunset</div>
-                    <div class="quick-pick-name">Sloan's Lake</div>
-                </a>
-                <a href="/denver/parks/city-park/" class="quick-pick">
-                    <div class="quick-pick-icon">👨‍👩‍👧</div>
-                    <div class="quick-pick-label">Best for Families</div>
-                    <div class="quick-pick-name">City Park</div>
-                </a>
-                <a href="/denver/parks/commons-park/" class="quick-pick">
-                    <div class="quick-pick-icon">🏙️</div>
-                    <div class="quick-pick-label">Downtown Escape</div>
-                    <div class="quick-pick-name">Commons Park</div>
-                </a>
+<p>300 days of sunshine. Lakes, trails, mountain views. These are the parks Denver locals keep coming back to.</p>
+
+<div class="quick-picks">
+    <div class="quick-picks-grid">
+        <a href="#washington-park" class="quick-pick">
+            <div class="quick-pick-icon">🏃</div>
+            <div class="quick-pick-label">Best Running</div>
+            <div class="quick-pick-name">Washington Park</div>
+        </a>
+        <a href="#sloans-lake" class="quick-pick">
+            <div class="quick-pick-icon">🌅</div>
+            <div class="quick-pick-label">Best Sunset</div>
+            <div class="quick-pick-name">Sloan's Lake</div>
+        </a>
+        <a href="#city-park" class="quick-pick">
+            <div class="quick-pick-icon">👨‍👩‍👧</div>
+            <div class="quick-pick-label">Best for Families</div>
+            <div class="quick-pick-name">City Park</div>
+        </a>
+        <a href="#commons-park" class="quick-pick">
+            <div class="quick-pick-icon">🏙️</div>
+            <div class="quick-pick-label">Downtown</div>
+            <div class="quick-pick-name">Commons Park</div>
+        </a>
+    </div>
+</div>
+
+<!-- IMAGE PLACEHOLDER: Parks overview/collage -->
+
+<h3 id="washington-park">1. Washington Park</h3>
+
+<div class="info-card">
+    <input type="checkbox" id="toggle-1" />
+    <label for="toggle-1" class="info-card-header">
+        <div class="info-card-summary">
+            <div class="info-card-location">📍 E Louisiana Ave & S Franklin St</div>
+            <div class="info-card-quick">
+                <span>🌳 165 acres</span>
+                <span>🏃 2.6mi loop</span>
+                <span>🚗 Free parking</span>
             </div>
         </div>
+        <span class="info-card-arrow">▼</span>
+    </label>
+    <div class="info-card-details">
+        <div class="info-card-row"><span class="info-card-icon">🕐</span> Open 5am - 11pm daily</div>
+        <div class="info-card-row"><span class="info-card-icon">🅿️</span> Street parking + lots on Downing & Franklin</div>
+        <div class="info-card-row"><span class="info-card-icon">✨</span> Two lakes, flower gardens, tennis, volleyball, rec center</div>
+        <a href="https://maps.app.goo.gl/washingtonparkdenver" target="_blank" rel="noopener" class="directions-btn">📍 Get Directions</a>
+    </div>
+</div>
 
-        <section class="parks-section">
-            <h2>All Parks</h2>
-            <div class="parks-grid">
+<p>Denver's most popular park. The 2.6-mile loop around the perimeter is packed with runners, bikers, and dog walkers from dawn until dark. Two lakes, flower gardens that peak in summer, and grass fields big enough for any pickup game.</p>
 
-                <a href="/denver/parks/washington-park/" class="park-card">
-                    <div class="park-card-image">🌳</div>
-                    <div class="park-card-content">
-                        <h3 class="park-card-name">Washington Park</h3>
-                        <p class="park-card-tagline">Denver's Favorite</p>
-                        <p class="park-card-desc">165 acres with two lakes, flower gardens, and the city's most popular 2.6-mile running loop.</p>
-                        <div class="park-card-tags">
-                            <span class="park-tag">Running</span>
-                            <span class="park-tag">Lakes</span>
-                            <span class="park-tag">Gardens</span>
-                        </div>
-                    </div>
-                </a>
+<p>The neighborhood surrounding "Wash Park" is one of the most desirable in Denver. After a morning run, grab brunch on South Gaylord Street or coffee at any of the shops along the park's east side.</p>
 
-                <a href="/denver/parks/city-park/" class="park-card">
-                    <div class="park-card-image">🦁</div>
-                    <div class="park-card-content">
-                        <h3 class="park-card-name">City Park</h3>
-                        <p class="park-card-tagline">Denver's Largest</p>
-                        <p class="park-card-desc">330 acres with the zoo, natural history museum, and the iconic skyline-meets-mountains view.</p>
-                        <div class="park-card-tags">
-                            <span class="park-tag">Zoo</span>
-                            <span class="park-tag">Museum</span>
-                            <span class="park-tag">Views</span>
-                        </div>
-                    </div>
-                </a>
+<p><strong>Best time:</strong> Early morning or golden hour. Avoid the loop at lunch on weekdays - it's packed with office runners.</p>
 
-                <a href="/denver/parks/sloan-lake-park/" class="park-card">
-                    <div class="park-card-image">🚣</div>
-                    <div class="park-card-content">
-                        <h3 class="park-card-name">Sloan's Lake</h3>
-                        <p class="park-card-tagline">Sunsets & Water</p>
-                        <p class="park-card-desc">Denver's largest lake. 2.6-mile loop trail, paddleboarding, kayaking, and the best sunset in the city.</p>
-                        <div class="park-card-tags">
-                            <span class="park-tag">Lake</span>
-                            <span class="park-tag">Paddleboard</span>
-                            <span class="park-tag">Sunset</span>
-                        </div>
-                    </div>
-                </a>
+<!-- IMAGE PLACEHOLDER: Washington Park loop or flower gardens -->
 
-                <a href="/denver/parks/cheesman-park/" class="park-card">
-                    <div class="park-card-image">🏛️</div>
-                    <div class="park-card-content">
-                        <h3 class="park-card-name">Cheesman Park</h3>
-                        <p class="park-card-tagline">Historic & Scenic</p>
-                        <p class="park-card-desc">80 acres of rolling hills, a neoclassical pavilion, and mountain views. Next to Botanic Gardens.</p>
-                        <div class="park-card-tags">
-                            <span class="park-tag">Historic</span>
-                            <span class="park-tag">Views</span>
-                            <span class="park-tag">Pavilion</span>
-                        </div>
-                    </div>
-                </a>
+<h3 id="city-park">2. City Park</h3>
 
-                <a href="/denver/parks/commons-park/" class="park-card">
-                    <div class="park-card-image">🌆</div>
-                    <div class="park-card-content">
-                        <h3 class="park-card-name">Commons Park</h3>
-                        <p class="park-card-tagline">Downtown Riverside</p>
-                        <p class="park-card-desc">Riverside park near Union Station. Skyline views, trail connections, perfect for lunch breaks.</p>
-                        <div class="park-card-tags">
-                            <span class="park-tag">Downtown</span>
-                            <span class="park-tag">Riverside</span>
-                            <span class="park-tag">Trails</span>
-                        </div>
-                    </div>
-                </a>
+<div class="info-card">
+    <input type="checkbox" id="toggle-2" />
+    <label for="toggle-2" class="info-card-header">
+        <div class="info-card-summary">
+            <div class="info-card-location">📍 E 17th Ave & Colorado Blvd</div>
+            <div class="info-card-quick">
+                <span>🌳 330 acres</span>
+                <span>🦁 Denver Zoo</span>
+                <span>🏛️ Nature Museum</span>
+            </div>
+        </div>
+        <span class="info-card-arrow">▼</span>
+    </label>
+    <div class="info-card-details">
+        <div class="info-card-row"><span class="info-card-icon">🕐</span> Open 5am - 11pm daily</div>
+        <div class="info-card-row"><span class="info-card-icon">🅿️</span> Free lots throughout park, fills early on zoo days</div>
+        <div class="info-card-row"><span class="info-card-icon">✨</span> Zoo, Museum of Nature & Science, Ferril Lake, golf course, playgrounds</div>
+        <a href="https://maps.app.goo.gl/cityparkdenver" target="_blank" rel="noopener" class="directions-btn">📍 Get Directions</a>
+    </div>
+</div>
 
-                <a href="/denver/parks/confluence-park/" class="park-card">
-                    <div class="park-card-image">🛶</div>
-                    <div class="park-card-content">
-                        <h3 class="park-card-name">Confluence Park</h3>
-                        <p class="park-card-tagline">Where Rivers Meet</p>
-                        <p class="park-card-desc">Cherry Creek meets the Platte. Whitewater park for kayakers, major trail hub, historic site.</p>
-                        <div class="park-card-tags">
-                            <span class="park-tag">Kayaking</span>
-                            <span class="park-tag">Trail Hub</span>
-                            <span class="park-tag">Historic</span>
-                        </div>
-                    </div>
-                </a>
+<p>Denver's largest park and home to two of its biggest attractions: the Denver Zoo and the Museum of Nature & Science. But the park itself is worth the visit even without buying a ticket to either.</p>
 
-                <a href="/denver/parks/ruby-hill-park/" class="park-card">
-                    <div class="park-card-image">🛷</div>
-                    <div class="park-card-content">
-                        <h3 class="park-card-name">Ruby Hill Park</h3>
-                        <p class="park-card-tagline">Sledding & Biking</p>
-                        <p class="park-card-desc">Denver's best sledding hill in winter. Mountain bike park year-round. Great city views.</p>
-                        <div class="park-card-tags">
-                            <span class="park-tag">Sledding</span>
-                            <span class="park-tag">MTB</span>
-                            <span class="park-tag">Views</span>
-                        </div>
-                    </div>
-                </a>
+<p>The view from the pavilion looking west across Ferril Lake toward downtown and the mountains is the iconic Denver postcard shot. City Park Jazz on Sundays in summer draws thousands for free concerts.</p>
 
-                <a href="/denver/parks/civic-center-park/" class="park-card">
-                    <div class="park-card-image">🎪</div>
-                    <div class="park-card-content">
-                        <h3 class="park-card-name">Civic Center Park</h3>
-                        <p class="park-card-tagline">Heart of Denver</p>
-                        <p class="park-card-desc">12 acres between Capitol and City Hall. Festivals, food trucks, Greek amphitheater.</p>
-                        <div class="park-card-tags">
-                            <span class="park-tag">Festivals</span>
-                            <span class="park-tag">Food Trucks</span>
-                            <span class="park-tag">Central</span>
-                        </div>
-                    </div>
-                </a>
+<p><strong>Best time:</strong> Sunday afternoons for the vibe. Weekday mornings if you want the lake view without crowds.</p>
 
-                <a href="/denver/parks/governors-park/" class="park-card">
-                    <div class="park-card-image">🌲</div>
-                    <div class="park-card-content">
-                        <h3 class="park-card-name">Governor's Park</h3>
-                        <p class="park-card-tagline">Quiet Escape</p>
-                        <p class="park-card-desc">12-acre neighborhood park in Capitol Hill. Shaded paths, tennis courts, peaceful alternative.</p>
-                        <div class="park-card-tags">
-                            <span class="park-tag">Quiet</span>
-                            <span class="park-tag">Tennis</span>
-                            <span class="park-tag">Shaded</span>
-                        </div>
-                    </div>
-                </a>
+<!-- IMAGE PLACEHOLDER: City Park lake with skyline view -->
 
-                <a href="/denver/parks/alamo-placita-park/" class="park-card">
-                    <div class="park-card-image">🏡</div>
-                    <div class="park-card-content">
-                        <h3 class="park-card-name">Alamo Placita Park</h3>
-                        <p class="park-card-tagline">Neighborhood Gem</p>
-                        <p class="park-card-desc">Small historic park in Speer. Community gardens, playground, neighborhood gatherings.</p>
-                        <div class="park-card-tags">
-                            <span class="park-tag">Community</span>
-                            <span class="park-tag">Gardens</span>
-                            <span class="park-tag">Playground</span>
-                        </div>
-                    </div>
-                </a>
+<h3 id="sloans-lake">3. Sloan's Lake</h3>
 
+<div class="info-card">
+    <input type="checkbox" id="toggle-3" />
+    <label for="toggle-3" class="info-card-header">
+        <div class="info-card-summary">
+            <div class="info-card-location">📍 W 17th Ave & Sheridan Blvd</div>
+            <div class="info-card-quick">
+                <span>🌊 177 acres</span>
+                <span>🚣 Paddleboarding</span>
+                <span>🌅 Best sunset</span>
+            </div>
+        </div>
+        <span class="info-card-arrow">▼</span>
+    </label>
+    <div class="info-card-details">
+        <div class="info-card-row"><span class="info-card-icon">🕐</span> Open 5am - 11pm daily</div>
+        <div class="info-card-row"><span class="info-card-icon">🅿️</span> Limited street parking - arrive early on weekends</div>
+        <div class="info-card-row"><span class="info-card-icon">✨</span> Denver's largest lake, 2.6mi trail, kayak/SUP rentals, boathouse</div>
+        <a href="https://maps.app.goo.gl/sloanslakedenver" target="_blank" rel="noopener" class="directions-btn">📍 Get Directions</a>
+    </div>
+</div>
+
+<p>Denver's best sunset spot. The 2.6-mile loop around the lake faces directly west toward the mountains, and on clear evenings the sky turns orange and pink behind the Front Range.</p>
+
+<p>In summer, the lake is dotted with paddleboarders and kayakers (rentals available at the boathouse). The surrounding neighborhood has transformed into one of Denver's hottest food scenes - Vietnamese, Thai, craft breweries, all within walking distance.</p>
+
+<p><strong>Best time:</strong> 30 minutes before sunset. Bring a blanket, pick a spot on the east shore, and watch the show.</p>
+
+<!-- IMAGE PLACEHOLDER: Sloan's Lake sunset with mountains -->
+
+<h3 id="cheesman-park">4. Cheesman Park</h3>
+
+<div class="info-card">
+    <input type="checkbox" id="toggle-4" />
+    <label for="toggle-4" class="info-card-header">
+        <div class="info-card-summary">
+            <div class="info-card-location">📍 E 8th Ave & Franklin St</div>
+            <div class="info-card-quick">
+                <span>🌳 80 acres</span>
+                <span>🏛️ Historic pavilion</span>
+                <span>⛰️ Mountain views</span>
+            </div>
+        </div>
+        <span class="info-card-arrow">▼</span>
+    </label>
+    <div class="info-card-details">
+        <div class="info-card-row"><span class="info-card-icon">🕐</span> Open 5am - 11pm daily</div>
+        <div class="info-card-row"><span class="info-card-icon">🅿️</span> Street parking only - easier midweek</div>
+        <div class="info-card-row"><span class="info-card-icon">✨</span> Neoclassical pavilion, Botanic Gardens adjacent, rolling lawns</div>
+        <a href="https://maps.app.goo.gl/cheesmanparkdenver" target="_blank" rel="noopener" class="directions-btn">📍 Get Directions</a>
+    </div>
+</div>
+
+<p>An 80-acre hilltop park with one of Denver's most beautiful views. The neoclassical Cheesman Pavilion frames the mountains perfectly - it's a popular spot for photos and picnics.</p>
+
+<p>The Denver Botanic Gardens sits adjacent to the south edge. Walk the park, then pay for entry to the gardens, or just enjoy the free views from Cheesman's rolling lawns.</p>
+
+<p><strong>Best time:</strong> Late afternoon when the light hits the pavilion. Weekend mornings have yoga groups scattered across the grass.</p>
+
+<!-- IMAGE PLACEHOLDER: Cheesman Pavilion -->
+
+<h3 id="commons-park">5. Commons Park</h3>
+
+<div class="info-card">
+    <input type="checkbox" id="toggle-5" />
+    <label for="toggle-5" class="info-card-header">
+        <div class="info-card-summary">
+            <div class="info-card-location">📍 15th St & Little Raven St</div>
+            <div class="info-card-quick">
+                <span>🏙️ Downtown</span>
+                <span>🚴 Trail hub</span>
+                <span>🌆 Skyline views</span>
+            </div>
+        </div>
+        <span class="info-card-arrow">▼</span>
+    </label>
+    <div class="info-card-details">
+        <div class="info-card-row"><span class="info-card-icon">🕐</span> Open 5am - 11pm daily</div>
+        <div class="info-card-row"><span class="info-card-icon">🅿️</span> Street parking or Union Station garage nearby</div>
+        <div class="info-card-row"><span class="info-card-icon">✨</span> South Platte River access, Cherry Creek Trail connection, skate park</div>
+        <a href="https://maps.app.goo.gl/commonsparkdenver" target="_blank" rel="noopener" class="directions-btn">📍 Get Directions</a>
+    </div>
+</div>
+
+<p>The downtown park. Steps from Union Station and the heart of LoDo, Commons Park gives office workers and tourists a place to stretch out along the South Platte River.</p>
+
+<p>It's also a major trail hub - the Cherry Creek Trail and South Platte Trail both pass through, connecting to 80+ miles of paved paths. Grab lunch from one of the food halls nearby and eat on the grass with the skyline behind you.</p>
+
+<p><strong>Best time:</strong> Lunch on a weekday for people watching. Weekend mornings for a quiet start before hitting Union Station for brunch.</p>
+
+<!-- IMAGE PLACEHOLDER: Commons Park with skyline -->
+
+<h3 id="confluence-park">6. Confluence Park</h3>
+
+<div class="info-card">
+    <input type="checkbox" id="toggle-6" />
+    <label for="toggle-6" class="info-card-header">
+        <div class="info-card-summary">
+            <div class="info-card-location">📍 2250 15th St</div>
+            <div class="info-card-quick">
+                <span>🛶 Kayak park</span>
+                <span>📍 Historic site</span>
+                <span>🚴 Trail hub</span>
+            </div>
+        </div>
+        <span class="info-card-arrow">▼</span>
+    </label>
+    <div class="info-card-details">
+        <div class="info-card-row"><span class="info-card-icon">🕐</span> Open 5am - 11pm daily</div>
+        <div class="info-card-row"><span class="info-card-icon">🅿️</span> Limited - REI lot or street parking</div>
+        <div class="info-card-row"><span class="info-card-icon">✨</span> Cherry Creek meets South Platte, whitewater features, REI flagship</div>
+        <a href="https://maps.app.goo.gl/confluenceparkdenver" target="_blank" rel="noopener" class="directions-btn">📍 Get Directions</a>
+    </div>
+</div>
+
+<p>Where Cherry Creek meets the South Platte River - the spot where Denver was founded in 1858. Today it's a small park next to REI's flagship store, with whitewater features that draw kayakers year-round.</p>
+
+<p>Even if you're not paddling, it's fun to watch from the rocks or the pedestrian bridge. The park connects to both major trail systems and sits at the edge of the growing Riverfront neighborhood.</p>
+
+<p><strong>Best time:</strong> Summer afternoons when kayakers are playing in the rapids.</p>
+
+<!-- IMAGE PLACEHOLDER: Kayakers at Confluence Park -->
+
+<h3 id="ruby-hill">7. Ruby Hill Park</h3>
+
+<div class="info-card">
+    <input type="checkbox" id="toggle-7" />
+    <label for="toggle-7" class="info-card-header">
+        <div class="info-card-summary">
+            <div class="info-card-location">📍 W Florida Ave & S Platte River Dr</div>
+            <div class="info-card-quick">
+                <span>🛷 Best sledding</span>
+                <span>🚵 MTB park</span>
+                <span>🌆 City views</span>
+            </div>
+        </div>
+        <span class="info-card-arrow">▼</span>
+    </label>
+    <div class="info-card-details">
+        <div class="info-card-row"><span class="info-card-icon">🕐</span> Open 5am - 11pm daily</div>
+        <div class="info-card-row"><span class="info-card-icon">🅿️</span> Free lot on west side</div>
+        <div class="info-card-row"><span class="info-card-icon">✨</span> 83 acres, sledding hill, mountain bike skills park, rail yard views</div>
+        <a href="https://maps.app.goo.gl/rubyhillparkdenver" target="_blank" rel="noopener" class="directions-btn">📍 Get Directions</a>
+    </div>
+</div>
+
+<p>Denver's best sledding hill. When snow hits, Ruby Hill fills with families dragging sleds up the steep north face. In summer, the same hill hosts a free mountain bike skills park with jumps and berms.</p>
+
+<p>The park sits on a ridge above the South Platte, with views of downtown to the north and the rail yards below. It's less polished than the flagship parks but has its own gritty charm.</p>
+
+<p><strong>Best time:</strong> First big snowfall of winter. Everyone in Denver thinks of Ruby Hill.</p>
+
+<!-- IMAGE PLACEHOLDER: Ruby Hill sledding or MTB park -->
+
+<h3 id="civic-center">8. Civic Center Park</h3>
+
+<div class="info-card">
+    <input type="checkbox" id="toggle-8" />
+    <label for="toggle-8" class="info-card-header">
+        <div class="info-card-summary">
+            <div class="info-card-location">📍 Colfax Ave & Broadway</div>
+            <div class="info-card-quick">
+                <span>🎪 Festivals</span>
+                <span>🍔 Food trucks</span>
+                <span>🏛️ Capitol views</span>
+            </div>
+        </div>
+        <span class="info-card-arrow">▼</span>
+    </label>
+    <div class="info-card-details">
+        <div class="info-card-row"><span class="info-card-icon">🕐</span> Open 5am - 11pm daily</div>
+        <div class="info-card-row"><span class="info-card-icon">🅿️</span> Paid garages on Broadway and 14th</div>
+        <div class="info-card-row"><span class="info-card-icon">✨</span> Greek amphitheater, festivals, Civic Center Station, public art</div>
+        <a href="https://maps.app.goo.gl/civiccenterparkdenver" target="_blank" rel="noopener" class="directions-btn">📍 Get Directions</a>
+    </div>
+</div>
+
+<p>The heart of Denver. Twelve acres between the State Capitol and the City & County Building, hosting everything from protests to Pridefest to Civic Center EATS (food trucks every Tuesday and Thursday).</p>
+
+<p>The Greek amphitheater on the west end hosts free summer concerts. It's not a "relax on the grass" park - it's where Denver gathers.</p>
+
+<p><strong>Best time:</strong> During a festival or food truck day. Otherwise it's more of a pass-through than a destination.</p>
+
+<!-- IMAGE PLACEHOLDER: Civic Center Park festival or Capitol view -->
+
+<h3 id="governors-park">9. Governor's Park</h3>
+
+<div class="info-card">
+    <input type="checkbox" id="toggle-9" />
+    <label for="toggle-9" class="info-card-header">
+        <div class="info-card-summary">
+            <div class="info-card-location">📍 E 7th Ave & Logan St</div>
+            <div class="info-card-quick">
+                <span>🌲 Quiet escape</span>
+                <span>🎾 Tennis courts</span>
+                <span>🌳 Shaded paths</span>
+            </div>
+        </div>
+        <span class="info-card-arrow">▼</span>
+    </label>
+    <div class="info-card-details">
+        <div class="info-card-row"><span class="info-card-icon">🕐</span> Open 5am - 11pm daily</div>
+        <div class="info-card-row"><span class="info-card-icon">🅿️</span> Easy street parking</div>
+        <div class="info-card-row"><span class="info-card-icon">✨</span> 12 acres, shaded walking paths, tennis, playground</div>
+        <a href="https://maps.app.goo.gl/governorsparkdenver" target="_blank" rel="noopener" class="directions-btn">📍 Get Directions</a>
+    </div>
+</div>
+
+<p>A quiet 12-acre escape in Capitol Hill. No lake, no major attractions - just shaded paths, tennis courts, and neighbors walking dogs. It's the park you'd want if you lived nearby.</p>
+
+<p>Governor's Park is what Denver parks looked like before the flagship redevelopments. That's not a bad thing. Sometimes you just want to read a book on a bench without crowds.</p>
+
+<p><strong>Best time:</strong> Any afternoon. It's never crowded.</p>
+
+<!-- IMAGE PLACEHOLDER: Governor's Park shaded path -->
+
+<h3 id="alamo-placita">10. Alamo Placita Park</h3>
+
+<div class="info-card">
+    <input type="checkbox" id="toggle-10" />
+    <label for="toggle-10" class="info-card-header">
+        <div class="info-card-summary">
+            <div class="info-card-location">📍 E 4th Ave & Ogden St</div>
+            <div class="info-card-quick">
+                <span>🏡 Neighborhood gem</span>
+                <span>🌻 Gardens</span>
+                <span>👶 Playground</span>
+            </div>
+        </div>
+        <span class="info-card-arrow">▼</span>
+    </label>
+    <div class="info-card-details">
+        <div class="info-card-row"><span class="info-card-icon">🕐</span> Open 5am - 11pm daily</div>
+        <div class="info-card-row"><span class="info-card-icon">🅿️</span> Easy street parking</div>
+        <div class="info-card-row"><span class="info-card-icon">✨</span> Community gardens, playground, neighborhood gatherings</div>
+        <a href="https://maps.app.goo.gl/alamoplactitaparkdenver" target="_blank" rel="noopener" class="directions-btn">📍 Get Directions</a>
+    </div>
+</div>
+
+<p>A small historic park in the Speer neighborhood. Community gardens, a playground, and the kind of neighborhood character that makes Denver's residential areas feel like home.</p>
+
+<p>Not a destination park - but if you're staying nearby or exploring the area, it's a nice spot to rest. The surrounding blocks have some of Denver's best bungalow architecture.</p>
+
+<p><strong>Best time:</strong> Morning when the community gardeners are working their plots.</p>
+
+<!-- IMAGE PLACEHOLDER: Alamo Placita gardens -->
+
+<div class="related-articles">
+    <h3>Explore More Denver</h3>
+    <ul>
+        <li><a href="/denver/">Denver Travel Guide</a></li>
+        <li><a href="/denver/outdoor-adventures/">Outdoor Adventures</a></li>
+        <li><a href="/denver/cherry-creek-trail-guide/">Cherry Creek Trail</a></li>
+        <li><a href="/denver/red-rocks/">Red Rocks</a></li>
+    </ul>
+</div>
+
+                </div>
             </div>
         </section>
     </main>
