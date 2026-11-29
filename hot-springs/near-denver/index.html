@@ -22,16 +22,25 @@
     <link rel="stylesheet" href="/style.css">
 
     <style>
-        .toggle-block { margin: 20px 0; padding: 15px; background: #f8f9fa; border-radius: 8px; border-left: 4px solid #0369a1; }
-        .toggle-block input[type="checkbox"] { display: none; }
-        .toggle-block .show-label { color: #0369a1; cursor: pointer; font-weight: 500; margin-left: 10px; }
-        .toggle-block .show-label:hover { text-decoration: underline; }
-        .toggle-block .more-content { display: none; margin-top: 15px; padding-top: 15px; border-top: 1px solid #e5e7eb; }
-        .toggle-block input[type="checkbox"]:checked ~ .more-content { display: block; }
-        .toggle-block input[type="checkbox"]:checked ~ p .show-label { display: none; }
-        .toggle-block .more-content p { margin: 8px 0; }
-        .article-text .directions-button { display: inline-block; background: #2c3e50; color: #fff; padding: 10px 20px; border-radius: 6px; text-decoration: none; font-weight: 600; margin-top: 10px; }
-        .article-text .directions-button:hover { background: #1a252f; color: #fff; }
+        .info-card { margin: 20px 0; background: #fff; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); overflow: hidden; }
+        .info-card input[type="checkbox"] { display: none; }
+        .info-card-header { display: flex; justify-content: space-between; align-items: center; padding: 16px 20px; background: #f8fafc; cursor: pointer; transition: background 0.2s; }
+        .info-card-header:hover { background: #f1f5f9; }
+        .info-card-summary { flex: 1; }
+        .info-card-location { font-weight: 600; color: #1e293b; margin-bottom: 4px; display: flex; align-items: center; gap: 8px; }
+        .info-card-quick { font-size: 14px; color: #64748b; display: flex; gap: 16px; flex-wrap: wrap; }
+        .info-card-quick span { display: flex; align-items: center; gap: 4px; }
+        .info-card-arrow { font-size: 20px; color: #94a3b8; transition: transform 0.3s; }
+        .info-card input[type="checkbox"]:checked ~ .info-card-header .info-card-arrow { transform: rotate(180deg); }
+        .info-card-details { display: none; padding: 20px; border-top: 1px solid #e2e8f0; }
+        .info-card input[type="checkbox"]:checked ~ .info-card-details { display: block; }
+        .info-card-row { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 12px; font-size: 15px; }
+        .info-card-row:last-child { margin-bottom: 0; }
+        .info-card-icon { width: 20px; text-align: center; flex-shrink: 0; }
+        .info-card-row a { color: #0369a1; text-decoration: none; }
+        .info-card-row a:hover { text-decoration: underline; }
+        .directions-btn { display: inline-flex; align-items: center; gap: 8px; background: #0369a1; color: #fff; padding: 12px 24px; border-radius: 8px; text-decoration: none; font-weight: 600; margin-top: 8px; transition: background 0.2s; }
+        .directions-btn:hover { background: #0c4a6e; color: #fff; }
         .related-springs { background: #f0f9ff; padding: 24px; border-radius: 12px; margin: 40px 0; }
         .related-springs h3 { margin: 0 0 16px 0; color: #0c4a6e; }
         .related-springs ul { margin: 0; padding-left: 20px; }
@@ -102,21 +111,26 @@
 
                     <h3>1. Eldorado Springs Pool (30 miles)</h3>
 
-                    <div class="toggle-block">
-                        <input type="checkbox" id="toggle-more-1" />
-                        <p><strong>Address:</strong> 255 Eldorado Springs Dr., Eldorado Springs, CO
-                            <label for="toggle-more-1" class="show-label">Show more</label>
-                        </p>
-                        <div class="more-content">
-                            <p><strong>Phone:</strong> <a href="tel:+13036043055">(303) 604-3055</a></p>
-                            <p><strong>Email:</strong> <a href="mailto:pool@eldoradosprings.com">pool@eldoradosprings.com</a></p>
-                            <p><strong>Website:</strong> <a href="https://eldoradospringsresort.com" target="_blank" rel="noopener">eldoradospringsresort.com</a></p>
-                            <p><strong>Season:</strong> Open daily 10am-6pm beginning May 24th through September 1st, weekends only thereafter through September.</p>
-                            <p><strong>Temperature Range:</strong> 60-80°F</p>
-                            <p><strong>Admission:</strong> $12 adults, $8 children (3-12), Free for children under 3</p>
-                            <p><strong>Distance from Denver:</strong> 30 miles (approx. 45 min drive)</p>
-                            <p><strong>Key Amenities:</strong> Family-friendly swimming areas, historic facility, natural canyon setting, picnic areas, changing rooms</p>
-                            <div><a href="https://maps.app.goo.gl/5mhTFJmoqa3BKio59" target="_blank" rel="noopener" class="cta-button">Directions</a></div>
+                    <div class="info-card">
+                        <input type="checkbox" id="toggle-1" />
+                        <label for="toggle-1" class="info-card-header">
+                            <div class="info-card-summary">
+                                <div class="info-card-location">📍 255 Eldorado Springs Dr., Eldorado Springs</div>
+                                <div class="info-card-quick">
+                                    <span>💵 $12 adults</span>
+                                    <span>🚗 45 min</span>
+                                    <span>🌡️ 60-80°F</span>
+                                </div>
+                            </div>
+                            <span class="info-card-arrow">▼</span>
+                        </label>
+                        <div class="info-card-details">
+                            <div class="info-card-row"><span class="info-card-icon">📞</span> <a href="tel:+13036043055">(303) 604-3055</a></div>
+                            <div class="info-card-row"><span class="info-card-icon">✉️</span> <a href="mailto:pool@eldoradosprings.com">pool@eldoradosprings.com</a></div>
+                            <div class="info-card-row"><span class="info-card-icon">🌐</span> <a href="https://eldoradospringsresort.com" target="_blank" rel="noopener">eldoradospringsresort.com</a></div>
+                            <div class="info-card-row"><span class="info-card-icon">🕐</span> May 24 - Sep 1: Daily 10am-6pm, then weekends only</div>
+                            <div class="info-card-row"><span class="info-card-icon">✨</span> Family-friendly, historic facility, canyon setting, picnic areas</div>
+                            <a href="https://maps.app.goo.gl/5mhTFJmoqa3BKio59" target="_blank" rel="noopener" class="directions-btn">📍 Get Directions</a>
                         </div>
                     </div>
 
@@ -130,21 +144,25 @@
 
                     <h3>2. Indian Hot Springs (35 miles) - The Go-To Spot</h3>
 
-                    <div class="toggle-block">
-                        <input type="checkbox" id="toggle-more-2" />
-                        <p><strong>Address:</strong> 302 Soda Creek Rd, Idaho Springs, CO 80452
-                            <label for="toggle-more-2" class="show-label">Show more</label>
-                        </p>
-                        <div class="more-content">
-                            <p><strong>Phone:</strong> <a href="tel:+13039896666">(303) 989-6666</a></p>
-                            <p><strong>Website:</strong> <a href="https://indianhotsprings.com" target="_blank" rel="noopener">indianhotsprings.com</a></p>
-                            <p><strong>Hours:</strong> 8:30 AM – 9 PM (Mon-Fri), 8 AM – 9:30 PM (Sat-Sun)</p>
-                            <p><strong>Check-in:</strong> 3:00 PM | <strong>Check-out:</strong> 11:00 AM</p>
-                            <p><strong>Temperature Range:</strong> 90-100°F (main pool), 104-112°F (geo-thermal caves)</p>
-                            <p><strong>Admission:</strong> $22-28 adults, $16-20 children (varies by pool access)</p>
-                            <p><strong>Distance from Denver:</strong> 35 miles (approx. 45 min drive)</p>
-                            <p><strong>Key Amenities:</strong> Tropical dome-covered pool, private mineral baths, geo-thermal caves, spa services, lodging options</p>
-                            <div><a href="https://maps.app.goo.gl/tePFQiTzbBZMuoYN6" target="_blank" rel="noopener" class="cta-button">Directions</a></div>
+                    <div class="info-card">
+                        <input type="checkbox" id="toggle-2" />
+                        <label for="toggle-2" class="info-card-header">
+                            <div class="info-card-summary">
+                                <div class="info-card-location">📍 302 Soda Creek Rd, Idaho Springs</div>
+                                <div class="info-card-quick">
+                                    <span>💵 $22-28</span>
+                                    <span>🚗 45 min</span>
+                                    <span>🌡️ 90-112°F</span>
+                                </div>
+                            </div>
+                            <span class="info-card-arrow">▼</span>
+                        </label>
+                        <div class="info-card-details">
+                            <div class="info-card-row"><span class="info-card-icon">📞</span> <a href="tel:+13039896666">(303) 989-6666</a></div>
+                            <div class="info-card-row"><span class="info-card-icon">🌐</span> <a href="https://indianhotsprings.com" target="_blank" rel="noopener">indianhotsprings.com</a></div>
+                            <div class="info-card-row"><span class="info-card-icon">🕐</span> Mon-Fri 8:30am-9pm, Sat-Sun 8am-9:30pm</div>
+                            <div class="info-card-row"><span class="info-card-icon">✨</span> Dome pool, geothermal caves, private mineral baths, spa, lodging</div>
+                            <a href="https://maps.app.goo.gl/tePFQiTzbBZMuoYN6" target="_blank" rel="noopener" class="directions-btn">📍 Get Directions</a>
                         </div>
                     </div>
 
@@ -160,21 +178,27 @@
 
                     <h3>3. Raspberry Hot Springs (35 miles) - The Private Experience</h3>
 
-                    <div class="toggle-block">
-                        <input type="checkbox" id="toggle-more-3" />
-                        <p><strong>Address:</strong> 899 Chinook Rd, Idaho Springs, CO 80452
-                            <label for="toggle-more-3" class="show-label">Show more</label>
-                        </p>
-                        <div class="more-content">
-                            <p><strong>Phone:</strong> <a href="tel:+13037187971">(303) 718-7971</a></p>
-                            <p><strong>Website:</strong> <a href="https://raspberryhotsprings.com" target="_blank" rel="noopener">raspberryhotsprings.com</a></p>
-                            <p><strong>Hours:</strong> 10 AM – 8 PM (Fri-Sun), 11 AM – 8 PM (Mon), Closed (Tue-Thu)</p>
-                            <p><strong>Note:</strong> Reservations required in advance, no walk-ins accepted.</p>
-                            <p><strong>Temperature Range:</strong> 98-106°F</p>
-                            <p><strong>Admission:</strong> $55-75 per person (private reservation required)</p>
-                            <p><strong>Distance from Denver:</strong> 35 miles (approx. 1 hour drive with mountain roads)</p>
-                            <p><strong>Key Amenities:</strong> Private experience, stone bath, sauna, panoramic mountain views, secluded setting</p>
-                            <div><a href="https://maps.app.goo.gl/VvcJhZR6fQAzn7Pr7" target="_blank" rel="noopener" class="cta-button">Directions</a></div>
+                    <div class="info-card">
+                        <input type="checkbox" id="toggle-3" />
+                        <label for="toggle-3" class="info-card-header">
+                            <div class="info-card-summary">
+                                <div class="info-card-location">📍 899 Chinook Rd, Idaho Springs</div>
+                                <div class="info-card-quick">
+                                    <span>💵 $55-75</span>
+                                    <span>🚗 1 hr</span>
+                                    <span>🌡️ 98-106°F</span>
+                                    <span>🔒 Reservations only</span>
+                                </div>
+                            </div>
+                            <span class="info-card-arrow">▼</span>
+                        </label>
+                        <div class="info-card-details">
+                            <div class="info-card-row"><span class="info-card-icon">📞</span> <a href="tel:+13037187971">(303) 718-7971</a></div>
+                            <div class="info-card-row"><span class="info-card-icon">🌐</span> <a href="https://raspberryhotsprings.com" target="_blank" rel="noopener">raspberryhotsprings.com</a></div>
+                            <div class="info-card-row"><span class="info-card-icon">🕐</span> Fri-Sun 10am-8pm, Mon 11am-8pm, Closed Tue-Thu</div>
+                            <div class="info-card-row"><span class="info-card-icon">⚠️</span> No walk-ins - advance reservation required</div>
+                            <div class="info-card-row"><span class="info-card-icon">✨</span> Private experience, stone bath, sauna, panoramic mountain views</div>
+                            <a href="https://maps.app.goo.gl/VvcJhZR6fQAzn7Pr7" target="_blank" rel="noopener" class="directions-btn">📍 Get Directions</a>
                         </div>
                     </div>
 
@@ -190,20 +214,25 @@
 
                     <h3>4. Mount Princeton Hot Springs (135 miles)</h3>
 
-                    <div class="toggle-block">
-                        <input type="checkbox" id="toggle-more-4" />
-                        <p><strong>Address:</strong> 15870 County Rd. 162, Nathrop, CO 81236
-                            <label for="toggle-more-4" class="show-label">Show more</label>
-                        </p>
-                        <div class="more-content">
-                            <p><strong>Phone:</strong> <a href="tel:+17193952447">(719) 395-2447</a> | <a href="tel:+18883957799">Toll Free: (888) 395-7799</a></p>
-                            <p><strong>Email:</strong> <a href="mailto:reservations@mtprinceton.com">reservations@mtprinceton.com</a></p>
-                            <p><strong>Website:</strong> <a href="https://mtprinceton.com" target="_blank" rel="noopener">mtprinceton.com</a></p>
-                            <p><strong>Temperature Range:</strong> 95-105°F (varies by pool)</p>
-                            <p><strong>Admission:</strong> $25-30 adults, $20-25 children (3-15)</p>
-                            <p><strong>Distance from Denver:</strong> 135 miles (approx. 2.5 hour drive)</p>
-                            <p><strong>Key Amenities:</strong> Multiple soaking pools, creek-side hot springs, waterslide, lodging, restaurant, spa services, fitness center</p>
-                            <div><a href="https://maps.app.goo.gl/DhKTcGLjaFarbzoe9" target="_blank" rel="noopener" class="cta-button">Directions</a></div>
+                    <div class="info-card">
+                        <input type="checkbox" id="toggle-4" />
+                        <label for="toggle-4" class="info-card-header">
+                            <div class="info-card-summary">
+                                <div class="info-card-location">📍 15870 County Rd. 162, Nathrop</div>
+                                <div class="info-card-quick">
+                                    <span>💵 $25-30</span>
+                                    <span>🚗 2.5 hrs</span>
+                                    <span>🌡️ 95-105°F</span>
+                                </div>
+                            </div>
+                            <span class="info-card-arrow">▼</span>
+                        </label>
+                        <div class="info-card-details">
+                            <div class="info-card-row"><span class="info-card-icon">📞</span> <a href="tel:+17193952447">(719) 395-2447</a> or <a href="tel:+18883957799">(888) 395-7799</a></div>
+                            <div class="info-card-row"><span class="info-card-icon">✉️</span> <a href="mailto:reservations@mtprinceton.com">reservations@mtprinceton.com</a></div>
+                            <div class="info-card-row"><span class="info-card-icon">🌐</span> <a href="https://mtprinceton.com" target="_blank" rel="noopener">mtprinceton.com</a></div>
+                            <div class="info-card-row"><span class="info-card-icon">✨</span> Multiple pools, creek-side springs, waterslide, lodging, restaurant, spa</div>
+                            <a href="https://maps.app.goo.gl/DhKTcGLjaFarbzoe9" target="_blank" rel="noopener" class="directions-btn">📍 Get Directions</a>
                         </div>
                     </div>
 
@@ -219,20 +248,24 @@
 
                     <h3>5. Glenwood Hot Springs Resort (157 miles)</h3>
 
-                    <div class="toggle-block">
-                        <input type="checkbox" id="toggle-more-5" />
-                        <p><strong>Address:</strong> 415 E 6th St, Glenwood Springs, CO 81601
-                            <label for="toggle-more-5" class="show-label">Show more</label>
-                        </p>
-                        <div class="more-content">
-                            <p><strong>Phone:</strong> <a href="tel:+19709456571">(970) 945-6571</a></p>
-                            <p><strong>Website:</strong> <a href="https://hotspringspool.com" target="_blank" rel="noopener">hotspringspool.com</a></p>
-                            <p><strong>Amenities:</strong> Free Wi-Fi, Breakfast, Free parking, Outdoor pool, Spa, Fitness center</p>
-                            <p><strong>Temperature Range:</strong> 90°F (main pool), 104°F (therapy pool)</p>
-                            <p><strong>Admission:</strong> $32-36 adults, $22-24 children (3-12)</p>
-                            <p><strong>Distance from Denver:</strong> 157 miles (approx. 3 hour drive)</p>
-                            <p><strong>Key Amenities:</strong> World's largest hot springs pool, therapy pool, lodging, spa services, restaurant, water slides, fitness center</p>
-                            <div><a href="https://maps.app.goo.gl/ZAKJy3MussVgJTjb9" target="_blank" rel="noopener" class="cta-button">Directions</a></div>
+                    <div class="info-card">
+                        <input type="checkbox" id="toggle-5" />
+                        <label for="toggle-5" class="info-card-header">
+                            <div class="info-card-summary">
+                                <div class="info-card-location">📍 415 E 6th St, Glenwood Springs</div>
+                                <div class="info-card-quick">
+                                    <span>💵 $32-36</span>
+                                    <span>🚗 3 hrs</span>
+                                    <span>🌡️ 90-104°F</span>
+                                </div>
+                            </div>
+                            <span class="info-card-arrow">▼</span>
+                        </label>
+                        <div class="info-card-details">
+                            <div class="info-card-row"><span class="info-card-icon">📞</span> <a href="tel:+19709456571">(970) 945-6571</a></div>
+                            <div class="info-card-row"><span class="info-card-icon">🌐</span> <a href="https://hotspringspool.com" target="_blank" rel="noopener">hotspringspool.com</a></div>
+                            <div class="info-card-row"><span class="info-card-icon">✨</span> World's largest pool, therapy pool, waterslides, lodging, spa, restaurant</div>
+                            <a href="https://maps.app.goo.gl/ZAKJy3MussVgJTjb9" target="_blank" rel="noopener" class="directions-btn">📍 Get Directions</a>
                         </div>
                     </div>
 
@@ -248,21 +281,27 @@
 
                     <h3>6. Strawberry Park Hot Springs (157 miles)</h3>
 
-                    <div class="toggle-block">
-                        <input type="checkbox" id="toggle-more-6" />
-                        <p><strong>Address:</strong> 44200 Co Rd 36, Steamboat Springs, CO 80487
-                            <label for="toggle-more-6" class="show-label">Show more</label>
-                        </p>
-                        <div class="more-content">
-                            <p><strong>Phone:</strong> <a href="tel:+19708790342">(970) 879-0342</a></p>
-                            <p><strong>Email:</strong> <a href="mailto:info@strawberryhotsprings.com">info@strawberryhotsprings.com</a></p>
-                            <p><strong>Website:</strong> <a href="https://strawberryhotsprings.com" target="_blank" rel="noopener">strawberryhotsprings.com</a></p>
-                            <p><strong>Important:</strong> 4-wheel or AWD with snow tires/chains required Nov 1st to May 1st (local Routt County Law)</p>
-                            <p><strong>Temperature Range:</strong> 101-106°F (hot pools), 40°F (cold plunge)</p>
-                            <p><strong>Admission:</strong> $20 adults, $10 teens, $5 children (3-12). Cash only.</p>
-                            <p><strong>Distance from Denver:</strong> 157 miles (approx. 3 hour drive)</p>
-                            <p><strong>Key Amenities:</strong> Natural stone pools, rustic accommodations, massage services, clothing-optional after dark (adults only), watsu therapy</p>
-                            <div><a href="https://maps.app.goo.gl/qGf61rQHL8B1tgeeA" target="_blank" rel="noopener" class="cta-button">Directions</a></div>
+                    <div class="info-card">
+                        <input type="checkbox" id="toggle-6" />
+                        <label for="toggle-6" class="info-card-header">
+                            <div class="info-card-summary">
+                                <div class="info-card-location">📍 44200 Co Rd 36, Steamboat Springs</div>
+                                <div class="info-card-quick">
+                                    <span>💵 $20</span>
+                                    <span>🚗 3 hrs</span>
+                                    <span>🌡️ 101-106°F</span>
+                                    <span>💵 Cash only</span>
+                                </div>
+                            </div>
+                            <span class="info-card-arrow">▼</span>
+                        </label>
+                        <div class="info-card-details">
+                            <div class="info-card-row"><span class="info-card-icon">📞</span> <a href="tel:+19708790342">(970) 879-0342</a></div>
+                            <div class="info-card-row"><span class="info-card-icon">✉️</span> <a href="mailto:info@strawberryhotsprings.com">info@strawberryhotsprings.com</a></div>
+                            <div class="info-card-row"><span class="info-card-icon">🌐</span> <a href="https://strawberryhotsprings.com" target="_blank" rel="noopener">strawberryhotsprings.com</a></div>
+                            <div class="info-card-row"><span class="info-card-icon">⚠️</span> Nov-May: 4WD/AWD required by law (or book shuttle)</div>
+                            <div class="info-card-row"><span class="info-card-icon">✨</span> Natural stone pools, forest setting, cold plunge, clothing-optional after dark</div>
+                            <a href="https://maps.app.goo.gl/qGf61rQHL8B1tgeeA" target="_blank" rel="noopener" class="directions-btn">📍 Get Directions</a>
                         </div>
                     </div>
 
@@ -282,19 +321,24 @@
 
                     <h3>7. Pagosa Springs (276 miles)</h3>
 
-                    <div class="toggle-block">
-                        <input type="checkbox" id="toggle-more-7" />
-                        <p><strong>Address:</strong> Pagosa Springs, CO 81147
-                            <label for="toggle-more-7" class="show-label">Show more</label>
-                        </p>
-                        <div class="more-content">
-                            <p><strong>Website:</strong> <a href="https://visitpagosasprings.com" target="_blank" rel="noopener">visitpagosasprings.com</a></p>
-                            <p><strong>Elevation:</strong> 7,126 feet</p>
-                            <p><strong>Temperature Range:</strong> 83-114°F (varies by pool)</p>
-                            <p><strong>Admission:</strong> $35-49 adults, $13-22 children (depending on facility)</p>
-                            <p><strong>Distance from Denver:</strong> 276 miles (approx. 5 hour drive)</p>
-                            <p><strong>Key Amenities:</strong> World's deepest geothermal hot spring, multiple soaking options, riverside location, lodging, spa services, dining options</p>
-                            <div><a href="https://maps.app.goo.gl/DkJTsnbeW13ggStu8" target="_blank" rel="noopener" class="cta-button">Directions</a></div>
+                    <div class="info-card">
+                        <input type="checkbox" id="toggle-7" />
+                        <label for="toggle-7" class="info-card-header">
+                            <div class="info-card-summary">
+                                <div class="info-card-location">📍 Pagosa Springs, CO</div>
+                                <div class="info-card-quick">
+                                    <span>💵 $35-49</span>
+                                    <span>🚗 5 hrs</span>
+                                    <span>🌡️ 83-114°F</span>
+                                </div>
+                            </div>
+                            <span class="info-card-arrow">▼</span>
+                        </label>
+                        <div class="info-card-details">
+                            <div class="info-card-row"><span class="info-card-icon">🌐</span> <a href="https://visitpagosasprings.com" target="_blank" rel="noopener">visitpagosasprings.com</a></div>
+                            <div class="info-card-row"><span class="info-card-icon">⛰️</span> Elevation: 7,126 feet</div>
+                            <div class="info-card-row"><span class="info-card-icon">✨</span> World's deepest hot spring, 25 pools, riverside, lodging, spa, dining</div>
+                            <a href="https://maps.app.goo.gl/DkJTsnbeW13ggStu8" target="_blank" rel="noopener" class="directions-btn">📍 Get Directions</a>
                         </div>
                     </div>
 
@@ -312,21 +356,26 @@
 
                     <h3>8. Ouray Hot Springs Pool (366 miles)</h3>
 
-                    <div class="toggle-block">
-                        <input type="checkbox" id="toggle-more-8" />
-                        <p><strong>Address:</strong> 1230 Main St, Ouray, CO
-                            <label for="toggle-more-8" class="show-label">Show more</label>
-                        </p>
-                        <div class="more-content">
-                            <p><strong>Phone:</strong> <a href="tel:+19703253954">(970) 325-3954</a></p>
-                            <p><strong>Email:</strong> <a href="mailto:info@visitouray.com">info@visitouray.com</a></p>
-                            <p><strong>Website:</strong> <a href="https://visitouray.com/ourayhotspringspool" target="_blank" rel="noopener">visitouray.com/ourayhotspringspool</a></p>
-                            <p><strong>Hours:</strong> 9:00 AM – 4:00 PM daily</p>
-                            <p><strong>Temperature Range:</strong> 88-105°F (varies by pool section)</p>
-                            <p><strong>Admission:</strong> $18-24 adults, $8-12 children (4-17)</p>
-                            <p><strong>Distance from Denver:</strong> 366 miles (approx. 6.5 hour drive)</p>
-                            <p><strong>Key Amenities:</strong> Recently renovated facility, multiple temperature pools, adult-only soaking section, lap lanes, kids' area, mountain views</p>
-                            <div><a href="https://maps.app.goo.gl/iApJwvaQfzdgpkib6" target="_blank" rel="noopener" class="cta-button">Directions</a></div>
+                    <div class="info-card">
+                        <input type="checkbox" id="toggle-8" />
+                        <label for="toggle-8" class="info-card-header">
+                            <div class="info-card-summary">
+                                <div class="info-card-location">📍 1230 Main St, Ouray</div>
+                                <div class="info-card-quick">
+                                    <span>💵 $18-24</span>
+                                    <span>🚗 6.5 hrs</span>
+                                    <span>🌡️ 88-105°F</span>
+                                </div>
+                            </div>
+                            <span class="info-card-arrow">▼</span>
+                        </label>
+                        <div class="info-card-details">
+                            <div class="info-card-row"><span class="info-card-icon">📞</span> <a href="tel:+19703253954">(970) 325-3954</a></div>
+                            <div class="info-card-row"><span class="info-card-icon">✉️</span> <a href="mailto:info@visitouray.com">info@visitouray.com</a></div>
+                            <div class="info-card-row"><span class="info-card-icon">🌐</span> <a href="https://visitouray.com/ourayhotspringspool" target="_blank" rel="noopener">visitouray.com/ourayhotspringspool</a></div>
+                            <div class="info-card-row"><span class="info-card-icon">🕐</span> Daily 9am-4pm</div>
+                            <div class="info-card-row"><span class="info-card-icon">✨</span> Renovated facility, 4 temperature zones, adults-only section, 13,000ft views</div>
+                            <a href="https://maps.app.goo.gl/iApJwvaQfzdgpkib6" target="_blank" rel="noopener" class="directions-btn">📍 Get Directions</a>
                         </div>
                     </div>
 
