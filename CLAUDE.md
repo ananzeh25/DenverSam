@@ -65,13 +65,22 @@ Base URL: `https://res.cloudinary.com/fvzpsrza/image/upload/`
 ### News System (`/data/news.json`)
 - **Location:** Homepage news section + `/news/` page
 - **Hand-picked:** Articles are manually curated, not automated
-- **Thumbnail fallback chain:**
-  1. `thumbnail` field (from source, if provided)
-  2. Category CSS/SVG card (warmer tones than events)
-  3. Default "News" card
-- **Categories:** weather, traffic, events, local, sports, crime, business, politics, default
+- **Thumbnail fallback:** If no `thumbnail` provided, shows gray "NO IMAGE" placeholder
+- **Layout:** Source (colored, uppercase) → Title → Date
+- **Responsive:** Desktop list view, tablet 2-column cards, mobile 1-column full-width cards
 - **Tracking:** GA event `news_click` with title, source, category
-- **Status:** "new" shows NEW badge; once clicks accumulate, show heart + count
+
+**Card layout (mobile):**
+```
+┌─────────────────────┐
+│    THUMBNAIL        │
+│    (or NO IMAGE)    │
+├─────────────────────┤
+│ SOURCE              │
+│ Title headline      │
+│ Nov 29, 2026        │
+└─────────────────────┘
+```
 
 **To add a news article:**
 ```json
@@ -81,9 +90,8 @@ Base URL: `https://res.cloudinary.com/fvzpsrza/image/upload/`
   "source": "9NEWS",
   "date": "2026-11-30",
   "category": "weather",
-  "thumbnail": "https://...",  // optional - falls back to category card
-  "link": "https://...",
-  "status": "new"
+  "thumbnail": "https://...",  // optional - shows NO IMAGE if missing
+  "link": "https://..."
 }
 ```
 
