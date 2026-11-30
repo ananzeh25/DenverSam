@@ -170,6 +170,66 @@
       "expiresAt": "2026-12-05T18:42:03.563Z"
     },
     {
+      "id": "auto-denver7-25y1uv",
+      "title": "Denver Broncos defensive line coach Jamar Cain dies suddenly at the age of 46",
+      "source": "Denver7",
+      "date": "2026-11-30",
+      "category": "local",
+      "thumbnail": null,
+      "link": "https://www.denver7.com/sports/broncos/denver-broncos-defensive-line-coach-jamar-cain-dies-suddenly-at-the-age-of-46",
+      "type": "auto",
+      "addedAt": "2026-11-30T22:02:28.699Z",
+      "expiresAt": "2026-12-05T22:02:28.699Z"
+    },
+    {
+      "id": "auto-denver7-nc8amb",
+      "title": "MyColorado cybersecurity incident impacted around 100,000, here's what to know",
+      "source": "Denver7",
+      "date": "2026-11-30",
+      "category": "local",
+      "thumbnail": null,
+      "link": "https://www.denver7.com/news/local-news/mycolorado-cybersecurity-incident-impacted-around-100-000-heres-what-to-know",
+      "type": "auto",
+      "addedAt": "2026-11-30T22:02:28.699Z",
+      "expiresAt": "2026-12-05T22:02:28.699Z"
+    },
+    {
+      "id": "auto-denver7-qrhc22",
+      "title": "Deion Sanders to return at Colorado Buffaloes head coach in 2027",
+      "source": "Denver7",
+      "date": "2026-11-30",
+      "category": "local",
+      "thumbnail": null,
+      "link": "https://www.denver7.com/sports/college-sports/deion-sanders-to-return-at-colorado-buffaloes-head-coach-in-2027",
+      "type": "auto",
+      "addedAt": "2026-11-30T22:02:28.699Z",
+      "expiresAt": "2026-12-05T22:02:28.699Z"
+    },
+    {
+      "id": "auto-denver7-sd62nf",
+      "title": "Summit sign Defender of the Year finalist Sarah Gorden to bolster back line",
+      "source": "Denver7",
+      "date": "2026-11-30",
+      "category": "local",
+      "thumbnail": null,
+      "link": "https://www.denver7.com/sports/denver-summit-fc/summit-sign-defender-of-the-year-finalist-sarah-gorden-to-bolster-back-line",
+      "type": "auto",
+      "addedAt": "2026-11-30T22:02:28.699Z",
+      "expiresAt": "2026-12-05T22:02:28.699Z"
+    },
+    {
+      "id": "auto-denver7-tqc1n9",
+      "title": "2 Denver restaurants featured on Esquire's list of 'Best New Restaurants in America'",
+      "source": "Denver7",
+      "date": "2026-11-30",
+      "category": "local",
+      "thumbnail": "https://ewscripps.brightspotcdn.com/2e/be/893510d04b0daac1c477b623ce75/milpero-johnny-and-kasie-curiel-pc-shawn-campbell.jpg",
+      "link": "https://www.denver7.com/news/local-news/2-denver-restaurants-featured-on-esquires-list-of-best-new-restaurants-in-america",
+      "type": "auto",
+      "addedAt": "2026-11-30T22:02:28.699Z",
+      "expiresAt": "2026-12-05T22:02:28.699Z"
+    },
+    {
       "id": 1,
       "title": "Denver's snowless streak continues as November ends",
       "source": "Denverite",
@@ -301,5 +361,5 @@
     "editorExpireDays": 5,
     "newsJsonPath": "/home/user/DenverSam/data/news.json"
   },
-  "lastUpdated": "2026-11-30T18:46:36.779Z"
+  "lastUpdated": "2026-11-30T22:02:28.806Z"
 }
