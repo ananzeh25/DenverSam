@@ -11,6 +11,7 @@ document.addEventListener('DOMContentLoaded', function() {
     initInstagramEmbeds();
     initSmoothScrolling();
     initEventsWidget();
+    initNewsWidget();
 });
 
 /**
@@ -733,6 +734,56 @@ function initEventsWidget() {
         .catch(error => {
             console.error('Error loading events:', error);
             eventsContainer.innerHTML = '<p style="color: #6b7280;">Events coming soon</p>';
+        });
+}
+
+/**
+ * News Widget - Shows curated news headlines
+ */
+function initNewsWidget() {
+    const newsContainer = document.getElementById('news-container');
+    if (!newsContainer) return;
+
+    fetch('/data/news.json')
+        .then(response => {
+            if (!response.ok) throw new Error('Failed to load news');
+            return response.json();
+        })
+        .then(data => {
+            const newsItems = data.news.slice(0, 5); // Show 5 on homepage
+
+            if (newsItems.length === 0) {
+                newsContainer.innerHTML = '<p style="color: #6b7280; padding: 20px;">No news available</p>';
+                return;
+            }
+
+            newsContainer.innerHTML = newsItems.map(item => {
+                const date = new Date(item.date);
+                const formattedDate = date.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+
+                return `
+                    <a href="${item.link}" class="news-item" target="_blank" rel="noopener">
+                        <div class="news-item-thumbnail">
+                            <img src="${item.image}" alt="${item.title}" loading="lazy">
+                        </div>
+                        <div class="news-item-content">
+                            <h3 class="news-item-title">${item.title}</h3>
+                            <p class="news-item-meta">${item.source} • ${formattedDate}</p>
+                        </div>
+                        <div class="news-item-actions">
+                            <span class="news-category-tag" data-category="${item.category}">${item.category}</span>
+                            <span class="news-engagement">
+                                <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                                ${item.engagement}
+                            </span>
+                        </div>
+                    </a>
+                `;
+            }).join('');
+        })
+        .catch(error => {
+            console.error('Error loading news:', error);
+            newsContainer.innerHTML = '<p style="color: #6b7280; padding: 20px;">News coming soon</p>';
         });
 }
 

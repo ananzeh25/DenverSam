@@ -1,0 +1,84 @@
+{
+  "news": [
+    {
+      "id": 1,
+      "title": "Denver's snowless streak continues as November ends",
+      "source": "Denverite",
+      "date": "2026-11-29",
+      "category": "weather",
+      "image": "https://res.cloudinary.com/fvzpsrza/image/upload/w_200,h_140,c_fill,g_auto,q_auto,f_auto/v1795842428/PXL_20240121_140511102.MP.jpg",
+      "link": "https://denverite.com/2026/11/23/denver-no-first-snow-yet/",
+      "engagement": 428
+    },
+    {
+      "id": 2,
+      "title": "Holiday markets open across Denver this weekend",
+      "source": "Visit Denver",
+      "date": "2026-11-29",
+      "category": "events",
+      "image": "https://res.cloudinary.com/fvzpsrza/image/upload/w_200,h_140,c_fill,g_auto,q_auto,f_auto/v1795918386/PXL_20250312_191545105.jpg",
+      "link": "https://visitdenver.com/blog/post/denver-events-this-weekend/",
+      "engagement": 642
+    },
+    {
+      "id": 3,
+      "title": "Mild weather expected for Thanksgiving travel",
+      "source": "9NEWS",
+      "date": "2026-11-28",
+      "category": "weather",
+      "image": "https://res.cloudinary.com/fvzpsrza/image/upload/w_200,h_140,c_fill,g_auto,q_auto,f_auto/v1795927944/red_rocks_thumbnail.jpg",
+      "link": "https://www.9news.com/weather",
+      "engagement": 317
+    },
+    {
+      "id": 4,
+      "title": "Zoo Lights returns to Denver Zoo November 23",
+      "source": "Colorado Parent",
+      "date": "2026-11-27",
+      "category": "events",
+      "image": "https://res.cloudinary.com/fvzpsrza/image/upload/w_200,h_140,c_fill,g_auto,q_auto,f_auto/v1795845137/IMG_0309.heic",
+      "link": "https://coloradoparent.com/30-magical-holiday-events-in-denver-christmas-lights-santa-visits-markets-more/",
+      "engagement": 523
+    },
+    {
+      "id": 5,
+      "title": "RTD announces holiday service schedule changes",
+      "source": "RTD Denver",
+      "date": "2026-11-26",
+      "category": "traffic",
+      "image": "https://res.cloudinary.com/fvzpsrza/image/upload/w_200,h_140,c_fill,g_auto,q_auto,f_auto/v1795929154/20220917_155329.jpg",
+      "link": "https://www.rtd-denver.com/community/news/2026/rad-things-to-do-november-2026",
+      "engagement": 189
+    },
+    {
+      "id": 6,
+      "title": "Eldora Mountain Resort opens for ski season",
+      "source": "Westword",
+      "date": "2026-11-25",
+      "category": "local",
+      "image": "https://res.cloudinary.com/fvzpsrza/image/upload/w_200,h_140,c_fill,g_auto,q_auto,f_auto/v1795928820/20220812_133909_1.jpg",
+      "link": "https://www.westword.com/news/colorado-broke-heat-records-this-winter-40849072/",
+      "engagement": 356
+    },
+    {
+      "id": 7,
+      "title": "Parade of Lights route and road closures announced",
+      "source": "KDVR",
+      "date": "2026-11-24",
+      "category": "traffic",
+      "image": "https://res.cloudinary.com/fvzpsrza/image/upload/w_200,h_140,c_fill,g_auto,q_auto,f_auto/v1795927711/20220812_133742.jpg",
+      "link": "https://kdvr.com/weather/weather-forecast/denver-weather-beautiful-for-thanksgiving/",
+      "engagement": 412
+    },
+    {
+      "id": 8,
+      "title": "Mile High Tree lights up Civic Center Park",
+      "source": "Denver Drop",
+      "date": "2026-11-23",
+      "category": "events",
+      "image": "https://res.cloudinary.com/fvzpsrza/image/upload/w_200,h_140,c_fill,g_auto,q_auto,f_auto/v1795928640/red_rocks_museum.jpg",
+      "link": "https://denverdrop.com/denver-holiday-events",
+      "engagement": 578
+    }
+  ]
+}

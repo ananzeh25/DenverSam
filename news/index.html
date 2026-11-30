@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Denver news headlines. Local news, weather, traffic, events and more from Colorado.">
+    <link rel="canonical" href="https://denversam.com/news/">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <title>Denver News Headlines | Denver Sam</title>
+
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-LLL4VPHMHH"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-LLL4VPHMHH');
+        gtag('config', 'GT-5N2922J');
+    </script>
+
+    <link rel="stylesheet" href="/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        .news-page-filters {
+            max-width: 1200px;
+            margin: 0 auto 24px;
+            padding: 0 20px;
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .news-filter-btn {
+            padding: 8px 16px;
+            border: 2px solid #e5e7eb;
+            border-radius: 20px;
+            background: #fff;
+            cursor: pointer;
+            font-size: 0.85rem;
+            font-weight: 500;
+            transition: all 0.2s;
+        }
+
+        .news-filter-btn:hover,
+        .news-filter-btn.active {
+            border-color: #0369a1;
+            background: #f0f9ff;
+            color: #0369a1;
+        }
+
+        .news-page-list {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .news-page-list .news-list {
+            border-radius: 12px;
+        }
+
+        .news-page-list .news-item-thumbnail {
+            width: 120px;
+            height: 84px;
+        }
+
+        .news-page-list .news-item-title {
+            font-size: 1.1rem;
+        }
+
+        @media (max-width: 768px) {
+            .news-page-list .news-item-thumbnail {
+                width: 90px;
+                height: 63px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <a class="skip-link visually-hidden" href="#main-content">Skip to main content</a>
+
+    <header class="site-header" role="banner">
+        <div class="header-container">
+            <a href="/" class="site-logo" aria-label="Denver Sam - Home">DENVER SAM</a>
+            <nav class="main-nav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="/denver">Denver</a></li>
+                    <li><a href="/estes-park">Estes Park</a></li>
+                    <li><a href="/boulder">Boulder</a></li>
+                    <li><a href="/cities/">All Cities</a></li>
+                </ul>
+            </nav>
+            <button class="mobile-menu-toggle" aria-label="Open mobile menu" aria-expanded="false" aria-controls="mobile-menu"><span aria-hidden="true">☰</span></button>
+        </div>
+        <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation" aria-hidden="true">
+            <button class="mobile-menu-close" aria-label="Close mobile menu"><span aria-hidden="true">×</span></button>
+            <div class="mobile-menu-content">
+                <nav><ul role="list">
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/denver">Denver</a></li>
+                    <li><a href="/news/">News</a></li>
+                    <li><a href="/events/">Events</a></li>
+                    <li><a href="/estes-park">Estes Park</a></li>
+                    <li><a href="/boulder">Boulder</a></li>
+                </ul></nav>
+            </div>
+        </nav>
+    </header>
+
+    <main class="site-main" id="main-content" role="main">
+        <section class="hero-section" style="padding: 60px 20px;">
+            <div class="hero-container">
+                <h1 class="hero-title">Denver News</h1>
+                <p class="hero-subtitle">Local headlines, weather, traffic & events</p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="news-page-filters">
+                <button class="news-filter-btn active" data-filter="all">All News</button>
+                <button class="news-filter-btn" data-filter="weather">Weather</button>
+                <button class="news-filter-btn" data-filter="traffic">Traffic</button>
+                <button class="news-filter-btn" data-filter="events">Events</button>
+                <button class="news-filter-btn" data-filter="local">Local</button>
+            </div>
+
+            <div class="news-page-list">
+                <div class="news-list" id="all-news-container">
+                    <!-- News loaded by JavaScript -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Denver Sam</h3>
+                    <p>Your local guide to Colorado.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const container = document.getElementById('all-news-container');
+            const filterBtns = document.querySelectorAll('.news-filter-btn');
+            let allNews = [];
+
+            fetch('/data/news.json')
+                .then(response => {
+                    if (!response.ok) throw new Error('Failed to load news');
+                    return response.json();
+                })
+                .then(data => {
+                    allNews = data.news;
+                    renderNews(allNews);
+                })
+                .catch(error => {
+                    console.error('Error loading news:', error);
+                    container.innerHTML = '<p style="padding: 20px;">News coming soon</p>';
+                });
+
+            function renderNews(newsItems) {
+                if (newsItems.length === 0) {
+                    container.innerHTML = '<p style="padding: 20px; color: #6b7280;">No news in this category</p>';
+                    return;
+                }
+
+                container.innerHTML = newsItems.map(item => {
+                    const date = new Date(item.date);
+                    const formattedDate = date.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+
+                    return `
+                        <a href="${item.link}" class="news-item" target="_blank" rel="noopener">
+                            <div class="news-item-thumbnail">
+                                <img src="${item.image}" alt="${item.title}" loading="lazy">
+                            </div>
+                            <div class="news-item-content">
+                                <h3 class="news-item-title">${item.title}</h3>
+                                <p class="news-item-meta">${item.source} • ${formattedDate}</p>
+                            </div>
+                            <div class="news-item-actions">
+                                <span class="news-category-tag" data-category="${item.category}">${item.category}</span>
+                                <span class="news-engagement">
+                                    <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                                    ${item.engagement}
+                                </span>
+                            </div>
+                        </a>
+                    `;
+                }).join('');
+            }
+
+            // Filter functionality
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    filterBtns.forEach(b => b.classList.remove('active'));
+                    this.classList.add('active');
+
+                    const filter = this.dataset.filter;
+                    if (filter === 'all') {
+                        renderNews(allNews);
+                    } else {
+                        renderNews(allNews.filter(item => item.category === filter));
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

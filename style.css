@@ -1914,6 +1914,193 @@ select:focus {
     }
 }
 
+/* News Section */
+.news-section {
+    padding: 40px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.news-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.news-header h2 {
+    font-size: 1.5rem;
+    color: #1f2937;
+    margin: 0;
+}
+
+.news-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+    background: #e5e7eb;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.news-item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 16px;
+    background: #fff;
+    text-decoration: none;
+    color: inherit;
+    transition: background 0.2s;
+}
+
+.news-item:hover {
+    background: #f9fafb;
+}
+
+.news-item-thumbnail {
+    width: 100px;
+    height: 70px;
+    border-radius: 8px;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.news-item-thumbnail img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.news-item-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.news-item-title {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #1f2937;
+    margin: 0 0 4px 0;
+    line-height: 1.3;
+}
+
+.news-item-meta {
+    font-size: 0.85rem;
+    color: #6b7280;
+    margin: 0;
+}
+
+.news-item-actions {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-shrink: 0;
+}
+
+.news-category-tag {
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.news-category-tag[data-category="weather"] {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.news-category-tag[data-category="traffic"] {
+    background: #ffedd5;
+    color: #c2410c;
+}
+
+.news-category-tag[data-category="local"] {
+    background: #dbeafe;
+    color: #1e40af;
+}
+
+.news-category-tag[data-category="events"] {
+    background: #dbeafe;
+    color: #1e40af;
+}
+
+.news-category-tag[data-category="sports"] {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.news-category-tag[data-category="business"] {
+    background: #f3e8ff;
+    color: #7c3aed;
+}
+
+.news-engagement {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    color: #ef4444;
+    font-size: 0.9rem;
+    font-weight: 500;
+    min-width: 60px;
+}
+
+.news-engagement svg {
+    width: 18px;
+    height: 18px;
+    fill: currentColor;
+}
+
+@media (max-width: 768px) {
+    .news-item {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .news-item-thumbnail {
+        width: 80px;
+        height: 56px;
+    }
+
+    .news-item-content {
+        flex: 1 1 calc(100% - 96px);
+    }
+
+    .news-item-actions {
+        width: 100%;
+        justify-content: flex-end;
+        padding-left: 96px;
+    }
+
+    .news-header h2 {
+        font-size: 1.25rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .news-item {
+        padding: 12px;
+    }
+
+    .news-item-thumbnail {
+        width: 70px;
+        height: 50px;
+    }
+
+    .news-item-content {
+        flex: 1 1 calc(100% - 86px);
+    }
+
+    .news-item-actions {
+        padding-left: 86px;
+    }
+
+    .news-item-title {
+        font-size: 0.95rem;
+    }
+}
+
 /* Print Styles */
 @media print {
     .site-header,
