@@ -1,6 +1,16 @@
 {
   "events": [
     {
+      "id": 9,
+      "title": "Mile High Tree",
+      "description": "110-foot illuminated tree with 60,000 LED lights & music shows every 15 min. Free admission",
+      "location": "Tivoli Quad, Auraria Campus",
+      "date": "2026-11-21",
+      "endDate": "2026-12-31",
+      "category": "holiday",
+      "link": "https://www.denver.org/milehigholidays/mile-high-tree/"
+    },
+    {
       "id": 1,
       "title": "Denver Christkindlmarket",
       "description": "German holiday market with vendors & carousel",
