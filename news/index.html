@@ -181,6 +181,10 @@
                                 <h3 class="news-item-title">${item.title}</h3>
                                 <p class="news-item-date">${formattedDate}</p>
                             </div>
+                            <div class="news-item-actions">
+                                <span class="news-category-tag" data-category="${item.category}">${item.category}</span>
+                                ${getNewsStatusBadge(item)}
+                            </div>
                         </a>
                     `;
                 }).join('');

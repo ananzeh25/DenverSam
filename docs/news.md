@@ -11,21 +11,23 @@ The news system displays hand-picked Denver news headlines. Articles are manuall
 ## Features
 - **Hand-picked:** Articles manually curated, not auto-scraped
 - **Thumbnail fallback:** Shows "NO IMAGE" gray placeholder if no thumbnail
+- **Category tags:** Colored pills showing category (weather=orange, traffic=orange, etc.)
+- **Status badges:** Shows "NEW" for new articles or "♥ 42" for popular articles with clicks
 - **GA tracking:** Clicks tracked as `news_click` events
 - **Responsive:** List → 2-column cards → 1-column cards
 
 ## Card Layout
 
 ```
-┌─────────────────────┐
-│    THUMBNAIL        │
-│    (or NO IMAGE)    │
-├─────────────────────┤
-│ SOURCE (blue)       │
-│ Title headline here │
-│ Nov 29, 2026        │
-└─────────────────────┘
+┌─────────────────────────────────────────────────┐
+│ THUMBNAIL │ SOURCE (blue)          │ WEATHER   │
+│ (or NO    │ Title headline here    │ NEW       │
+│ IMAGE)    │ Nov 29, 2026           │ or ♥ 42   │
+└─────────────────────────────────────────────────┘
 ```
+
+Desktop: Horizontal list layout
+Tablet/Mobile: Vertical card grid
 
 ## Data Structure
 
@@ -39,7 +41,9 @@ The news system displays hand-picked Denver news headlines. Articles are manuall
       "date": "2026-11-30",
       "category": "weather",
       "thumbnail": "https://...",  // optional
-      "link": "https://external-news-article.com"
+      "link": "https://external-news-article.com",
+      "status": "new",             // optional: "new" shows NEW badge
+      "clicks": 42                 // optional: shows ♥ 42 instead of NEW
     }
   ]
 }
@@ -50,9 +54,11 @@ The news system displays hand-picked Denver news headlines. Articles are manuall
 - `title` - Headline text
 - `source` - News outlet name (displayed uppercase)
 - `date` - Publication date (YYYY-MM-DD)
-- `category` - For filtering (weather, traffic, events, local, sports, crime, business, politics)
+- `category` - For filtering and colored tag (weather, traffic, events, local, sports, crime, business, politics)
 - `thumbnail` - Optional image URL (falls back to "NO IMAGE" if missing)
 - `link` - External article URL
+- `status` - Optional: "new" shows green NEW badge
+- `clicks` - Optional: number shows pink heart with count (♥ 42), overrides NEW badge
 
 ## Thumbnail Handling
 
@@ -92,12 +98,29 @@ w_200,h_140,c_fill,g_auto,q_auto,f_auto
 - `.news-item-source` - Source name (blue, uppercase)
 - `.news-item-title` - Headline
 - `.news-item-date` - Publication date
+- `.news-item-actions` - Container for category tag and badge
+- `.news-category-tag` - Colored category pill
+- `.news-status-badge` - NEW or heart badge
+
+## Category Tag Colors
+
+| Category | Background | Text |
+|----------|------------|------|
+| weather | #fef3c7 (amber) | #92400e |
+| traffic | #ffedd5 (orange) | #c2410c |
+| local | #dbeafe (blue) | #1e40af |
+| events | #e0e7ff (indigo) | #4338ca |
+| sports | #dcfce7 (green) | #166534 |
+| business | #f3e8ff (purple) | #7c3aed |
+| crime | #fee2e2 (red) | #991b1b |
+| politics | #e2e8f0 (slate) | #475569 |
 
 ## JavaScript Functions
 
 Located in `/script.js`:
 - `initNewsWidget()` - Loads and renders news on homepage
 - `getNewsThumbnail(item)` - Returns image or NO IMAGE fallback
+- `getNewsStatusBadge(item)` - Returns NEW badge or heart with clicks
 - `trackNewsClick(title, source, category)` - GA tracking
 
 ## Google Analytics Tracking
@@ -136,3 +159,6 @@ Filtering is done client-side based on `category` field.
 - Homepage shows max 5 articles
 - News page shows all articles
 - Oldest articles should be manually removed when stale
+- Set `status: "new"` for fresh articles (shows green NEW badge)
+- Set `clicks: 42` for popular articles (shows pink ♥ 42, overrides NEW)
+- Thumbnails are optional - falls back to gray "NO IMAGE" placeholder

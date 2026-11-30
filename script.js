@@ -751,6 +751,17 @@ function getNewsThumbnail(item) {
     return '<div class="news-no-image">NO<br>IMAGE</div>';
 }
 
+// Get status badge HTML - shows NEW or heart with click count
+function getNewsStatusBadge(item) {
+    if (item.clicks && item.clicks > 0) {
+        return `<span class="news-status-badge" data-status="popular">♥ ${item.clicks}</span>`;
+    }
+    if (item.status === 'new') {
+        return '<span class="news-status-badge" data-status="new">NEW</span>';
+    }
+    return '';
+}
+
 // Track news click with Google Analytics
 function trackNewsClick(title, source, category) {
     if (typeof gtag === 'function') {
@@ -794,6 +805,10 @@ function initNewsWidget() {
                             <span class="news-item-source">${item.source.toUpperCase()}</span>
                             <h3 class="news-item-title">${item.title}</h3>
                             <p class="news-item-date">${formattedDate}</p>
+                        </div>
+                        <div class="news-item-actions">
+                            <span class="news-category-tag" data-category="${item.category}">${item.category}</span>
+                            ${getNewsStatusBadge(item)}
                         </div>
                     </a>
                 `;

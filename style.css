@@ -2036,6 +2036,82 @@ select:focus {
     margin: 0;
 }
 
+/* News item actions - category tag and status badge */
+.news-item-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+}
+
+.news-category-tag {
+    padding: 5px 14px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.news-category-tag[data-category="weather"] {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.news-category-tag[data-category="traffic"] {
+    background: #ffedd5;
+    color: #c2410c;
+}
+
+.news-category-tag[data-category="local"] {
+    background: #dbeafe;
+    color: #1e40af;
+}
+
+.news-category-tag[data-category="events"] {
+    background: #e0e7ff;
+    color: #4338ca;
+}
+
+.news-category-tag[data-category="sports"] {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.news-category-tag[data-category="business"] {
+    background: #f3e8ff;
+    color: #7c3aed;
+}
+
+.news-category-tag[data-category="crime"] {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.news-category-tag[data-category="politics"] {
+    background: #e2e8f0;
+    color: #475569;
+}
+
+/* NEW badge and heart count */
+.news-status-badge {
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.news-status-badge[data-status="new"] {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.news-status-badge[data-status="popular"] {
+    background: #fce7f3;
+    color: #be185d;
+}
+
 
 /* Tablet: 2-column card grid */
 @media (max-width: 1024px) {
