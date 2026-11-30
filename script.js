@@ -1,13 +1,14 @@
 /**
  * Denver Sam - Colorado Local Guide
  * Main JavaScript file
- * Handles weather, news feeds, Instagram embeds, and mobile menu
+ * Handles weather, news, Instagram embeds, and mobile menu
  */
 
 document.addEventListener('DOMContentLoaded', function() {
     initMobileMenu();
     initWeatherWidget();
-    initNewsFeed();
+    // initNewsFeed() - DISABLED: Now using hybrid system via initNewsWidget()
+    // RSS feeds are fetched by GitHub Actions and stored in /data/news.json
     initInstagramEmbeds();
     initSmoothScrolling();
     initEventsWidget();
@@ -751,15 +752,23 @@ function getNewsThumbnail(item) {
     return '<div class="news-no-image">NO<br>IMAGE</div>';
 }
 
-// Get status badge HTML - shows NEW or heart with click count
+// Get status badge HTML - shows type (editor/auto) and popularity
 function getNewsStatusBadge(item) {
+    let badges = '';
+
+    // Show editor badge for hand-picked articles
+    if (item.type === 'editor') {
+        badges += '<span class="news-status-badge" data-status="editor">PICK</span>';
+    }
+
+    // Show click count if popular
     if (item.clicks && item.clicks > 0) {
-        return `<span class="news-status-badge" data-status="popular">♥ ${item.clicks}</span>`;
+        badges += `<span class="news-status-badge" data-status="popular">♥ ${item.clicks}</span>`;
+    } else if (item.status === 'new' && item.type !== 'editor') {
+        badges += '<span class="news-status-badge" data-status="new">NEW</span>';
     }
-    if (item.status === 'new') {
-        return '<span class="news-status-badge" data-status="new">NEW</span>';
-    }
-    return '';
+
+    return badges;
 }
 
 // Track news click with Google Analytics
@@ -774,6 +783,15 @@ function trackNewsClick(title, source, category) {
     }
 }
 
+// Filter out expired articles
+function filterActiveNews(articles) {
+    const now = new Date();
+    return articles.filter(article => {
+        if (!article.expiresAt) return true;
+        return new Date(article.expiresAt) > now;
+    });
+}
+
 function initNewsWidget() {
     const newsContainer = document.getElementById('news-container');
     if (!newsContainer) return;
@@ -784,7 +802,9 @@ function initNewsWidget() {
             return response.json();
         })
         .then(data => {
-            const newsItems = data.news.slice(0, 5); // Show 5 on homepage
+            // Filter expired articles and show top 5
+            const activeNews = filterActiveNews(data.news || []);
+            const newsItems = activeNews.slice(0, 5);
 
             if (newsItems.length === 0) {
                 newsContainer.innerHTML = '<p style="color: #6b7280; padding: 20px;">No news available</p>';

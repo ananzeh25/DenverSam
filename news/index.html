@@ -152,7 +152,8 @@
                     return response.json();
                 })
                 .then(data => {
-                    allNews = data.news;
+                    // Filter out expired articles
+                    allNews = filterActiveNews(data.news || []);
                     renderNews(allNews);
                 })
                 .catch(error => {

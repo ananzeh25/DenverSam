@@ -2112,6 +2112,11 @@ select:focus {
     color: #be185d;
 }
 
+.news-status-badge[data-status="editor"] {
+    background: #dbeafe;
+    color: #1e40af;
+}
+
 
 /* Tablet: 2-column card grid */
 @media (max-width: 1024px) {

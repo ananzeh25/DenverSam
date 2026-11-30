@@ -1,7 +1,11 @@
 # News System
 
 ## Overview
-The news system displays hand-picked Denver news headlines. Articles are manually curated and link to external news sources.
+The news system is a **hybrid** that combines:
+1. **Auto-fetched articles** from RSS feeds (Denver7, FOX31, YouTube) - expire in 7 days
+2. **Editor-picked articles** manually added - expire in 30 days
+
+GitHub Actions runs every 6 hours to fetch new articles and merge them with existing ones.
 
 ## Locations
 - **Homepage:** News section below featured cards
@@ -194,11 +198,78 @@ Filtering is done client-side based on `category` field.
 7. Set appropriate `category` for filtering
 8. External links open in new tab automatically
 
+## Hybrid System Architecture
+
+```
+GitHub Actions (every 6 hours)
+         │
+         ▼
+┌─────────────────────────────────┐
+│   scripts/fetch-news.js        │
+│   - Fetch RSS from 3 sources   │
+│   - Merge with existing        │
+│   - Apply expiration rules     │
+│   - Limit to 30 articles       │
+└─────────────────────────────────┘
+         │
+         ▼
+┌─────────────────────────────────┐
+│      /data/news.json           │
+│  ┌───────────┬───────────────┐ │
+│  │  EDITOR   │     AUTO      │ │
+│  │  (30 day) │   (7 day)     │ │
+│  │  PICK     │   expires     │ │
+│  └───────────┴───────────────┘ │
+└─────────────────────────────────┘
+```
+
+### RSS Sources (Auto)
+
+| Source | Feed URL | Category |
+|--------|----------|----------|
+| Denver7 | denver7.com/news/local-news.rss | local |
+| FOX31 | kdvr.com/news/feed/ | local |
+| YouTube | Channel UC72nbKQLSDyiSARhg0Ywj4w | videos |
+
+### Expiration Rules
+
+| Type | Lifespan | Badge |
+|------|----------|-------|
+| Editor (manual) | 30 days | Blue "PICK" |
+| Auto (RSS) | 7 days | Green "NEW" |
+
+### Running the Fetch Script
+
+**Automatic:** GitHub Actions runs every 6 hours
+
+**Manual:**
+```bash
+node scripts/fetch-news.js
+```
+
+### Data Structure (Hybrid)
+
+```json
+{
+  "id": "auto-denver7-abc123",    // auto-generated for RSS
+  "title": "Headline",
+  "source": "Denver7",
+  "date": "2026-11-30",
+  "category": "local",
+  "thumbnail": "https://...",
+  "link": "https://...",
+  "type": "auto",                  // "auto" or "editor"
+  "addedAt": "2026-11-30T10:00:00Z",
+  "expiresAt": "2026-12-07T10:00:00Z"
+}
+```
+
 ## Notes
 - Source displayed in blue, uppercase
-- Homepage shows max 5 articles
-- News page shows all articles
-- Oldest articles should be manually removed when stale
-- Set `status: "new"` for fresh articles (shows green NEW badge)
-- Set `clicks: 42` for popular articles (shows pink ♥ 42, overrides NEW)
+- Homepage shows max 5 active articles
+- News page shows all active articles (up to 30)
+- Expired articles are automatically filtered out
+- Editor articles show blue "PICK" badge
+- Auto articles show green "NEW" badge
+- Set `clicks: 42` for popular articles (shows pink ♥ 42)
 - Thumbnails are optional - falls back to gray "NO IMAGE" placeholder

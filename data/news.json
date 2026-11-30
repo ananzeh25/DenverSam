@@ -8,7 +8,10 @@
       "category": "traffic",
       "thumbnail": "https://i.ytimg.com/vi/bbI48Zoe_Uw/hqdefault.jpg",
       "link": "https://youtube.com/shorts/bbI48Zoe_Uw",
-      "status": "new"
+      "status": "new",
+      "type": "editor",
+      "addedAt": "2026-11-30T18:42:03.564Z",
+      "expiresAt": "2026-12-30T18:42:03.564Z"
     },
     {
       "id": 1,
@@ -17,7 +20,10 @@
       "date": "2026-11-29",
       "category": "weather",
       "link": "https://denverite.com/2026/11/23/denver-no-first-snow-yet/",
-      "status": "new"
+      "status": "new",
+      "type": "editor",
+      "addedAt": "2026-11-30T18:42:03.564Z",
+      "expiresAt": "2026-12-30T18:42:03.564Z"
     },
     {
       "id": 2,
@@ -27,7 +33,10 @@
       "category": "events",
       "thumbnail": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/clients/denver/2024Drones_Skier_Credit_Everett_McEwan_51544ad7-c8fc-4c70-ae91-c65be2cf3cbf.jpg",
       "link": "https://visitdenver.com/blog/post/denver-events-this-weekend/",
-      "status": "new"
+      "status": "new",
+      "type": "editor",
+      "addedAt": "2026-11-30T18:42:03.564Z",
+      "expiresAt": "2026-12-30T18:42:03.564Z"
     },
     {
       "id": 3,
@@ -36,7 +45,10 @@
       "date": "2026-11-28",
       "category": "weather",
       "link": "https://www.9news.com/weather",
-      "status": "new"
+      "status": "new",
+      "type": "editor",
+      "addedAt": "2026-11-30T18:42:03.564Z",
+      "expiresAt": "2026-12-30T18:42:03.564Z"
     },
     {
       "id": 4,
@@ -46,7 +58,10 @@
       "category": "events",
       "thumbnail": "https://coloradoparent.com/wp-content/uploads/2018/11/RAC1812_LetsGo_ZooLights-5.jpg",
       "link": "https://coloradoparent.com/30-magical-holiday-events-in-denver-christmas-lights-santa-visits-markets-more/",
-      "status": "new"
+      "status": "new",
+      "type": "editor",
+      "addedAt": "2026-11-30T18:42:03.564Z",
+      "expiresAt": "2026-12-30T18:42:03.564Z"
     },
     {
       "id": 5,
@@ -56,7 +71,10 @@
       "category": "traffic",
       "thumbnail": "https://cdn.rtd-denver.com/image/upload/v1793726289/November_2026_21_ydwkjb.png",
       "link": "https://www.rtd-denver.com/community/news/2026/rad-things-to-do-november-2026",
-      "status": "new"
+      "status": "new",
+      "type": "editor",
+      "addedAt": "2026-11-30T18:42:03.564Z",
+      "expiresAt": "2026-12-30T18:42:03.564Z"
     },
     {
       "id": 6,
@@ -66,7 +84,10 @@
       "category": "local",
       "thumbnail": "https://www.westword.com/wp-content/uploads/sites/2/2025/09/DEN_1320x825-100.jpg",
       "link": "https://www.westword.com/news/colorado-broke-heat-records-this-winter-40849072/",
-      "status": "new"
+      "status": "new",
+      "type": "editor",
+      "addedAt": "2026-11-30T18:42:03.564Z",
+      "expiresAt": "2026-12-30T18:42:03.564Z"
     },
     {
       "id": 7,
@@ -75,7 +96,10 @@
       "date": "2026-11-24",
       "category": "traffic",
       "link": "https://kdvr.com/weather/weather-forecast/denver-weather-beautiful-for-thanksgiving/",
-      "status": "new"
+      "status": "new",
+      "type": "editor",
+      "addedAt": "2026-11-30T18:42:03.564Z",
+      "expiresAt": "2026-12-30T18:42:03.564Z"
     },
     {
       "id": 8,
@@ -85,7 +109,197 @@
       "category": "events",
       "thumbnail": "https://denverdrop.com/denver-holiday-events/opengraph-image-cmtdul?22e37ae02124b477",
       "link": "https://denverdrop.com/denver-holiday-events",
-      "status": "new"
+      "status": "new",
+      "type": "editor",
+      "addedAt": "2026-11-30T18:42:03.564Z",
+      "expiresAt": "2026-12-30T18:42:03.564Z"
+    },
+    {
+      "id": "auto-denver7-34afw5",
+      "title": "Neighbors of DougCo data center share frustrations with Denver7",
+      "source": "Denver7",
+      "date": "2026-11-30",
+      "category": "local",
+      "thumbnail": null,
+      "link": "https://www.denver7.com/news/local-news/in-your-community/dougco/neighbors-of-dougco-data-center-share-frustrations-with-denver7",
+      "type": "auto",
+      "addedAt": "2026-11-30T18:42:03.553Z",
+      "expiresAt": "2026-12-07T18:42:03.553Z"
+    },
+    {
+      "id": "auto-denver7-8e215v",
+      "title": "Barnes matches career high with 41 points as Raptors beat Nuggets 118-105",
+      "source": "Denver7",
+      "date": "2026-11-30",
+      "category": "local",
+      "thumbnail": null,
+      "link": "https://www.denver7.com/sports/nuggets/barnes-matches-career-high-with-41-points-as-raptors-beat-nuggets-118-105",
+      "type": "auto",
+      "addedAt": "2026-11-30T18:42:03.553Z",
+      "expiresAt": "2026-12-07T18:42:03.553Z"
+    },
+    {
+      "id": "auto-denver7-nlzkvn",
+      "title": "Left-hander Patrick Sandoval and Colorado Rockies finalize $42 million, 3-year contract",
+      "source": "Denver7",
+      "date": "2026-11-30",
+      "category": "local",
+      "thumbnail": null,
+      "link": "https://www.denver7.com/sports/rockies/left-hander-patrick-sandoval-and-colorado-rockies-finalize-42-million-3-year-contract",
+      "type": "auto",
+      "addedAt": "2026-11-30T18:42:03.553Z",
+      "expiresAt": "2026-12-07T18:42:03.553Z"
+    },
+    {
+      "id": "auto-fox31-svamsr",
+      "title": "Cyber Monday could set a daily online spending record as shoppers try to snag more discounts",
+      "source": "FOX31",
+      "date": "2026-11-30",
+      "category": "local",
+      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/11/6b0d7af4945a81.97440776.jpeg?w=900",
+      "link": "https://kdvr.com/news/money/ap-cyber-monday-could-set-a-daily-online-spending-record-as-shoppers-try-to-snag-more-discounts/",
+      "type": "auto",
+      "addedAt": "2026-11-30T18:42:03.507Z",
+      "expiresAt": "2026-12-07T18:42:03.507Z"
+    },
+    {
+      "id": "auto-fox31-56aj7k",
+      "title": "US futures rise as Nvidia's Jensen Huang heads to the Hill",
+      "source": "FOX31",
+      "date": "2026-11-30",
+      "category": "local",
+      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/11/6b0d777a337a89.19872575.jpeg?w=900",
+      "link": "https://kdvr.com/news/money/ap-asian-markets-advance-following-last-weeks-rally-on-wall-street/",
+      "type": "auto",
+      "addedAt": "2026-11-30T18:42:03.507Z",
+      "expiresAt": "2026-12-07T18:42:03.507Z"
+    },
+    {
+      "id": "auto-fox31-2untkc",
+      "title": "World's biggest producer Congo suspends export of cobalt critical for rechargeable batteries",
+      "source": "FOX31",
+      "date": "2026-11-30",
+      "category": "local",
+      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/11/6b0d5c80123dc9.14826582.jpeg?w=900",
+      "link": "https://kdvr.com/news/money/ap-worlds-biggest-producer-congo-suspends-export-of-cobalt-critical-for-rechargeable-batteries/",
+      "type": "auto",
+      "addedAt": "2026-11-30T18:42:03.507Z",
+      "expiresAt": "2026-12-07T18:42:03.507Z"
+    },
+    {
+      "id": "auto-fox31-qx43rs",
+      "title": "Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks",
+      "source": "FOX31",
+      "date": "2026-11-30",
+      "category": "local",
+      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/11/6b0d2b5059e625.44900105.jpeg?w=900",
+      "link": "https://kdvr.com/news/health/ap-deaths-in-congos-ebola-outbreak-reach-6000-as-health-workers-endure-attacks/",
+      "type": "auto",
+      "addedAt": "2026-11-30T18:42:03.507Z",
+      "expiresAt": "2026-12-07T18:42:03.507Z"
+    },
+    {
+      "id": "auto-fox31-1e2smg",
+      "title": "China manufacturing contracts as weak domestic spending offsets export demand",
+      "source": "FOX31",
+      "date": "2026-11-30",
+      "category": "local",
+      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/11/6b0d15017ca492.52134471.jpeg?w=900",
+      "link": "https://kdvr.com/news/money/ap-china-manufacturing-contracts-as-weak-domestic-spending-offsets-export-demand/",
+      "type": "auto",
+      "addedAt": "2026-11-30T18:42:03.507Z",
+      "expiresAt": "2026-12-07T18:42:03.507Z"
+    },
+    {
+      "id": "auto-youtube-669kmb",
+      "title": "It's now Denver's second-latest recorded first snow",
+      "source": "9NEWS",
+      "date": "2026-11-30",
+      "category": "videos",
+      "thumbnail": "https://i1.ytimg.com/vi/TUyMBKKqf1k/hqdefault.jpg",
+      "link": "https://www.youtube.com/shorts/TUyMBKKqf1k",
+      "type": "auto",
+      "addedAt": "2026-11-30T18:42:03.563Z",
+      "expiresAt": "2026-12-07T18:42:03.563Z"
+    },
+    {
+      "id": "auto-youtube-pbnaow",
+      "title": "Deion Sanders asked about his future at Colorado after finishing 4th season with 5-7 record",
+      "source": "9NEWS",
+      "date": "2026-11-30",
+      "category": "videos",
+      "thumbnail": "https://img.youtube.com/vi/E-MQNmOyYSE/hqdefault.jpg",
+      "link": "https://www.youtube.com/watch?v=E-MQNmOyYSE",
+      "type": "auto",
+      "addedAt": "2026-11-30T18:42:03.563Z",
+      "expiresAt": "2026-12-07T18:42:03.563Z"
+    },
+    {
+      "id": "auto-youtube-8y2w0z",
+      "title": "‘Grand Theft Auto IV’ soundtrack makes history with debut at No. 1",
+      "source": "9NEWS",
+      "date": "2026-11-30",
+      "category": "videos",
+      "thumbnail": "https://img.youtube.com/vi/SdJZEzZ7IRU/hqdefault.jpg",
+      "link": "https://www.youtube.com/watch?v=SdJZEzZ7IRU",
+      "type": "auto",
+      "addedAt": "2026-11-30T18:42:03.563Z",
+      "expiresAt": "2026-12-07T18:42:03.563Z"
+    },
+    {
+      "id": "auto-youtube-b8zwty",
+      "title": "Police search for armed robber who zip-tied coin shop owner in Arvada",
+      "source": "9NEWS",
+      "date": "2026-11-30",
+      "category": "videos",
+      "thumbnail": "https://i2.ytimg.com/vi/AopYNf6UZ-0/hqdefault.jpg",
+      "link": "https://www.youtube.com/shorts/AopYNf6UZ-0",
+      "type": "auto",
+      "addedAt": "2026-11-30T18:42:03.563Z",
+      "expiresAt": "2026-12-07T18:42:03.563Z"
+    },
+    {
+      "id": "auto-youtube-sm7vuy",
+      "title": "Woman accused of causing $13,000 of damage after entering Aurora home",
+      "source": "9NEWS",
+      "date": "2026-11-30",
+      "category": "videos",
+      "thumbnail": "https://i3.ytimg.com/vi/RXztiajDQt8/hqdefault.jpg",
+      "link": "https://www.youtube.com/shorts/RXztiajDQt8",
+      "type": "auto",
+      "addedAt": "2026-11-30T18:42:03.563Z",
+      "expiresAt": "2026-12-07T18:42:03.563Z"
+    },
+    {
+      "id": "auto-denver7-8xh7r7",
+      "title": "Citation withdrawn for driver involved in I-25 crash near the Wyoming border, CSP says",
+      "source": "Denver7",
+      "date": "2026-11-29",
+      "category": "local",
+      "thumbnail": null,
+      "link": "https://www.denver7.com/news/local-news/citation-withdrawn-for-driver-involved-in-i-25-crash-near-the-wyoming-border-csp-says",
+      "type": "auto",
+      "addedAt": "2026-11-30T18:42:03.553Z",
+      "expiresAt": "2026-12-07T18:42:03.553Z"
+    },
+    {
+      "id": "auto-denver7-32d1zg",
+      "title": "Our Saturday storm moves out and sunny skies return for Sunday",
+      "source": "Denver7",
+      "date": "2026-11-29",
+      "category": "local",
+      "thumbnail": "https://ewscripps.brightspotcdn.com/cd/3b/6a651c5141769660f896d1cc6bdf/poster-image-2026-11-29t073553-605.jpg",
+      "link": "https://www.denver7.com/weather/denver-weather/our-saturday-storm-moves-out-and-sunny-skies-return-for-sunday",
+      "type": "auto",
+      "addedAt": "2026-11-30T18:42:03.553Z",
+      "expiresAt": "2026-12-07T18:42:03.553Z"
     }
-  ]
+  ],
+  "config": {
+    "maxArticles": 30,
+    "autoExpireDays": 7,
+    "editorExpireDays": 30,
+    "newsJsonPath": "/home/user/DenverSam/data/news.json"
+  },
+  "lastUpdated": "2026-11-30T18:42:03.564Z"
 }
