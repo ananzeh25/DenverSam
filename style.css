@@ -286,7 +286,7 @@ select:focus {
 
 .featured-article-image {
     width: 100%;
-    height: 500px;
+    height: 400px;
     overflow: hidden;
 }
 
@@ -320,13 +320,13 @@ select:focus {
 
 @media (max-width: 1024px) {
     .featured-article-image {
-        height: 450px;
+        height: 360px;
     }
 }
 
 @media (max-width: 600px) {
     .featured-article-image {
-        height: 400px;
+        height: 320px;
     }
 
     .featured-article-content h2 {
