@@ -739,12 +739,8 @@ function initEventsWidget() {
 
 /**
  * News Widget - Shows curated news headlines
- * Documentation: CLAUDE.md > News System
- *
- * - Hand-picked articles from /data/news.json
- * - Thumbnail fallback: NO IMAGE (gray placeholder)
- * - Layout: Source > Title > Date
- * - Tracking: GA event 'news_click'
+ * Documentation: docs/news.md
+ * Read docs/news.md before making changes.
  */
 
 // Get thumbnail HTML - either image or "NO IMAGE" fallback
