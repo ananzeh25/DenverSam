@@ -162,11 +162,16 @@
     </footer>
 
     <script>
+        const DEFAULT_EVENT_IMAGE = '/media/uploads/event-placeholder.svg';
+
         document.addEventListener('DOMContentLoaded', function() {
             const container = document.getElementById('all-events-container');
 
             fetch('/data/events.json')
-                .then(response => response.json())
+                .then(response => {
+                    if (!response.ok) throw new Error('Failed to load events');
+                    return response.json();
+                })
                 .then(data => {
                     const today = new Date();
                     today.setHours(0, 0, 0, 0);
@@ -185,11 +190,13 @@
                         const month = eventDate.toLocaleDateString('en-US', { month: 'short' });
                         const day = eventDate.getDate();
                         const fullDate = eventDate.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' });
+                        const imageUrl = event.image || DEFAULT_EVENT_IMAGE;
+                        const isExternal = event.link.startsWith('http');
 
                         return `
-                            <a href="${event.link}" class="events-page-card">
+                            <a href="${event.link}" class="events-page-card" ${isExternal ? 'target="_blank" rel="noopener"' : ''}>
                                 <div class="event-card-image">
-                                    <img src="${event.image}" alt="${event.title}" loading="lazy">
+                                    <img src="${imageUrl}" alt="${event.title}" loading="lazy" onerror="this.src='${DEFAULT_EVENT_IMAGE}'">
                                     <div class="event-date-badge">
                                         <span class="month">${month}</span>
                                         <span class="day">${day}</span>

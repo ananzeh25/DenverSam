@@ -598,12 +598,17 @@ if (header && window.innerWidth > 768) {
 /**
  * Events Widget - Shows upcoming events, auto-removes expired ones
  */
+const DEFAULT_EVENT_IMAGE = '/media/uploads/event-placeholder.svg';
+
 function initEventsWidget() {
     const eventsContainer = document.getElementById('events-container');
     if (!eventsContainer) return;
 
     fetch('/data/events.json')
-        .then(response => response.json())
+        .then(response => {
+            if (!response.ok) throw new Error('Failed to load events');
+            return response.json();
+        })
         .then(data => {
             const today = new Date();
             today.setHours(0, 0, 0, 0);
@@ -623,11 +628,13 @@ function initEventsWidget() {
                 const eventDate = new Date(event.date);
                 const month = eventDate.toLocaleDateString('en-US', { month: 'short' });
                 const day = eventDate.getDate();
+                const imageUrl = event.image || DEFAULT_EVENT_IMAGE;
+                const isExternal = event.link.startsWith('http');
 
                 return `
-                    <a href="${event.link}" class="event-card">
+                    <a href="${event.link}" class="event-card" ${isExternal ? 'target="_blank" rel="noopener"' : ''}>
                         <div class="event-card-image">
-                            <img src="${event.image}" alt="${event.title}" loading="lazy">
+                            <img src="${imageUrl}" alt="${event.title}" loading="lazy" onerror="this.src='${DEFAULT_EVENT_IMAGE}'">
                             <div class="event-date-badge">
                                 <span class="month">${month}</span>
                                 <span class="day">${day}</span>

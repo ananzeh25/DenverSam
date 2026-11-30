@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="400" height="250">
+  <rect fill="#e5e7eb" width="400" height="250"/>
+  <rect x="140" y="60" width="120" height="130" rx="8" fill="#9ca3af"/>
+  <rect x="140" y="60" width="120" height="35" rx="8" fill="#6b7280"/>
+  <rect x="140" y="87" width="120" height="103" fill="#fff"/>
+  <rect x="165" y="70" width="10" height="25" rx="2" fill="#374151"/>
+  <rect x="225" y="70" width="10" height="25" rx="2" fill="#374151"/>
+  <text x="200" y="145" text-anchor="middle" font-family="system-ui, sans-serif" font-size="36" font-weight="bold" fill="#374151">📅</text>
+</svg>
