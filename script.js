@@ -739,7 +739,93 @@ function initEventsWidget() {
 
 /**
  * News Widget - Shows curated news headlines
+ * Uses CSS/SVG category cards as fallback thumbnails
  */
+
+// News category configuration - warmer tones to differentiate from events
+const NEWS_CATEGORIES = {
+    weather: {
+        label: 'Weather',
+        icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>'
+    },
+    traffic: {
+        label: 'Traffic',
+        icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9L18 10l-2-4H8L6 10l-2.5 1.1C2.7 11.3 2 12.1 2 13v3c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg>'
+    },
+    events: {
+        label: 'Events',
+        icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>'
+    },
+    local: {
+        label: 'Local',
+        icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>'
+    },
+    sports: {
+        label: 'Sports',
+        icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>'
+    },
+    crime: {
+        label: 'Crime',
+        icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>'
+    },
+    business: {
+        label: 'Business',
+        icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/><path d="M9 9h1"/><path d="M9 13h1"/><path d="M9 17h1"/></svg>'
+    },
+    politics: {
+        label: 'Politics',
+        icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M3 21h18"/><path d="M5 21V11l7-7 7 7v10"/><path d="M9 21v-6h6v6"/></svg>'
+    },
+    default: {
+        label: 'News',
+        icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg>'
+    }
+};
+
+// Normalize news category names
+function normalizeNewsCategory(category) {
+    if (!category) return 'default';
+    const normalized = category.toLowerCase().trim();
+    const aliases = {
+        'weather': 'weather', 'forecast': 'weather', 'storm': 'weather',
+        'traffic': 'traffic', 'road': 'traffic', 'transit': 'traffic', 'commute': 'traffic',
+        'events': 'events', 'event': 'events', 'festival': 'events', 'concert': 'events',
+        'local': 'local', 'community': 'local', 'neighborhood': 'local',
+        'sports': 'sports', 'sport': 'sports', 'broncos': 'sports', 'nuggets': 'sports', 'avalanche': 'sports', 'rockies': 'sports',
+        'crime': 'crime', 'accident': 'crime', 'crash': 'crime', 'police': 'crime', 'fire': 'crime',
+        'business': 'business', 'economy': 'business', 'jobs': 'business',
+        'politics': 'politics', 'government': 'politics', 'election': 'politics'
+    };
+    return aliases[normalized] || (NEWS_CATEGORIES[normalized] ? normalized : 'default');
+}
+
+// Generate news category visual HTML
+function getNewsCategoryVisual(category) {
+    const cat = normalizeNewsCategory(category);
+    const config = NEWS_CATEGORIES[cat] || NEWS_CATEGORIES.default;
+    return `<div class="news-category-visual" data-category="${cat}">${config.icon}<span class="category-label">${config.label}</span></div>`;
+}
+
+// Get thumbnail HTML - either image or category fallback
+function getNewsThumbnail(item) {
+    if (item.thumbnail) {
+        return `<img src="${item.thumbnail}" alt="${item.title}" loading="lazy" onerror="this.parentElement.innerHTML=getNewsCategoryVisual('${item.category}')">`;
+    }
+    return getNewsCategoryVisual(item.category);
+}
+
+// Track news click with Google Analytics
+function trackNewsClick(title, source, category) {
+    if (typeof gtag === 'function') {
+        gtag('event', 'news_click', {
+            'event_category': 'News',
+            'event_label': title,
+            'news_source': source,
+            'news_category': category
+        });
+    }
+}
+
 function initNewsWidget() {
     const newsContainer = document.getElementById('news-container');
     if (!newsContainer) return;
@@ -760,11 +846,14 @@ function initNewsWidget() {
             newsContainer.innerHTML = newsItems.map(item => {
                 const date = new Date(item.date);
                 const formattedDate = date.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+                const status = item.status || 'new';
+                const statusLabel = status === 'new' ? 'NEW' : (item.clicks ? `♥ ${item.clicks}` : 'NEW');
 
                 return `
-                    <a href="${item.link}" class="news-item" target="_blank" rel="noopener">
+                    <a href="${item.link}" class="news-item" target="_blank" rel="noopener"
+                       onclick="trackNewsClick('${item.title.replace(/'/g, "\\'")}', '${item.source}', '${item.category}')">
                         <div class="news-item-thumbnail">
-                            <img src="${item.image}" alt="${item.title}" loading="lazy">
+                            ${getNewsThumbnail(item)}
                         </div>
                         <div class="news-item-content">
                             <h3 class="news-item-title">${item.title}</h3>
@@ -772,10 +861,7 @@ function initNewsWidget() {
                         </div>
                         <div class="news-item-actions">
                             <span class="news-category-tag" data-category="${item.category}">${item.category}</span>
-                            <span class="news-engagement">
-                                <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
-                                ${item.engagement}
-                            </span>
+                            <span class="news-status-badge" data-status="${status}">${statusLabel}</span>
                         </div>
                     </a>
                 `;
