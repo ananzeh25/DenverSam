@@ -10,6 +10,7 @@ document.addEventListener('DOMContentLoaded', function() {
     initNewsFeed();
     initInstagramEmbeds();
     initSmoothScrolling();
+    initEventsWidget();
 });
 
 /**
@@ -592,6 +593,58 @@ if (header && window.innerWidth > 768) {
 
         lastScroll = currentScroll;
     });
+}
+
+/**
+ * Events Widget - Shows upcoming events, auto-removes expired ones
+ */
+function initEventsWidget() {
+    const eventsContainer = document.getElementById('events-container');
+    if (!eventsContainer) return;
+
+    fetch('/data/events.json')
+        .then(response => response.json())
+        .then(data => {
+            const today = new Date();
+            today.setHours(0, 0, 0, 0);
+
+            // Filter only upcoming events
+            const upcomingEvents = data.events
+                .filter(event => new Date(event.date) >= today)
+                .sort((a, b) => new Date(a.date) - new Date(b.date))
+                .slice(0, 4); // Show max 4 on homepage
+
+            if (upcomingEvents.length === 0) {
+                eventsContainer.innerHTML = '<p style="color: #6b7280;">No upcoming events</p>';
+                return;
+            }
+
+            eventsContainer.innerHTML = upcomingEvents.map(event => {
+                const eventDate = new Date(event.date);
+                const month = eventDate.toLocaleDateString('en-US', { month: 'short' });
+                const day = eventDate.getDate();
+
+                return `
+                    <a href="${event.link}" class="event-card">
+                        <div class="event-card-image">
+                            <img src="${event.image}" alt="${event.title}" loading="lazy">
+                            <div class="event-date-badge">
+                                <span class="month">${month}</span>
+                                <span class="day">${day}</span>
+                            </div>
+                        </div>
+                        <div class="event-card-content">
+                            <h3>${event.title}</h3>
+                            <p>${event.description} • ${event.location}</p>
+                        </div>
+                    </a>
+                `;
+            }).join('');
+        })
+        .catch(error => {
+            console.error('Error loading events:', error);
+            eventsContainer.innerHTML = '<p style="color: #6b7280;">Events coming soon</p>';
+        });
 }
 
 console.log('Denver Sam Colorado Guide loaded successfully!');

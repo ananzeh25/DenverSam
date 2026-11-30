@@ -1,0 +1,49 @@
+{
+  "events": [
+    {
+      "id": 1,
+      "title": "Denver Concert Series",
+      "description": "Live music",
+      "location": "Denver, CO",
+      "date": "2026-12-05",
+      "image": "https://res.cloudinary.com/fvzpsrza/image/upload/w_400,h_250,c_fill,g_auto,q_auto,f_auto/v1795927711/20220812_133742.jpg",
+      "link": "/events/denver-concert-series/"
+    },
+    {
+      "id": 2,
+      "title": "Denver Holiday Market",
+      "description": "Arts, crafts & local vendors",
+      "location": "Union Station",
+      "date": "2026-12-10",
+      "image": "https://res.cloudinary.com/fvzpsrza/image/upload/w_400,h_250,c_fill,g_auto,q_auto,f_auto/v1795842428/PXL_20240121_140511102.MP.jpg",
+      "link": "/events/holiday-market/"
+    },
+    {
+      "id": 3,
+      "title": "Denver Ice Skating",
+      "description": "Open to the public",
+      "location": "Skyline Park",
+      "date": "2026-12-15",
+      "image": "https://res.cloudinary.com/fvzpsrza/image/upload/w_400,h_250,c_fill,g_auto,q_auto,f_auto/v1795918386/PXL_20250312_191545105.jpg",
+      "link": "/events/ice-skating/"
+    },
+    {
+      "id": 4,
+      "title": "Denver Zoo Lights",
+      "description": "Nightly light experience",
+      "location": "Denver Zoo",
+      "date": "2026-12-20",
+      "image": "https://res.cloudinary.com/fvzpsrza/image/upload/w_400,h_250,c_fill,g_auto,q_auto,f_auto/v1795845137/IMG_0309.heic",
+      "link": "/events/zoo-lights/"
+    },
+    {
+      "id": 5,
+      "title": "New Year's Eve Fireworks",
+      "description": "Downtown celebration",
+      "location": "16th Street Mall",
+      "date": "2026-12-31",
+      "image": "https://res.cloudinary.com/fvzpsrza/image/upload/w_400,h_250,c_fill,g_auto,q_auto,f_auto/v1795927944/red_rocks_thumbnail.jpg",
+      "link": "/events/new-years-eve/"
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Denver events calendar. Concerts, festivals, markets, and things to do in Denver, Colorado.">
+    <link rel="canonical" href="https://denversam.com/events/">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <title>Denver Events Calendar | Denver Sam</title>
+
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-LLL4VPHMHH"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-LLL4VPHMHH');
+        gtag('config', 'GT-5N2922J');
+    </script>
+
+    <link rel="stylesheet" href="/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        .events-page-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .events-page-card {
+            background: #fff;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+            text-decoration: none;
+            color: inherit;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .events-page-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+        }
+
+        .events-page-card .event-card-image {
+            height: 200px;
+        }
+
+        .events-page-card .event-card-content {
+            padding: 20px;
+        }
+
+        .events-page-card .event-card-content h3 {
+            font-size: 1.2rem;
+            margin-bottom: 8px;
+        }
+
+        .events-filter {
+            max-width: 1200px;
+            margin: 0 auto 30px;
+            padding: 0 20px;
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .filter-btn {
+            padding: 8px 16px;
+            border: 2px solid #e5e7eb;
+            border-radius: 20px;
+            background: #fff;
+            cursor: pointer;
+            font-size: 0.9rem;
+            transition: all 0.2s;
+        }
+
+        .filter-btn:hover, .filter-btn.active {
+            border-color: #0369a1;
+            background: #f0f9ff;
+            color: #0369a1;
+        }
+
+        @media (max-width: 1024px) {
+            .events-page-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .events-page-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <a class="skip-link visually-hidden" href="#main-content">Skip to main content</a>
+
+    <header class="site-header" role="banner">
+        <div class="header-container">
+            <a href="/" class="site-logo" aria-label="Denver Sam - Home">DENVER SAM</a>
+            <nav class="main-nav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="/denver">Denver</a></li>
+                    <li><a href="/estes-park">Estes Park</a></li>
+                    <li><a href="/boulder">Boulder</a></li>
+                    <li><a href="/cities/">All Cities</a></li>
+                </ul>
+            </nav>
+            <button class="mobile-menu-toggle" aria-label="Open mobile menu" aria-expanded="false" aria-controls="mobile-menu"><span aria-hidden="true">☰</span></button>
+        </div>
+        <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation" aria-hidden="true">
+            <button class="mobile-menu-close" aria-label="Close mobile menu"><span aria-hidden="true">×</span></button>
+            <div class="mobile-menu-content">
+                <nav><ul role="list">
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/denver">Denver</a></li>
+                    <li><a href="/events/">Events</a></li>
+                    <li><a href="/estes-park">Estes Park</a></li>
+                    <li><a href="/boulder">Boulder</a></li>
+                </ul></nav>
+            </div>
+        </nav>
+    </header>
+
+    <main class="site-main" id="main-content" role="main">
+        <section class="hero-section" style="padding: 60px 20px;">
+            <div class="hero-container">
+                <h1 class="hero-title">Denver Events</h1>
+                <p class="hero-subtitle">Concerts, festivals, markets & things to do</p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="events-filter">
+                <button class="filter-btn active" data-filter="all">All Events</button>
+                <button class="filter-btn" data-filter="upcoming">Upcoming</button>
+                <button class="filter-btn" data-filter="this-month">This Month</button>
+            </div>
+
+            <div class="events-page-grid" id="all-events-container">
+                <!-- Events loaded by JavaScript -->
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Denver Sam</h3>
+                    <p>Your local guide to Colorado.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const container = document.getElementById('all-events-container');
+
+            fetch('/data/events.json')
+                .then(response => response.json())
+                .then(data => {
+                    const today = new Date();
+                    today.setHours(0, 0, 0, 0);
+
+                    const events = data.events
+                        .filter(event => new Date(event.date) >= today)
+                        .sort((a, b) => new Date(a.date) - new Date(b.date));
+
+                    if (events.length === 0) {
+                        container.innerHTML = '<p>No upcoming events. Check back soon!</p>';
+                        return;
+                    }
+
+                    container.innerHTML = events.map(event => {
+                        const eventDate = new Date(event.date);
+                        const month = eventDate.toLocaleDateString('en-US', { month: 'short' });
+                        const day = eventDate.getDate();
+                        const fullDate = eventDate.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' });
+
+                        return `
+                            <a href="${event.link}" class="events-page-card">
+                                <div class="event-card-image">
+                                    <img src="${event.image}" alt="${event.title}" loading="lazy">
+                                    <div class="event-date-badge">
+                                        <span class="month">${month}</span>
+                                        <span class="day">${day}</span>
+                                    </div>
+                                </div>
+                                <div class="event-card-content">
+                                    <h3>${event.title}</h3>
+                                    <p><strong>${fullDate}</strong></p>
+                                    <p>${event.description} • ${event.location}</p>
+                                </div>
+                            </a>
+                        `;
+                    }).join('');
+                })
+                .catch(error => {
+                    console.error('Error loading events:', error);
+                    container.innerHTML = '<p>Events coming soon</p>';
+                });
+        });
+    </script>
+    <script src="/script.js"></script>
+</body>
+</html>
