@@ -2,48 +2,80 @@
   "events": [
     {
       "id": 1,
-      "title": "Denver Concert Series",
-      "description": "Live music",
-      "location": "Denver, CO",
-      "date": "2026-12-05",
-      "image": "https://res.cloudinary.com/fvzpsrza/image/upload/w_400,h_250,c_fill,g_auto,q_auto,f_auto/v1795927711/20220812_133742.jpg",
-      "link": "/events/denver-concert-series/"
+      "title": "Denver Christkindlmarket",
+      "description": "German holiday market with vendors & carousel",
+      "location": "Tivoli Quad, Auraria Campus",
+      "date": "2026-12-15",
+      "endDate": "2026-12-23",
+      "image": "https://res.cloudinary.com/fvzpsrza/image/upload/w_400,h_250,c_fill,g_auto,q_auto,f_auto/v1795842428/PXL_20240121_140511102.MP.jpg",
+      "link": "https://www.christkindlmarketdenver.com/"
     },
     {
       "id": 2,
-      "title": "Denver Holiday Market",
-      "description": "Arts, crafts & local vendors",
-      "location": "Union Station",
-      "date": "2026-12-10",
-      "image": "https://res.cloudinary.com/fvzpsrza/image/upload/w_400,h_250,c_fill,g_auto,q_auto,f_auto/v1795842428/PXL_20240121_140511102.MP.jpg",
-      "link": "/events/holiday-market/"
+      "title": "9NEWS Parade of Lights",
+      "description": "Annual downtown holiday parade",
+      "location": "Downtown Denver",
+      "date": "2026-12-05",
+      "image": "https://res.cloudinary.com/fvzpsrza/image/upload/w_400,h_250,c_fill,g_auto,q_auto,f_auto/v1795927944/red_rocks_thumbnail.jpg",
+      "link": "https://www.denverparadeoflights.com/"
     },
     {
       "id": 3,
-      "title": "Denver Ice Skating",
-      "description": "Open to the public",
-      "location": "Skyline Park",
-      "date": "2026-12-15",
-      "image": "https://res.cloudinary.com/fvzpsrza/image/upload/w_400,h_250,c_fill,g_auto,q_auto,f_auto/v1795918386/PXL_20250312_191545105.jpg",
-      "link": "/events/ice-skating/"
+      "title": "Denver Zoo Lights",
+      "description": "Nightly holiday light experience",
+      "location": "Denver Zoo",
+      "date": "2026-12-10",
+      "endDate": "2027-01-05",
+      "image": "https://res.cloudinary.com/fvzpsrza/image/upload/w_400,h_250,c_fill,g_auto,q_auto,f_auto/v1795845137/IMG_0309.heic",
+      "link": "https://denverzoo.org/zoo-lights/"
     },
     {
       "id": 4,
-      "title": "Denver Zoo Lights",
-      "description": "Nightly light experience",
-      "location": "Denver Zoo",
-      "date": "2026-12-20",
-      "image": "https://res.cloudinary.com/fvzpsrza/image/upload/w_400,h_250,c_fill,g_auto,q_auto,f_auto/v1795845137/IMG_0309.heic",
-      "link": "/events/zoo-lights/"
+      "title": "Western Wonderland",
+      "description": "Free holiday experience with lights & activities",
+      "location": "National Western Center",
+      "date": "2026-12-06",
+      "endDate": "2026-12-27",
+      "image": "https://res.cloudinary.com/fvzpsrza/image/upload/w_400,h_250,c_fill,g_auto,q_auto,f_auto/v1795918386/PXL_20250312_191545105.jpg",
+      "link": "https://nationalwestern.com/western-wonderland/"
     },
     {
       "id": 5,
-      "title": "New Year's Eve Fireworks",
-      "description": "Downtown celebration",
-      "location": "16th Street Mall",
-      "date": "2026-12-31",
-      "image": "https://res.cloudinary.com/fvzpsrza/image/upload/w_400,h_250,c_fill,g_auto,q_auto,f_auto/v1795927944/red_rocks_thumbnail.jpg",
-      "link": "/events/new-years-eve/"
+      "title": "Colorado Symphony: John Denver Christmas",
+      "description": "A Rocky Mountain Christmas concert",
+      "location": "Boettcher Concert Hall",
+      "date": "2026-12-16",
+      "image": "https://res.cloudinary.com/fvzpsrza/image/upload/w_400,h_250,c_fill,g_auto,q_auto,f_auto/v1795927711/20220812_133742.jpg",
+      "link": "https://coloradosymphony.org/"
+    },
+    {
+      "id": 6,
+      "title": "Mannheim Steamroller Christmas",
+      "description": "Classic holiday music performance",
+      "location": "Buell Theatre",
+      "date": "2026-12-18",
+      "image": "https://res.cloudinary.com/fvzpsrza/image/upload/w_400,h_250,c_fill,g_auto,q_auto,f_auto/v1795929154/20220917_155329.jpg",
+      "link": "https://www.denvercenter.org/"
+    },
+    {
+      "id": 7,
+      "title": "A Christmas Carol",
+      "description": "Classic holiday theatre production",
+      "location": "Wolf Theatre, Denver Center",
+      "date": "2026-12-12",
+      "endDate": "2026-12-27",
+      "image": "https://res.cloudinary.com/fvzpsrza/image/upload/w_400,h_250,c_fill,g_auto,q_auto,f_auto/v1795928640/red_rocks_museum.jpg",
+      "link": "https://www.denvercenter.org/tickets-events/a-christmas-carol/"
+    },
+    {
+      "id": 8,
+      "title": "Mile High Drone Show",
+      "description": "Nightly drone light show at 7pm",
+      "location": "Downtown Denver",
+      "date": "2026-12-20",
+      "endDate": "2026-12-31",
+      "image": "https://res.cloudinary.com/fvzpsrza/image/upload/w_400,h_250,c_fill,g_auto,q_auto,f_auto/v1795928820/20220812_133909_1.jpg",
+      "link": "https://visitdenver.com/milehighholidays/"
     }
   ]
 }
