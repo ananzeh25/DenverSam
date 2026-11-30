@@ -167,8 +167,6 @@
                 container.innerHTML = newsItems.map(item => {
                     const date = new Date(item.date);
                     const formattedDate = date.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
-                    const status = item.status || 'new';
-                    const statusLabel = status === 'new' ? 'NEW' : (item.clicks ? `♥ ${item.clicks}` : 'NEW');
 
                     return `
                         <a href="${item.link}" class="news-item" target="_blank" rel="noopener"
@@ -177,12 +175,9 @@
                                 ${getNewsThumbnail(item)}
                             </div>
                             <div class="news-item-content">
+                                <span class="news-item-source">${item.source.toUpperCase()}</span>
                                 <h3 class="news-item-title">${item.title}</h3>
-                                <p class="news-item-meta">${item.source} • ${formattedDate}</p>
-                            </div>
-                            <div class="news-item-actions">
-                                <span class="news-category-tag" data-category="${item.category}">${item.category}</span>
-                                <span class="news-status-badge" data-status="${status}">${statusLabel}</span>
+                                <p class="news-item-date">${formattedDate}</p>
                             </div>
                         </a>
                     `;
