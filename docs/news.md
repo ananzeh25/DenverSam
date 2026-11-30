@@ -62,9 +62,35 @@ Tablet/Mobile: Vertical card grid
 
 ## Thumbnail Handling
 
+Thumbnails come from the **external article's Open Graph image** (og:image meta tag).
+
+### How to Get a Thumbnail
+
+1. Visit the external article URL
+2. View page source or use curl:
+   ```bash
+   curl -sL -A "Mozilla/5.0" "https://example.com/article" | grep -oP 'og:image[^>]*content="[^"]*"'
+   ```
+3. Copy the og:image URL to the `thumbnail` field
+
+### Example Sources
+
+| Source | OG Image Available |
+|--------|-------------------|
+| Visit Denver | ✓ Yes |
+| Colorado Parent | ✓ Yes |
+| RTD Denver | ✓ Yes |
+| Westword | ✓ Yes |
+| Denver Drop | ✓ Yes |
+| Denverite | ✗ Blocked |
+| 9NEWS | ✗ Empty |
+| KDVR | ✗ Blocked |
+
+### Rendering
+
 **With thumbnail:**
 ```json
-"thumbnail": "https://res.cloudinary.com/..."
+"thumbnail": "https://external-site.com/og-image.jpg"
 ```
 → Shows image, with onerror fallback to NO IMAGE
 
@@ -74,10 +100,9 @@ Tablet/Mobile: Vertical card grid
 ```
 → Shows gray "NO IMAGE" placeholder
 
-**Cloudinary transformation for thumbnails:**
-```
-w_200,h_140,c_fill,g_auto,q_auto,f_auto
-```
+**Note:** Some sites block automated fetches (403 errors). For these, either:
+- Manually copy the og:image URL from browser dev tools
+- Leave thumbnail empty (shows "NO IMAGE" fallback)
 
 ## Responsive Breakpoints
 
@@ -148,11 +173,26 @@ Filtering is done client-side based on `category` field.
 
 ## Adding a News Article
 
-1. Edit `/data/news.json`
-2. Add article object with required fields
-3. Include `thumbnail` if you have image URL
-4. Use valid category for filtering
-5. External links open in new tab
+1. Find news article on external site (9NEWS, Denverite, Westword, etc.)
+2. Copy the article URL
+3. Get the og:image URL from the article (view source or curl)
+4. Edit `/data/news.json`
+5. Add article object:
+   ```json
+   {
+     "id": 9,
+     "title": "Article headline here",
+     "source": "9NEWS",
+     "date": "2026-12-01",
+     "category": "weather",
+     "thumbnail": "https://og-image-url...",
+     "link": "https://article-url...",
+     "status": "new"
+   }
+   ```
+6. If no og:image available, omit `thumbnail` field (shows "NO IMAGE")
+7. Set appropriate `category` for filtering
+8. External links open in new tab automatically
 
 ## Notes
 - Source displayed in blue, uppercase
