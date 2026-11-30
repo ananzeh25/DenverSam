@@ -1,4 +1,19 @@
 {
+  "categoryThumbnails": {
+    "concert": "https://res.cloudinary.com/fvzpsrza/image/upload/w_400,h_250,c_fill,g_auto,q_auto,f_auto/v1796009486/Denver_Sunset_Concert_Skyline.png",
+    "festival": "https://res.cloudinary.com/fvzpsrza/image/upload/w_400,h_250,c_fill,g_auto,q_auto,f_auto/v1796009496/Colorado_Summer_Festival_Lights.png",
+    "holiday": "https://res.cloudinary.com/fvzpsrza/image/upload/w_400,h_250,c_fill,g_auto,q_auto,f_auto/v1796009492/Festive_Snowy_Denver_Skyline_at_Dusk.png",
+    "sports": "https://res.cloudinary.com/fvzpsrza/image/upload/w_400,h_250,c_fill,g_auto,q_auto,f_auto/v1796009500/Denver_Stadium_Sunset_Celebration.png",
+    "market": "https://res.cloudinary.com/fvzpsrza/image/upload/w_400,h_250,c_fill,g_auto,q_auto,f_auto/v1796009505/Vibrant_Rocky_Mountain_Farmers_Market.png",
+    "food": "https://res.cloudinary.com/fvzpsrza/image/upload/w_400,h_250,c_fill,g_auto,q_auto,f_auto/v1796009508/Denver_Brewery_Feast_at_Sunset.png",
+    "theater": "https://res.cloudinary.com/fvzpsrza/image/upload/w_400,h_250,c_fill,g_auto,q_auto,f_auto/v1796009513/Curtains_Open_on_a_Colorful_Stage.png",
+    "outdoor": "https://res.cloudinary.com/fvzpsrza/image/upload/w_400,h_250,c_fill,g_auto,q_auto,f_auto/v1796009517/Sunrise_Trail_Runner_Over_Mountain_Valley.png",
+    "family": "https://res.cloudinary.com/fvzpsrza/image/upload/w_400,h_250,c_fill,g_auto,q_auto,f_auto/v1796009524/Colorado_Park_Festival_Family_Picnic.png",
+    "nightlife": "https://res.cloudinary.com/fvzpsrza/image/upload/w_400,h_250,c_fill,g_auto,q_auto,f_auto/v1796009527/Neon_Denver_Nights_with_Rocky_Mountains.png",
+    "parade": "https://res.cloudinary.com/fvzpsrza/image/upload/w_400,h_250,c_fill,g_auto,q_auto,f_auto/v1796009541/Denver_Downtown_Parade_Celebration.png",
+    "free": "https://res.cloudinary.com/fvzpsrza/image/upload/w_400,h_250,c_fill,g_auto,q_auto,f_auto/v1796009536/Sunny_City_Park_Music_Festival.png",
+    "default": "https://res.cloudinary.com/fvzpsrza/image/upload/w_400,h_250,c_fill,g_auto,q_auto,f_auto/v1796009530/Denver_Sunrise_Calendar_Skyline.png"
+  },
   "events": [
     {
       "id": 1,
@@ -7,7 +22,7 @@
       "location": "Tivoli Quad, Auraria Campus",
       "date": "2026-12-15",
       "endDate": "2026-12-23",
-      "image": "https://res.cloudinary.com/fvzpsrza/image/upload/w_400,h_250,c_fill,g_auto,q_auto,f_auto/v1795842428/PXL_20240121_140511102.MP.jpg",
+      "category": "market",
       "link": "https://www.christkindlmarketdenver.com/"
     },
     {
@@ -16,7 +31,7 @@
       "description": "Annual downtown holiday parade",
       "location": "Downtown Denver",
       "date": "2026-12-05",
-      "image": "https://res.cloudinary.com/fvzpsrza/image/upload/w_400,h_250,c_fill,g_auto,q_auto,f_auto/v1795927944/red_rocks_thumbnail.jpg",
+      "category": "parade",
       "link": "https://www.denverparadeoflights.com/"
     },
     {
@@ -26,7 +41,7 @@
       "location": "Denver Zoo",
       "date": "2026-12-10",
       "endDate": "2027-01-05",
-      "image": "https://res.cloudinary.com/fvzpsrza/image/upload/w_400,h_250,c_fill,g_auto,q_auto,f_auto/v1795845137/IMG_0309.heic",
+      "category": "family",
       "link": "https://denverzoo.org/zoo-lights/"
     },
     {
@@ -36,7 +51,7 @@
       "location": "National Western Center",
       "date": "2026-12-06",
       "endDate": "2026-12-27",
-      "image": "https://res.cloudinary.com/fvzpsrza/image/upload/w_400,h_250,c_fill,g_auto,q_auto,f_auto/v1795918386/PXL_20250312_191545105.jpg",
+      "category": "free",
       "link": "https://nationalwestern.com/western-wonderland/"
     },
     {
@@ -45,7 +60,7 @@
       "description": "A Rocky Mountain Christmas concert",
       "location": "Boettcher Concert Hall",
       "date": "2026-12-16",
-      "image": "https://res.cloudinary.com/fvzpsrza/image/upload/w_400,h_250,c_fill,g_auto,q_auto,f_auto/v1795927711/20220812_133742.jpg",
+      "category": "concert",
       "link": "https://coloradosymphony.org/"
     },
     {
@@ -54,7 +69,7 @@
       "description": "Classic holiday music performance",
       "location": "Buell Theatre",
       "date": "2026-12-18",
-      "image": "https://res.cloudinary.com/fvzpsrza/image/upload/w_400,h_250,c_fill,g_auto,q_auto,f_auto/v1795929154/20220917_155329.jpg",
+      "category": "concert",
       "link": "https://www.denvercenter.org/"
     },
     {
@@ -64,7 +79,7 @@
       "location": "Wolf Theatre, Denver Center",
       "date": "2026-12-12",
       "endDate": "2026-12-27",
-      "image": "https://res.cloudinary.com/fvzpsrza/image/upload/w_400,h_250,c_fill,g_auto,q_auto,f_auto/v1795928640/red_rocks_museum.jpg",
+      "category": "theater",
       "link": "https://www.denvercenter.org/tickets-events/a-christmas-carol/"
     },
     {
@@ -74,7 +89,7 @@
       "location": "Downtown Denver",
       "date": "2026-12-20",
       "endDate": "2026-12-31",
-      "image": "https://res.cloudinary.com/fvzpsrza/image/upload/w_400,h_250,c_fill,g_auto,q_auto,f_auto/v1795928820/20220812_133909_1.jpg",
+      "category": "holiday",
       "link": "https://visitdenver.com/milehighholidays/"
     }
   ]

@@ -597,9 +597,8 @@ if (header && window.innerWidth > 768) {
 
 /**
  * Events Widget - Shows upcoming events, auto-removes expired ones
+ * Uses category-based thumbnail fallbacks
  */
-const DEFAULT_EVENT_IMAGE = '/media/uploads/event-placeholder.svg';
-
 function initEventsWidget() {
     const eventsContainer = document.getElementById('events-container');
     if (!eventsContainer) return;
@@ -612,6 +611,8 @@ function initEventsWidget() {
         .then(data => {
             const today = new Date();
             today.setHours(0, 0, 0, 0);
+            const categoryThumbnails = data.categoryThumbnails || {};
+            const defaultImage = categoryThumbnails.default || '/media/uploads/event-placeholder.svg';
 
             // Filter only upcoming events
             const upcomingEvents = data.events
@@ -628,13 +629,14 @@ function initEventsWidget() {
                 const eventDate = new Date(event.date);
                 const month = eventDate.toLocaleDateString('en-US', { month: 'short' });
                 const day = eventDate.getDate();
-                const imageUrl = event.image || DEFAULT_EVENT_IMAGE;
+                // Fallback chain: specific image → category thumbnail → default
+                const imageUrl = event.image || categoryThumbnails[event.category] || defaultImage;
                 const isExternal = event.link.startsWith('http');
 
                 return `
                     <a href="${event.link}" class="event-card" ${isExternal ? 'target="_blank" rel="noopener"' : ''}>
                         <div class="event-card-image">
-                            <img src="${imageUrl}" alt="${event.title}" loading="lazy" onerror="this.src='${DEFAULT_EVENT_IMAGE}'">
+                            <img src="${imageUrl}" alt="${event.title}" loading="lazy" onerror="this.src='${defaultImage}'">
                             <div class="event-date-badge">
                                 <span class="month">${month}</span>
                                 <span class="day">${day}</span>
