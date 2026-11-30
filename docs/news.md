@@ -235,8 +235,8 @@ GitHub Actions (every 6 hours)
 
 | Type | Lifespan | Badge |
 |------|----------|-------|
-| Editor (manual) | 30 days | Blue "PICK" |
-| Auto (RSS) | 7 days | Green "NEW" |
+| Editor (manual) | 5 days | Blue "PICK" |
+| Auto (RSS) | 5 days | Green "NEW" |
 
 ### Running the Fetch Script
 

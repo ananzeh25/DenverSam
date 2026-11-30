@@ -297,9 +297,9 @@
   ],
   "config": {
     "maxArticles": 30,
-    "autoExpireDays": 7,
-    "editorExpireDays": 30,
+    "autoExpireDays": 5,
+    "editorExpireDays": 5,
     "newsJsonPath": "/home/user/DenverSam/data/news.json"
   },
-  "lastUpdated": "2026-11-30T18:42:03.564Z"
+  "lastUpdated": "2026-11-30T18:44:27.736Z"
 }

@@ -12,8 +12,8 @@ const path = require('path');
 // Configuration
 const CONFIG = {
     maxArticles: 30,
-    autoExpireDays: 7,
-    editorExpireDays: 30,
+    autoExpireDays: 5,
+    editorExpireDays: 5,
     newsJsonPath: path.join(__dirname, '..', 'data', 'news.json')
 };
 
