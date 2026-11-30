@@ -15,6 +15,7 @@
       "source": "Visit Denver",
       "date": "2026-11-29",
       "category": "events",
+      "thumbnail": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/clients/denver/2024Drones_Skier_Credit_Everett_McEwan_51544ad7-c8fc-4c70-ae91-c65be2cf3cbf.jpg",
       "link": "https://visitdenver.com/blog/post/denver-events-this-weekend/",
       "status": "new"
     },
@@ -33,6 +34,7 @@
       "source": "Colorado Parent",
       "date": "2026-11-27",
       "category": "events",
+      "thumbnail": "https://coloradoparent.com/wp-content/uploads/2018/11/RAC1812_LetsGo_ZooLights-5.jpg",
       "link": "https://coloradoparent.com/30-magical-holiday-events-in-denver-christmas-lights-santa-visits-markets-more/",
       "status": "new"
     },
@@ -42,6 +44,7 @@
       "source": "RTD Denver",
       "date": "2026-11-26",
       "category": "traffic",
+      "thumbnail": "https://cdn.rtd-denver.com/image/upload/v1793726289/November_2026_21_ydwkjb.png",
       "link": "https://www.rtd-denver.com/community/news/2026/rad-things-to-do-november-2026",
       "status": "new"
     },
@@ -51,6 +54,7 @@
       "source": "Westword",
       "date": "2026-11-25",
       "category": "local",
+      "thumbnail": "https://www.westword.com/wp-content/uploads/sites/2/2025/09/DEN_1320x825-100.jpg",
       "link": "https://www.westword.com/news/colorado-broke-heat-records-this-winter-40849072/",
       "status": "new"
     },
@@ -69,6 +73,7 @@
       "source": "Denver Drop",
       "date": "2026-11-23",
       "category": "events",
+      "thumbnail": "https://denverdrop.com/denver-holiday-events/opengraph-image-cmtdul?22e37ae02124b477",
       "link": "https://denverdrop.com/denver-holiday-events",
       "status": "new"
     }
