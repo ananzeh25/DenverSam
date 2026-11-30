@@ -1,19 +1,4 @@
 {
-  "categoryThumbnails": {
-    "concert": "https://res.cloudinary.com/fvzpsrza/image/upload/w_400,h_250,c_fill,g_auto,q_auto,f_auto/v1796009486/Denver_Sunset_Concert_Skyline.png",
-    "festival": "https://res.cloudinary.com/fvzpsrza/image/upload/w_400,h_250,c_fill,g_auto,q_auto,f_auto/v1796009496/Colorado_Summer_Festival_Lights.png",
-    "holiday": "https://res.cloudinary.com/fvzpsrza/image/upload/w_400,h_250,c_fill,g_auto,q_auto,f_auto/v1796009492/Festive_Snowy_Denver_Skyline_at_Dusk.png",
-    "sports": "https://res.cloudinary.com/fvzpsrza/image/upload/w_400,h_250,c_fill,g_auto,q_auto,f_auto/v1796009500/Denver_Stadium_Sunset_Celebration.png",
-    "market": "https://res.cloudinary.com/fvzpsrza/image/upload/w_400,h_250,c_fill,g_auto,q_auto,f_auto/v1796009505/Vibrant_Rocky_Mountain_Farmers_Market.png",
-    "food": "https://res.cloudinary.com/fvzpsrza/image/upload/w_400,h_250,c_fill,g_auto,q_auto,f_auto/v1796009508/Denver_Brewery_Feast_at_Sunset.png",
-    "theater": "https://res.cloudinary.com/fvzpsrza/image/upload/w_400,h_250,c_fill,g_auto,q_auto,f_auto/v1796009513/Curtains_Open_on_a_Colorful_Stage.png",
-    "outdoor": "https://res.cloudinary.com/fvzpsrza/image/upload/w_400,h_250,c_fill,g_auto,q_auto,f_auto/v1796009517/Sunrise_Trail_Runner_Over_Mountain_Valley.png",
-    "family": "https://res.cloudinary.com/fvzpsrza/image/upload/w_400,h_250,c_fill,g_auto,q_auto,f_auto/v1796009524/Colorado_Park_Festival_Family_Picnic.png",
-    "nightlife": "https://res.cloudinary.com/fvzpsrza/image/upload/w_400,h_250,c_fill,g_auto,q_auto,f_auto/v1796009527/Neon_Denver_Nights_with_Rocky_Mountains.png",
-    "parade": "https://res.cloudinary.com/fvzpsrza/image/upload/w_400,h_250,c_fill,g_auto,q_auto,f_auto/v1796009541/Denver_Downtown_Parade_Celebration.png",
-    "free": "https://res.cloudinary.com/fvzpsrza/image/upload/w_400,h_250,c_fill,g_auto,q_auto,f_auto/v1796009536/Sunny_City_Park_Music_Festival.png",
-    "default": "https://res.cloudinary.com/fvzpsrza/image/upload/w_400,h_250,c_fill,g_auto,q_auto,f_auto/v1796009530/Denver_Sunrise_Calendar_Skyline.png"
-  },
   "events": [
     {
       "id": 1,

@@ -161,6 +161,7 @@
         </div>
     </footer>
 
+    <script src="/script.js"></script>
     <script>
         document.addEventListener('DOMContentLoaded', function() {
             const container = document.getElementById('all-events-container');
@@ -173,8 +174,6 @@
                 .then(data => {
                     const today = new Date();
                     today.setHours(0, 0, 0, 0);
-                    const categoryThumbnails = data.categoryThumbnails || {};
-                    const defaultImage = categoryThumbnails.default || '/media/uploads/event-placeholder.svg';
 
                     const events = data.events
                         .filter(event => new Date(event.date) >= today)
@@ -190,14 +189,12 @@
                         const month = eventDate.toLocaleDateString('en-US', { month: 'short' });
                         const day = eventDate.getDate();
                         const fullDate = eventDate.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' });
-                        // Fallback chain: specific image → category thumbnail → default
-                        const imageUrl = event.image || categoryThumbnails[event.category] || defaultImage;
                         const isExternal = event.link.startsWith('http');
 
                         return `
                             <a href="${event.link}" class="events-page-card" ${isExternal ? 'target="_blank" rel="noopener"' : ''}>
                                 <div class="event-card-image">
-                                    <img src="${imageUrl}" alt="${event.title}" loading="lazy" onerror="this.src='${defaultImage}'">
+                                    ${getCategoryVisual(event.category)}
                                     <div class="event-date-badge">
                                         <span class="month">${month}</span>
                                         <span class="day">${day}</span>
@@ -218,6 +215,5 @@
                 });
         });
     </script>
-    <script src="/script.js"></script>
 </body>
 </html>

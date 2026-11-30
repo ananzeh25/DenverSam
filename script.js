@@ -597,8 +597,93 @@ if (header && window.innerWidth > 768) {
 
 /**
  * Events Widget - Shows upcoming events, auto-removes expired ones
- * Uses category-based thumbnail fallbacks
+ * Uses CSS/SVG-based category cards (no external images)
  */
+
+// Category configuration - centralized styling and icons
+const EVENT_CATEGORIES = {
+    concert: {
+        label: 'Music',
+        icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>'
+    },
+    festival: {
+        label: 'Festival',
+        icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M5.8 11.3L2 22l10.7-3.8M15 3l5 5-7 7-5-5 7-7z"/><path d="M9 12l-4.5 4.5M15.5 6.5l3 3"/></svg>'
+    },
+    holiday: {
+        label: 'Holiday',
+        icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M2 12h2M6.5 6.5l1.4 1.4M12 2v2M17.5 6.5l-1.4 1.4M22 12h-2"/><path d="M12 8a4 4 0 0 0-4 4c0 1.5.8 2.8 2 3.5V17a2 2 0 0 0 4 0v-1.5c1.2-.7 2-2 2-3.5a4 4 0 0 0-4-4z"/><path d="M10 17v2a2 2 0 0 0 4 0v-2"/></svg>'
+    },
+    sports: {
+        label: 'Sports',
+        icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>'
+    },
+    market: {
+        label: 'Market',
+        icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>'
+    },
+    food: {
+        label: 'Dining',
+        icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2v0a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3zm0 0v7"/></svg>'
+    },
+    theater: {
+        label: 'Arts',
+        icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.555C21.965 6.012 17.461 2 12 2z"/><circle cx="7.5" cy="10" r="1.5"/><circle cx="12" cy="7.5" r="1.5"/><circle cx="16.5" cy="10" r="1.5"/></svg>'
+    },
+    outdoor: {
+        label: 'Outdoors',
+        icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="m8 3 4 8 5-5 5 15H2L8 3z"/></svg>'
+    },
+    family: {
+        label: 'Family',
+        icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>'
+    },
+    parade: {
+        label: 'Parade',
+        icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>'
+    },
+    nightlife: {
+        label: 'Nightlife',
+        icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9z"/></svg>'
+    },
+    free: {
+        label: 'Free',
+        icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.287 1.288L3 12l5.8 1.9a2 2 0 0 1 1.288 1.287L12 21l1.9-5.8a2 2 0 0 1 1.287-1.288L21 12l-5.8-1.9a2 2 0 0 1-1.288-1.287Z"/></svg>'
+    },
+    default: {
+        label: 'Event',
+        icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>'
+    }
+};
+
+// Normalize category names
+function normalizeCategory(category) {
+    if (!category) return 'default';
+    const normalized = category.toLowerCase().trim();
+    const aliases = {
+        'concerts': 'concert', 'music': 'concert', 'live music': 'concert',
+        'festivals': 'festival', 'fair': 'festival', 'fairs': 'festival',
+        'holidays': 'holiday', 'seasonal': 'holiday',
+        'sports': 'sports', 'games': 'sports', 'game': 'sports',
+        'markets': 'market', 'farmers market': 'market',
+        'food': 'food', 'drink': 'food', 'dining': 'food', 'restaurant': 'food',
+        'theater': 'theater', 'theatre': 'theater', 'arts': 'theater', 'culture': 'theater',
+        'outdoor': 'outdoor', 'outdoors': 'outdoor', 'recreation': 'outdoor', 'hiking': 'outdoor',
+        'family': 'family', 'kids': 'family', 'children': 'family',
+        'parade': 'parade', 'parades': 'parade', 'celebration': 'parade',
+        'nightlife': 'nightlife', 'entertainment': 'nightlife', 'club': 'nightlife',
+        'free': 'free'
+    };
+    return aliases[normalized] || (EVENT_CATEGORIES[normalized] ? normalized : 'default');
+}
+
+// Generate category visual HTML
+function getCategoryVisual(category) {
+    const cat = normalizeCategory(category);
+    const config = EVENT_CATEGORIES[cat] || EVENT_CATEGORIES.default;
+    return `<div class="event-category-visual" data-category="${cat}">${config.icon}<span class="category-label">${config.label}</span></div>`;
+}
+
 function initEventsWidget() {
     const eventsContainer = document.getElementById('events-container');
     if (!eventsContainer) return;
@@ -611,14 +696,11 @@ function initEventsWidget() {
         .then(data => {
             const today = new Date();
             today.setHours(0, 0, 0, 0);
-            const categoryThumbnails = data.categoryThumbnails || {};
-            const defaultImage = categoryThumbnails.default || '/media/uploads/event-placeholder.svg';
 
-            // Filter only upcoming events
             const upcomingEvents = data.events
                 .filter(event => new Date(event.date) >= today)
                 .sort((a, b) => new Date(a.date) - new Date(b.date))
-                .slice(0, 4); // Show max 4 on homepage
+                .slice(0, 4);
 
             if (upcomingEvents.length === 0) {
                 eventsContainer.innerHTML = '<p style="color: #6b7280;">No upcoming events</p>';
@@ -629,14 +711,12 @@ function initEventsWidget() {
                 const eventDate = new Date(event.date);
                 const month = eventDate.toLocaleDateString('en-US', { month: 'short' });
                 const day = eventDate.getDate();
-                // Fallback chain: specific image → category thumbnail → default
-                const imageUrl = event.image || categoryThumbnails[event.category] || defaultImage;
                 const isExternal = event.link.startsWith('http');
 
                 return `
                     <a href="${event.link}" class="event-card" ${isExternal ? 'target="_blank" rel="noopener"' : ''}>
                         <div class="event-card-image">
-                            <img src="${imageUrl}" alt="${event.title}" loading="lazy" onerror="this.src='${defaultImage}'">
+                            ${getCategoryVisual(event.category)}
                             <div class="event-date-badge">
                                 <span class="month">${month}</span>
                                 <span class="day">${day}</span>

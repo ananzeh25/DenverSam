@@ -398,6 +398,198 @@ select:focus {
     object-fit: cover;
 }
 
+/* Category Visual Cards - Pure CSS/SVG */
+.event-category-visual {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    transition: all 0.3s ease;
+}
+
+.event-category-visual svg {
+    width: 48px;
+    height: 48px;
+    stroke-width: 1.5;
+    transition: transform 0.3s ease;
+}
+
+.event-card:hover .event-category-visual svg {
+    transform: scale(1.1);
+}
+
+.event-category-visual .category-label {
+    font-size: 1.1rem;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    font-family: 'Inter', system-ui, sans-serif;
+}
+
+/* Category color schemes */
+.event-category-visual[data-category="concert"] {
+    background: linear-gradient(135deg, #EAE5F5 0%, #E0D9EE 100%);
+}
+.event-category-visual[data-category="concert"] svg,
+.event-category-visual[data-category="concert"] .category-label {
+    color: #78649B;
+    stroke: #78649B;
+}
+
+.event-category-visual[data-category="festival"] {
+    background: linear-gradient(135deg, #F8E8DB 0%, #F2DFD0 100%);
+}
+.event-category-visual[data-category="festival"] svg,
+.event-category-visual[data-category="festival"] .category-label {
+    color: #AC7956;
+    stroke: #AC7956;
+}
+
+.event-category-visual[data-category="holiday"] {
+    background: linear-gradient(135deg, #E3EDF6 0%, #D8E5F0 100%);
+}
+.event-category-visual[data-category="holiday"] svg,
+.event-category-visual[data-category="holiday"] .category-label {
+    color: #6285A5;
+    stroke: #6285A5;
+}
+
+.event-category-visual[data-category="sports"] {
+    background: linear-gradient(135deg, #DDEBE2 0%, #D2E3D9 100%);
+}
+.event-category-visual[data-category="sports"] svg,
+.event-category-visual[data-category="sports"] .category-label {
+    color: #557B64;
+    stroke: #557B64;
+}
+
+.event-category-visual[data-category="market"] {
+    background: linear-gradient(135deg, #F5EEDC 0%, #EDE5D0 100%);
+}
+.event-category-visual[data-category="market"] svg,
+.event-category-visual[data-category="market"] .category-label {
+    color: #9C864F;
+    stroke: #9C864F;
+}
+
+.event-category-visual[data-category="food"] {
+    background: linear-gradient(135deg, #F4E0DA 0%, #EDD5CE 100%);
+}
+.event-category-visual[data-category="food"] svg,
+.event-category-visual[data-category="food"] .category-label {
+    color: #AC7565;
+    stroke: #AC7565;
+}
+
+.event-category-visual[data-category="theater"] {
+    background: linear-gradient(135deg, #EEE4F0 0%, #E5D9E8 100%);
+}
+.event-category-visual[data-category="theater"] svg,
+.event-category-visual[data-category="theater"] .category-label {
+    color: #97729F;
+    stroke: #97729F;
+}
+
+.event-category-visual[data-category="outdoor"] {
+    background: linear-gradient(135deg, #E0EBDF 0%, #D5E3D4 100%);
+}
+.event-category-visual[data-category="outdoor"] svg,
+.event-category-visual[data-category="outdoor"] .category-label {
+    color: #64836B;
+    stroke: #64836B;
+}
+
+.event-category-visual[data-category="family"] {
+    background: linear-gradient(135deg, #F6E6EC 0%, #EDDCE4 100%);
+}
+.event-category-visual[data-category="family"] svg,
+.event-category-visual[data-category="family"] .category-label {
+    color: #AC758C;
+    stroke: #AC758C;
+}
+
+.event-category-visual[data-category="parade"] {
+    background: linear-gradient(135deg, #F3E8D9 0%, #EBDFCD 100%);
+}
+.event-category-visual[data-category="parade"] svg,
+.event-category-visual[data-category="parade"] .category-label {
+    color: #AC8960;
+    stroke: #AC8960;
+}
+
+.event-category-visual[data-category="nightlife"] {
+    background: linear-gradient(135deg, #DFE2F1 0%, #D4D8E9 100%);
+}
+.event-category-visual[data-category="nightlife"] svg,
+.event-category-visual[data-category="nightlife"] .category-label {
+    color: #727BA7;
+    stroke: #727BA7;
+}
+
+.event-category-visual[data-category="free"] {
+    background: linear-gradient(135deg, #DDEFEA 0%, #D2E7E0 100%);
+}
+.event-category-visual[data-category="free"] svg,
+.event-category-visual[data-category="free"] .category-label {
+    color: #5D9383;
+    stroke: #5D9383;
+}
+
+.event-category-visual[data-category="default"] {
+    background: linear-gradient(135deg, #E5EBF0 0%, #DAE2E9 100%);
+}
+.event-category-visual[data-category="default"] svg,
+.event-category-visual[data-category="default"] .category-label {
+    color: #71869B;
+    stroke: #71869B;
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+    .event-category-visual[data-category="concert"] {
+        background: linear-gradient(135deg, #2D2838 0%, #352F40 100%);
+    }
+    .event-category-visual[data-category="festival"] {
+        background: linear-gradient(135deg, #352C25 0%, #3D332B 100%);
+    }
+    .event-category-visual[data-category="holiday"] {
+        background: linear-gradient(135deg, #252D35 0%, #2B343D 100%);
+    }
+    .event-category-visual[data-category="sports"] {
+        background: linear-gradient(135deg, #252E28 0%, #2B352F 100%);
+    }
+    .event-category-visual[data-category="market"] {
+        background: linear-gradient(135deg, #302C22 0%, #38332A 100%);
+    }
+    .event-category-visual[data-category="food"] {
+        background: linear-gradient(135deg, #352926 0%, #3D302C 100%);
+    }
+    .event-category-visual[data-category="theater"] {
+        background: linear-gradient(135deg, #2E2730 0%, #362E38 100%);
+    }
+    .event-category-visual[data-category="outdoor"] {
+        background: linear-gradient(135deg, #262E27 0%, #2D362F 100%);
+    }
+    .event-category-visual[data-category="family"] {
+        background: linear-gradient(135deg, #30272B 0%, #382E33 100%);
+    }
+    .event-category-visual[data-category="parade"] {
+        background: linear-gradient(135deg, #302A23 0%, #38322A 100%);
+    }
+    .event-category-visual[data-category="nightlife"] {
+        background: linear-gradient(135deg, #26282F 0%, #2D3038 100%);
+    }
+    .event-category-visual[data-category="free"] {
+        background: linear-gradient(135deg, #242E2B 0%, #2B3633 100%);
+    }
+    .event-category-visual[data-category="default"] {
+        background: linear-gradient(135deg, #272B2F 0%, #2E3338 100%);
+    }
+}
+
 .event-date-badge {
     position: absolute;
     top: 10px;
