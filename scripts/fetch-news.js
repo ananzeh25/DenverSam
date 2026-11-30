@@ -127,17 +127,16 @@ function saveNews(newsData) {
 function migrateExistingArticles(articles) {
     const now = new Date();
     return articles.map(article => {
-        // If article doesn't have type, it's an editor article (from old system)
-        if (!article.type) {
-            const expiresAt = new Date(now.getTime() + CONFIG.editorExpireDays * 24 * 60 * 60 * 1000);
-            return {
-                ...article,
-                type: 'editor',
-                addedAt: article.addedAt || now.toISOString(),
-                expiresAt: article.expiresAt || expiresAt.toISOString()
-            };
-        }
-        return article;
+        const expireDays = article.type === 'editor' ? CONFIG.editorExpireDays : CONFIG.autoExpireDays;
+        const addedAt = article.addedAt ? new Date(article.addedAt) : now;
+        const expiresAt = new Date(addedAt.getTime() + expireDays * 24 * 60 * 60 * 1000);
+
+        return {
+            ...article,
+            type: article.type || 'editor',
+            addedAt: article.addedAt || now.toISOString(),
+            expiresAt: expiresAt.toISOString()  // Always recalculate based on config
+        };
     });
 }
 
@@ -159,24 +158,21 @@ function mergeNews(existing, fetched) {
     // Add only new fetched articles
     const newArticles = fetched.filter(article => !existingLinks.has(article.link));
 
-    // Combine: editor articles first (sorted by date), then auto articles (sorted by date)
+    // Combine all articles
     const combined = [...activeExisting, ...newArticles];
 
-    // Sort: pinned first, then editor, then auto, all by date descending
+    // Sort by date descending - newest first, older ones get pushed out
+    // Pinned articles always stay at top
     combined.sort((a, b) => {
         // Pinned articles first
         if (a.pinned && !b.pinned) return -1;
         if (!a.pinned && b.pinned) return 1;
 
-        // Editor articles before auto
-        if (a.type === 'editor' && b.type === 'auto') return -1;
-        if (a.type === 'auto' && b.type === 'editor') return 1;
-
-        // Then by date descending
+        // Then by date descending (newest first)
         return new Date(b.date) - new Date(a.date);
     });
 
-    // Limit to max articles
+    // Limit to max articles - oldest get pushed out when over limit
     return combined.slice(0, CONFIG.maxArticles);
 }
 
