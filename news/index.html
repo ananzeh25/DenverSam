@@ -57,23 +57,15 @@
             padding: 0 20px;
         }
 
-        .news-page-list .news-list {
-            border-radius: 12px;
-        }
-
-        .news-page-list .news-item-thumbnail {
-            width: 120px;
-            height: 84px;
-        }
-
-        .news-page-list .news-item-title {
-            font-size: 1.1rem;
-        }
-
-        @media (max-width: 768px) {
+        /* Desktop: larger thumbnails for full page */
+        @media (min-width: 1025px) {
             .news-page-list .news-item-thumbnail {
-                width: 90px;
-                height: 63px;
+                width: 220px;
+                height: 140px;
+            }
+
+            .news-page-list .news-item-title {
+                font-size: 1.2rem;
             }
         }
     </style>
