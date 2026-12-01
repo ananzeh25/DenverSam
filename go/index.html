@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <title>Denver Sam | Redirecting...</title>
+
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-LLL4VPHMHH"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-LLL4VPHMHH');
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Inter', -apple-system, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #1e3a5f 0%, #0f172a 100%);
+            color: #fff;
+            padding: 20px;
+        }
+
+        .container {
+            text-align: center;
+            max-width: 400px;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 8px;
+            letter-spacing: -0.02em;
+        }
+
+        .tagline {
+            font-size: 0.9rem;
+            opacity: 0.7;
+            margin-bottom: 32px;
+        }
+
+        .message {
+            font-size: 1.1rem;
+            margin-bottom: 24px;
+            line-height: 1.5;
+        }
+
+        .spinner {
+            width: 40px;
+            height: 40px;
+            border: 3px solid rgba(255,255,255,0.2);
+            border-top-color: #fff;
+            border-radius: 50%;
+            animation: spin 0.8s linear infinite;
+            margin: 0 auto 24px;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        .cta {
+            display: inline-block;
+            padding: 12px 24px;
+            background: #fff;
+            color: #1e3a5f;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: transform 0.2s;
+        }
+
+        .cta:hover {
+            transform: scale(1.05);
+        }
+
+        .skip {
+            margin-top: 20px;
+            font-size: 0.8rem;
+            opacity: 0.6;
+        }
+
+        .skip a {
+            color: #fff;
+        }
+
+        .branding {
+            position: fixed;
+            bottom: 20px;
+            font-size: 0.75rem;
+            opacity: 0.5;
+        }
+
+        .branding a {
+            color: #fff;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo">DENVER SAM</div>
+        <div class="tagline">Your Colorado Local Guide</div>
+
+        <div class="spinner"></div>
+
+        <div class="message">
+            Taking you to the article...
+        </div>
+
+        <a href="/" class="cta">Explore Denver Sam</a>
+
+        <div class="skip">
+            Not redirecting? <a href="#" id="direct-link">Click here</a>
+        </div>
+    </div>
+
+    <div class="branding">
+        Shared via <a href="/">Denver Sam</a>
+    </div>
+
+    <script>
+        // Parse URL parameters
+        const params = new URLSearchParams(window.location.search);
+        const targetUrl = params.get('to');
+        const ref = params.get('ref') || 'unknown';
+
+        // Track the referral
+        if (typeof gtag === 'function') {
+            gtag('event', 'referral_visit', {
+                'event_category': 'Referral',
+                'event_label': targetUrl,
+                'referral_source': ref
+            });
+        }
+
+        // Set up direct link
+        const directLink = document.getElementById('direct-link');
+        if (targetUrl) {
+            directLink.href = targetUrl;
+
+            // Auto-redirect after 2 seconds
+            setTimeout(() => {
+                window.location.href = targetUrl;
+            }, 2000);
+        } else {
+            // No target URL, redirect to homepage
+            document.querySelector('.message').textContent = 'Redirecting to Denver Sam...';
+            setTimeout(() => {
+                window.location.href = '/';
+            }, 1500);
+        }
+    </script>
+</body>
+</html>

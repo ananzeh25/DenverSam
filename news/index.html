@@ -116,10 +116,13 @@
             background: #f3f4f6;
         }
 
-        .news-card {
-            display: block;
+        .news-card-wrapper {
             background: #fff;
             margin-bottom: 8px;
+        }
+
+        .news-card {
+            display: block;
             text-decoration: none;
             color: inherit;
         }
@@ -247,6 +250,64 @@
         .news-card-category[data-cat="sports"] { background: #dcfce7; color: #166534; }
         .news-card-category[data-cat="videos"] { background: #fee2e2; color: #991b1b; }
 
+        /* Share button */
+        .news-card-footer {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 8px 16px 12px;
+            border-top: 1px solid #f3f4f6;
+        }
+
+        .news-card-share {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            padding: 8px 14px;
+            border: none;
+            border-radius: 20px;
+            background: #f3f4f6;
+            color: #4b5563;
+            font-size: 0.8rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .news-card-share:hover {
+            background: #e5e7eb;
+            color: #1f2937;
+        }
+
+        .news-card-share:active {
+            transform: scale(0.95);
+        }
+
+        .news-card-share svg {
+            width: 16px;
+            height: 16px;
+        }
+
+        /* Toast notification */
+        .share-toast {
+            position: fixed;
+            bottom: 80px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: #1f2937;
+            color: #fff;
+            padding: 12px 24px;
+            border-radius: 8px;
+            font-size: 0.9rem;
+            z-index: 1000;
+            animation: toastIn 0.3s ease;
+        }
+
+        @keyframes toastIn {
+            from { opacity: 0; transform: translateX(-50%) translateY(20px); }
+            to { opacity: 1; transform: translateX(-50%) translateY(0); }
+        }
+
         /* Hide default header/footer on mobile for cleaner look */
         @media (max-width: 768px) {
             .site-header, .site-footer {
@@ -277,7 +338,7 @@
                 padding: 20px;
             }
 
-            .news-card {
+            .news-card-wrapper {
                 border-radius: 12px;
                 overflow: hidden;
                 box-shadow: 0 1px 3px rgba(0,0,0,0.1);
@@ -349,33 +410,47 @@
 
     <script src="/script.js"></script>
     <script>
-        // Load today's weather
+        // Load today's weather using existing weather function from script.js
         async function loadTodayWeather() {
             const container = document.getElementById('today-weather');
             try {
+                // Use same API as homepage
                 const response = await fetch(
                     'https://api.openweathermap.org/data/2.5/weather?q=Denver,CO,US&units=imperial&appid=4ac5fc2c3b0e51374d21ae9f33dbbba2'
                 );
+
+                if (!response.ok) throw new Error('Weather API error');
                 const data = await response.json();
 
                 const temp = Math.round(data.main.temp);
-                const condition = data.weather[0].main;
+                const condition = data.weather[0].description;
                 const icon = getWeatherEmoji(data.weather[0].icon);
-                const sunrise = new Date(data.sys.sunrise * 1000).toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' });
-                const sunset = new Date(data.sys.sunset * 1000).toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' });
+                const high = Math.round(data.main.temp_max);
+                const low = Math.round(data.main.temp_min);
 
                 container.innerHTML = `
                     <div class="today-weather-main">
                         <span class="today-weather-icon">${icon}</span>
-                        <span class="today-weather-temp">${temp}°</span>
+                        <span class="today-weather-temp">${temp}°F</span>
                     </div>
                     <div class="today-weather-details">
                         <div class="today-weather-condition">${condition}</div>
-                        <div class="today-weather-meta">☀️ ${sunrise} → 🌙 ${sunset}</div>
+                        <div class="today-weather-meta">H: ${high}° L: ${low}° • Denver</div>
                     </div>
                 `;
             } catch (error) {
                 console.error('Weather error:', error);
+                // Show fallback
+                container.innerHTML = `
+                    <div class="today-weather-main">
+                        <span class="today-weather-icon">🌤️</span>
+                        <span class="today-weather-temp">--°F</span>
+                    </div>
+                    <div class="today-weather-details">
+                        <div class="today-weather-condition">Denver Weather</div>
+                        <div class="today-weather-meta">Tap for forecast</div>
+                    </div>
+                `;
             }
         }
 
@@ -394,8 +469,8 @@
             return icons[iconCode] || '☀️';
         }
 
-        // Render news card with subtle no-image
-        function renderNewsCard(item) {
+        // Render news card with share button
+        function renderNewsCard(item, index) {
             const date = new Date(item.date);
             const formattedDate = date.toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
 
@@ -411,23 +486,110 @@
                 ? `<img src="${item.thumbnail}" alt="" class="news-card-image" loading="lazy" onerror="this.outerHTML='<div class=\\'news-card-no-image\\' data-cat=\\'${item.category}\\'></div>'">`
                 : `<div class="news-card-no-image" data-cat="${item.category}"></div>`;
 
+            // Create referral link for sharing
+            const shareData = encodeURIComponent(JSON.stringify({
+                title: item.title,
+                url: item.link,
+                source: item.source
+            }));
+
             return `
-                <a href="${item.link}" class="news-card" target="_blank" rel="noopener"
-                   onclick="trackNewsClick('${item.title.replace(/'/g, "\\'")}', '${item.source}', '${item.category}')">
-                    ${imageHtml}
-                    <div class="news-card-content">
-                        <div class="news-card-source">
-                            ${item.source}
-                            ${badge}
+                <div class="news-card-wrapper">
+                    <a href="${item.link}" class="news-card" target="_blank" rel="noopener"
+                       onclick="trackNewsClick('${item.title.replace(/'/g, "\\'")}', '${item.source}', '${item.category}')">
+                        ${imageHtml}
+                        <div class="news-card-content">
+                            <div class="news-card-source">
+                                ${item.source}
+                                ${badge}
+                            </div>
+                            <h2 class="news-card-title">${item.title}</h2>
+                            <div class="news-card-meta">
+                                <span class="news-card-category" data-cat="${item.category}">${item.category}</span>
+                                <span>${formattedDate}</span>
+                            </div>
                         </div>
-                        <h2 class="news-card-title">${item.title}</h2>
-                        <div class="news-card-meta">
-                            <span class="news-card-category" data-cat="${item.category}">${item.category}</span>
-                            <span>${formattedDate}</span>
-                        </div>
+                    </a>
+                    <div class="news-card-footer">
+                        <span style="font-size: 0.75rem; color: #9ca3af;">${item.source}</span>
+                        <button class="news-card-share" onclick="shareArticle('${item.title.replace(/'/g, "\\'")}', '${item.link}', '${item.source}')">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 12v8a2 2 0 002 2h12a2 2 0 002-2v-8"/>
+                                <polyline points="16 6 12 2 8 6"/>
+                                <line x1="12" y1="2" x2="12" y2="15"/>
+                            </svg>
+                            Share
+                        </button>
                     </div>
-                </a>
+                </div>
             `;
+        }
+
+        // Share article with referral link
+        async function shareArticle(title, originalUrl, source) {
+            event.stopPropagation();
+
+            // Create referral URL that goes through Denver Sam
+            const referralUrl = `https://denversam.com/go/?to=${encodeURIComponent(originalUrl)}&ref=share`;
+            const shareText = `${title} — via Denver Sam`;
+
+            // Try native share API first (mobile)
+            if (navigator.share) {
+                try {
+                    await navigator.share({
+                        title: title,
+                        text: shareText,
+                        url: referralUrl
+                    });
+                    showToast('Thanks for sharing!');
+                    trackShare(title, source);
+                    return;
+                } catch (err) {
+                    if (err.name !== 'AbortError') {
+                        console.error('Share error:', err);
+                    }
+                }
+            }
+
+            // Fallback: copy to clipboard
+            try {
+                await navigator.clipboard.writeText(`${shareText}\n${referralUrl}`);
+                showToast('Link copied! Ready to share');
+                trackShare(title, source);
+            } catch (err) {
+                // Final fallback: show share options
+                showShareOptions(title, referralUrl);
+            }
+        }
+
+        function showToast(message) {
+            const existing = document.querySelector('.share-toast');
+            if (existing) existing.remove();
+
+            const toast = document.createElement('div');
+            toast.className = 'share-toast';
+            toast.textContent = message;
+            document.body.appendChild(toast);
+
+            setTimeout(() => toast.remove(), 3000);
+        }
+
+        function trackShare(title, source) {
+            if (typeof gtag === 'function') {
+                gtag('event', 'share', {
+                    'event_category': 'News',
+                    'event_label': title,
+                    'news_source': source
+                });
+            }
+        }
+
+        function showShareOptions(title, url) {
+            const encoded = encodeURIComponent(url);
+            const textEncoded = encodeURIComponent(title + ' — via Denver Sam');
+
+            // Open Twitter/X as fallback
+            window.open(`https://twitter.com/intent/tweet?text=${textEncoded}&url=${encoded}`, '_blank', 'width=550,height=420');
         }
 
         // Load and render news
