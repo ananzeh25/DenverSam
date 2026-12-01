@@ -221,7 +221,11 @@
         });
     </script>
 
-    <!-- Swipe Navigation: swipe right → home -->
+    <!-- Swipe Navigation: any horizontal swipe → home -->
+    <div class="swipe-hint swipe-hint-left" aria-hidden="true">
+        <span>Home</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+    </div>
     <div class="swipe-hint swipe-hint-right" aria-hidden="true">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
         <span>Home</span>
@@ -246,6 +250,7 @@
             z-index: 1000;
         }
         .swipe-hint svg { width: 16px; height: 16px; }
+        .swipe-hint-left { left: 8px; }
         .swipe-hint-right { right: 8px; }
         .swipe-hint.visible { opacity: 1; }
         @media (min-width: 769px) { .swipe-hint { display: none; } }
@@ -255,7 +260,8 @@
             if (window.innerWidth >= 769) return;
             let startX = 0, startY = 0, distX = 0, distY = 0;
             const threshold = 80;
-            const hint = document.querySelector('.swipe-hint-right');
+            const hintLeft = document.querySelector('.swipe-hint-left');
+            const hintRight = document.querySelector('.swipe-hint-right');
 
             document.addEventListener('touchstart', function(e) {
                 startX = e.touches[0].clientX;
@@ -265,16 +271,19 @@
             document.addEventListener('touchmove', function(e) {
                 distX = e.touches[0].clientX - startX;
                 distY = e.touches[0].clientY - startY;
-                if (distX > 30 && Math.abs(distX) > Math.abs(distY)) {
-                    hint.classList.add('visible');
+                if (Math.abs(distX) > 30 && Math.abs(distX) > Math.abs(distY)) {
+                    if (distX < 0) { hintLeft.classList.add('visible'); hintRight.classList.remove('visible'); }
+                    else { hintRight.classList.add('visible'); hintLeft.classList.remove('visible'); }
                 } else {
-                    hint.classList.remove('visible');
+                    hintLeft.classList.remove('visible');
+                    hintRight.classList.remove('visible');
                 }
             }, { passive: true });
 
             document.addEventListener('touchend', function() {
-                hint.classList.remove('visible');
-                if (distX > threshold && Math.abs(distX) > Math.abs(distY) * 2) {
+                hintLeft.classList.remove('visible');
+                hintRight.classList.remove('visible');
+                if (Math.abs(distX) > threshold && Math.abs(distX) > Math.abs(distY) * 2) {
                     window.location.href = '/';
                 }
                 distX = 0; distY = 0;
