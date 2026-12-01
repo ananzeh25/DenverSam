@@ -540,7 +540,7 @@
 
             return `
                 <div class="news-card-wrapper">
-                    <a href="${item.link}" class="news-card" target="_blank" rel="noopener"
+                    <a href="${item.link}" class="news-card" target="_blank" rel="noopener noreferrer"
                        onclick="trackNewsClick('${item.title.replace(/'/g, "\\'")}', '${item.source}', '${item.category}')">
                         ${imageHtml}
                         <div class="news-card-content">
