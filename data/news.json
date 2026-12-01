@@ -1,6 +1,18 @@
 {
   "news": [
     {
+      "id": 12,
+      "title": "Settlers burn churches in West Bank - ABC News report",
+      "source": "ABC News",
+      "date": "2026-12-01",
+      "category": "videos",
+      "thumbnail": "https://scontent-ord5-2.xx.fbcdn.net/v/t15.5256-10/938830721_1168177126187788_6571174173389341209_n.jpg?_nc_cat=109&ccb=1-7&_nc_sid=596eb7&_nc_ohc=Iq2cCxbHkR8Q7kNvwEFScL5&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&oh=00_AQWZptyBG2D9Y0-AsMFfsGYDsCV20dbCNkjG4hrkoo0tWQ&oe=6B151A9B",
+      "link": "https://www.facebook.com/ABCNews/videos/1168175702854597/",
+      "type": "editor",
+      "addedAt": "2026-12-01T17:30:00.000Z",
+      "expiresAt": "2026-12-06T17:30:00.000Z"
+    },
+    {
       "id": 11,
       "title": "Israeli settlers set fire to church in Palestinian Christian village",
       "source": "Reuters",
