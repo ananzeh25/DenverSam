@@ -11,9 +11,10 @@ const path = require('path');
 
 // Configuration
 const CONFIG = {
-    maxArticles: 30,
+    maxArticles: 50,
     autoExpireDays: 5,
     editorExpireDays: 5,
+    clickedExpireDays: 5,
     newsJsonPath: path.join(__dirname, '..', 'data', 'news.json')
 };
 
@@ -161,19 +162,63 @@ function mergeNews(existing, fetched) {
     // Combine all articles
     const combined = [...activeExisting, ...newArticles];
 
-    // Sort by date descending - newest first, older ones get pushed out
-    // Pinned articles always stay at top
-    combined.sort((a, b) => {
-        // Pinned articles first
-        if (a.pinned && !b.pinned) return -1;
-        if (!a.pinned && b.pinned) return 1;
+    // Separate editor/clicked vs auto articles
+    const editorArticles = combined.filter(a => a.type === 'editor' || a.clicks > 0);
+    const autoArticles = combined.filter(a => a.type === 'auto' && !a.clicks);
 
-        // Then by date descending (newest first)
-        return new Date(b.date) - new Date(a.date);
+    // Sort each group by date
+    editorArticles.sort((a, b) => new Date(b.date) - new Date(a.date));
+    autoArticles.sort((a, b) => new Date(b.date) - new Date(a.date));
+
+    // Spread out auto articles by source (don't stack same source)
+    const spreadAutoArticles = spreadBySource(autoArticles);
+
+    // Interleave: editor, auto, editor, auto...
+    const interleaved = interleaveArticles(editorArticles, spreadAutoArticles);
+
+    // Limit to max articles
+    return interleaved.slice(0, CONFIG.maxArticles);
+}
+
+// Spread articles so same source doesn't appear consecutively
+function spreadBySource(articles) {
+    if (articles.length <= 1) return articles;
+
+    const result = [];
+    const bySource = {};
+
+    // Group by source
+    articles.forEach(a => {
+        if (!bySource[a.source]) bySource[a.source] = [];
+        bySource[a.source].push(a);
     });
 
-    // Limit to max articles - oldest get pushed out when over limit
-    return combined.slice(0, CONFIG.maxArticles);
+    // Round-robin through sources
+    let hasMore = true;
+    while (hasMore) {
+        hasMore = false;
+        for (const source of Object.keys(bySource)) {
+            if (bySource[source].length > 0) {
+                result.push(bySource[source].shift());
+                hasMore = true;
+            }
+        }
+    }
+
+    return result;
+}
+
+// Interleave two arrays: editor, auto, editor, auto...
+function interleaveArticles(editors, autos) {
+    const result = [];
+    const maxLen = Math.max(editors.length, autos.length);
+
+    for (let i = 0; i < maxLen; i++) {
+        if (i < editors.length) result.push(editors[i]);
+        if (i < autos.length) result.push(autos[i]);
+    }
+
+    return result;
 }
 
 async function main() {

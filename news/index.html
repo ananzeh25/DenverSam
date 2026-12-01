@@ -7,7 +7,7 @@
     <link rel="canonical" href="https://denversam.com/news/">
     <link rel="icon" type="image/svg+xml" href="/favicon.svg">
     <link rel="icon" type="image/x-icon" href="/favicon.ico">
-    <title>Denver News Headlines | Denver Sam</title>
+    <title>Denver News | Denver Sam</title>
 
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-LLL4VPHMHH"></script>
     <script>
@@ -24,54 +24,232 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
     <style>
-        /* Match homepage news section styling */
-        .news-page-section {
-            padding: 40px 20px;
-            max-width: 1200px;
-            margin: 0 auto;
+        /* Mobile-first news page - Google News style */
+        .news-page-header {
+            padding: 16px;
+            background: #fff;
+            border-bottom: 1px solid #e5e7eb;
         }
 
-        .news-page-filters {
-            margin-bottom: 24px;
+        .news-page-logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #1f2937;
+            text-decoration: none;
+        }
+
+        /* Today's weather widget - compact */
+        .today-weather {
             display: flex;
-            gap: 10px;
-            flex-wrap: wrap;
+            align-items: center;
+            gap: 16px;
+            padding: 16px;
+            background: linear-gradient(135deg, #0369a1 0%, #0284c7 100%);
+            color: #fff;
+        }
+
+        .today-weather-main {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .today-weather-temp {
+            font-size: 2.5rem;
+            font-weight: 300;
+            line-height: 1;
+        }
+
+        .today-weather-icon {
+            font-size: 2rem;
+        }
+
+        .today-weather-details {
+            flex: 1;
+        }
+
+        .today-weather-condition {
+            font-size: 1rem;
+            font-weight: 500;
+        }
+
+        .today-weather-meta {
+            font-size: 0.8rem;
+            opacity: 0.9;
+        }
+
+        /* Filter pills - horizontal scroll */
+        .news-filters {
+            display: flex;
+            gap: 8px;
+            padding: 12px 16px;
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+            background: #fff;
+            border-bottom: 1px solid #e5e7eb;
+        }
+
+        .news-filters::-webkit-scrollbar {
+            display: none;
         }
 
         .news-filter-btn {
             padding: 8px 16px;
-            border: 2px solid #e5e7eb;
+            border: 1px solid #e5e7eb;
             border-radius: 20px;
             background: #fff;
             cursor: pointer;
             font-size: 0.85rem;
             font-weight: 500;
+            white-space: nowrap;
             transition: all 0.2s;
         }
 
-        .news-filter-btn:hover,
         .news-filter-btn.active {
-            border-color: #0369a1;
-            background: #f0f9ff;
-            color: #0369a1;
+            background: #1f2937;
+            color: #fff;
+            border-color: #1f2937;
         }
 
-        /* Desktop: larger thumbnails for full page */
-        @media (min-width: 1025px) {
-            .news-page-section .news-item-thumbnail {
-                width: 220px;
-                height: 140px;
+        /* News feed - full width cards */
+        .news-feed {
+            background: #f3f4f6;
+        }
+
+        .news-card {
+            display: block;
+            background: #fff;
+            margin-bottom: 8px;
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .news-card-image {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            display: block;
+        }
+
+        /* Subtle no-image placeholder */
+        .news-card-no-image {
+            width: 100%;
+            height: 120px;
+            background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .news-card-no-image svg {
+            width: 40px;
+            height: 40px;
+            opacity: 0.3;
+        }
+
+        .news-card-content {
+            padding: 12px 16px 16px;
+        }
+
+        .news-card-source {
+            font-size: 0.75rem;
+            font-weight: 600;
+            color: #0369a1;
+            text-transform: uppercase;
+            letter-spacing: 0.03em;
+            margin-bottom: 6px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .news-card-badge {
+            font-size: 0.65rem;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-weight: 700;
+        }
+
+        .news-card-badge.pick {
+            background: #dbeafe;
+            color: #1e40af;
+        }
+
+        .news-card-badge.popular {
+            background: #fce7f3;
+            color: #be185d;
+        }
+
+        .news-card-title {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: #1f2937;
+            line-height: 1.4;
+            margin: 0 0 8px 0;
+        }
+
+        .news-card-meta {
+            font-size: 0.8rem;
+            color: #6b7280;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .news-card-category {
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-size: 0.7rem;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+
+        .news-card-category[data-cat="weather"] { background: #fef3c7; color: #92400e; }
+        .news-card-category[data-cat="traffic"] { background: #ffedd5; color: #c2410c; }
+        .news-card-category[data-cat="local"] { background: #dbeafe; color: #1e40af; }
+        .news-card-category[data-cat="events"] { background: #e0e7ff; color: #4338ca; }
+        .news-card-category[data-cat="sports"] { background: #dcfce7; color: #166534; }
+        .news-card-category[data-cat="videos"] { background: #fee2e2; color: #991b1b; }
+
+        /* Hide default header/footer on mobile for cleaner look */
+        @media (max-width: 768px) {
+            .site-header, .site-footer {
+                display: none;
             }
 
-            .news-page-section .news-item-title {
-                font-size: 1.2rem;
+            .news-page-header {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+            }
+
+            .news-page-back {
+                font-size: 1.5rem;
+                color: #1f2937;
+                text-decoration: none;
+            }
+        }
+
+        @media (min-width: 769px) {
+            .news-page-header {
+                display: none;
+            }
+
+            .news-feed {
+                max-width: 600px;
+                margin: 0 auto;
+                padding: 20px;
+            }
+
+            .news-card {
+                border-radius: 12px;
+                overflow: hidden;
+                box-shadow: 0 1px 3px rgba(0,0,0,0.1);
             }
         }
     </style>
 </head>
 <body>
-    <a class="skip-link visually-hidden" href="#main-content">Skip to main content</a>
-
     <header class="site-header" role="banner">
         <div class="header-container">
             <a href="/" class="site-logo" aria-label="Denver Sam - Home">DENVER SAM</a>
@@ -85,47 +263,41 @@
             </nav>
             <button class="mobile-menu-toggle" aria-label="Open mobile menu" aria-expanded="false" aria-controls="mobile-menu"><span aria-hidden="true">☰</span></button>
         </div>
-        <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation" aria-hidden="true">
-            <button class="mobile-menu-close" aria-label="Close mobile menu"><span aria-hidden="true">×</span></button>
-            <div class="mobile-menu-content">
-                <nav><ul role="list">
-                    <li><a href="/">Home</a></li>
-                    <li><a href="/denver">Denver</a></li>
-                    <li><a href="/news/">News</a></li>
-                    <li><a href="/events/">Events</a></li>
-                    <li><a href="/estes-park">Estes Park</a></li>
-                    <li><a href="/boulder">Boulder</a></li>
-                </ul></nav>
-            </div>
-        </nav>
     </header>
 
-    <main class="site-main" id="main-content" role="main">
-        <section class="hero-section" style="padding: 60px 20px;">
-            <div class="hero-container">
-                <h1 class="hero-title">Denver News</h1>
-                <p class="hero-subtitle">Local headlines, weather, traffic & events</p>
-            </div>
-        </section>
+    <!-- Mobile header -->
+    <div class="news-page-header">
+        <a href="/" class="news-page-back">←</a>
+        <a href="/" class="news-page-logo">Denver Sam</a>
+        <span style="width: 24px;"></span>
+    </div>
 
-        <!--
-            NEWS PAGE
-            Documentation: docs/news.md
-            Read docs/news.md before making changes.
-        -->
-        <section class="news-page-section">
-            <div class="news-page-filters">
-                <button class="news-filter-btn active" data-filter="all">All News</button>
-                <button class="news-filter-btn" data-filter="weather">Weather</button>
-                <button class="news-filter-btn" data-filter="traffic">Traffic</button>
-                <button class="news-filter-btn" data-filter="events">Events</button>
-                <button class="news-filter-btn" data-filter="local">Local</button>
-            </div>
+    <!-- Today's Weather -->
+    <div class="today-weather" id="today-weather">
+        <div class="today-weather-main">
+            <span class="today-weather-icon">☀️</span>
+            <span class="today-weather-temp">--°</span>
+        </div>
+        <div class="today-weather-details">
+            <div class="today-weather-condition">Loading...</div>
+            <div class="today-weather-meta">Denver, CO</div>
+        </div>
+    </div>
 
-            <div class="news-list" id="all-news-container">
-                <!-- News loaded by JavaScript -->
-            </div>
-        </section>
+    <!-- Filter pills -->
+    <div class="news-filters">
+        <button class="news-filter-btn active" data-filter="all">All</button>
+        <button class="news-filter-btn" data-filter="local">Local</button>
+        <button class="news-filter-btn" data-filter="weather">Weather</button>
+        <button class="news-filter-btn" data-filter="traffic">Traffic</button>
+        <button class="news-filter-btn" data-filter="events">Events</button>
+        <button class="news-filter-btn" data-filter="sports">Sports</button>
+        <button class="news-filter-btn" data-filter="videos">Videos</button>
+    </div>
+
+    <!-- News Feed -->
+    <main class="news-feed" id="news-feed">
+        <!-- News loaded by JavaScript -->
     </main>
 
     <footer class="site-footer" role="contentinfo">
@@ -141,68 +313,119 @@
 
     <script src="/script.js"></script>
     <script>
+        // Load today's weather
+        async function loadTodayWeather() {
+            const container = document.getElementById('today-weather');
+            try {
+                const response = await fetch(
+                    'https://api.openweathermap.org/data/2.5/weather?q=Denver,CO,US&units=imperial&appid=4ac5fc2c3b0e51374d21ae9f33dbbba2'
+                );
+                const data = await response.json();
+
+                const temp = Math.round(data.main.temp);
+                const condition = data.weather[0].main;
+                const icon = getWeatherEmoji(data.weather[0].icon);
+                const sunrise = new Date(data.sys.sunrise * 1000).toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' });
+                const sunset = new Date(data.sys.sunset * 1000).toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' });
+
+                container.innerHTML = `
+                    <div class="today-weather-main">
+                        <span class="today-weather-icon">${icon}</span>
+                        <span class="today-weather-temp">${temp}°</span>
+                    </div>
+                    <div class="today-weather-details">
+                        <div class="today-weather-condition">${condition}</div>
+                        <div class="today-weather-meta">☀️ ${sunrise} → 🌙 ${sunset}</div>
+                    </div>
+                `;
+            } catch (error) {
+                console.error('Weather error:', error);
+            }
+        }
+
+        function getWeatherEmoji(iconCode) {
+            const icons = {
+                '01d': '☀️', '01n': '🌙',
+                '02d': '⛅', '02n': '☁️',
+                '03d': '☁️', '03n': '☁️',
+                '04d': '☁️', '04n': '☁️',
+                '09d': '🌧️', '09n': '🌧️',
+                '10d': '🌦️', '10n': '🌧️',
+                '11d': '⛈️', '11n': '⛈️',
+                '13d': '❄️', '13n': '❄️',
+                '50d': '🌫️', '50n': '🌫️'
+            };
+            return icons[iconCode] || '☀️';
+        }
+
+        // Render news card with subtle no-image
+        function renderNewsCard(item) {
+            const date = new Date(item.date);
+            const formattedDate = date.toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
+
+            let badge = '';
+            if (item.type === 'editor') {
+                badge = '<span class="news-card-badge pick">PICK</span>';
+            } else if (item.clicks > 0) {
+                badge = `<span class="news-card-badge popular">♥ ${item.clicks}</span>`;
+            }
+
+            const imageHtml = item.thumbnail
+                ? `<img src="${item.thumbnail}" alt="" class="news-card-image" loading="lazy" onerror="this.outerHTML='<div class=\\'news-card-no-image\\'><svg viewBox=\\'0 0 24 24\\' fill=\\'none\\' stroke=\\'currentColor\\'><rect x=\\'3\\' y=\\'3\\' width=\\'18\\' height=\\'18\\' rx=\\'2\\'/><circle cx=\\'8.5\\' cy=\\'8.5\\' r=\\'1.5\\'/><path d=\\'M21 15l-5-5L5 21\\'/></svg></div>'">`
+                : `<div class="news-card-no-image"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg></div>`;
+
+            return `
+                <a href="${item.link}" class="news-card" target="_blank" rel="noopener"
+                   onclick="trackNewsClick('${item.title.replace(/'/g, "\\'")}', '${item.source}', '${item.category}')">
+                    ${imageHtml}
+                    <div class="news-card-content">
+                        <div class="news-card-source">
+                            ${item.source}
+                            ${badge}
+                        </div>
+                        <h2 class="news-card-title">${item.title}</h2>
+                        <div class="news-card-meta">
+                            <span class="news-card-category" data-cat="${item.category}">${item.category}</span>
+                            <span>${formattedDate}</span>
+                        </div>
+                    </div>
+                </a>
+            `;
+        }
+
+        // Load and render news
         document.addEventListener('DOMContentLoaded', function() {
-            const container = document.getElementById('all-news-container');
+            loadTodayWeather();
+
+            const container = document.getElementById('news-feed');
             const filterBtns = document.querySelectorAll('.news-filter-btn');
             let allNews = [];
 
             fetch('/data/news.json')
-                .then(response => {
-                    if (!response.ok) throw new Error('Failed to load news');
-                    return response.json();
-                })
+                .then(response => response.json())
                 .then(data => {
-                    // Filter out expired articles
                     allNews = filterActiveNews(data.news || []);
                     renderNews(allNews);
                 })
                 .catch(error => {
-                    console.error('Error loading news:', error);
-                    container.innerHTML = '<p style="padding: 20px;">News coming soon</p>';
+                    console.error('Error:', error);
+                    container.innerHTML = '<p style="padding: 20px; text-align: center;">News coming soon</p>';
                 });
 
-            function renderNews(newsItems) {
-                if (newsItems.length === 0) {
-                    container.innerHTML = '<p style="padding: 20px; color: #6b7280;">No news in this category</p>';
+            function renderNews(items) {
+                if (items.length === 0) {
+                    container.innerHTML = '<p style="padding: 40px; text-align: center; color: #6b7280;">No news in this category</p>';
                     return;
                 }
-
-                container.innerHTML = newsItems.map(item => {
-                    const date = new Date(item.date);
-                    const formattedDate = date.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
-
-                    return `
-                        <a href="${item.link}" class="news-item" target="_blank" rel="noopener"
-                           onclick="trackNewsClick('${item.title.replace(/'/g, "\\'")}', '${item.source}', '${item.category}')">
-                            <div class="news-item-thumbnail">
-                                ${getNewsThumbnail(item)}
-                            </div>
-                            <div class="news-item-content">
-                                <span class="news-item-source">${item.source.toUpperCase()}</span>
-                                <h3 class="news-item-title">${item.title}</h3>
-                                <p class="news-item-date">${formattedDate}</p>
-                            </div>
-                            <div class="news-item-actions">
-                                <span class="news-category-tag" data-category="${item.category}">${item.category}</span>
-                                ${getNewsStatusBadge(item)}
-                            </div>
-                        </a>
-                    `;
-                }).join('');
+                container.innerHTML = items.map(renderNewsCard).join('');
             }
 
-            // Filter functionality
             filterBtns.forEach(btn => {
                 btn.addEventListener('click', function() {
                     filterBtns.forEach(b => b.classList.remove('active'));
                     this.classList.add('active');
-
                     const filter = this.dataset.filter;
-                    if (filter === 'all') {
-                        renderNews(allNews);
-                    } else {
-                        renderNews(allNews.filter(item => item.category === filter));
-                    }
+                    renderNews(filter === 'all' ? allNews : allNews.filter(item => item.category === filter));
                 });
             });
         });

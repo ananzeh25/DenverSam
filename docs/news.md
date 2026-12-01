@@ -236,7 +236,14 @@ GitHub Actions (every 6 hours)
 | Type | Lifespan | Badge |
 |------|----------|-------|
 | Editor (manual) | 5 days | Blue "PICK" |
-| Auto (RSS) | 5 days | Green "NEW" |
+| Auto (RSS) | 5 days | - |
+| Clicked articles | 5 days | Pink "♥" |
+
+### Article Ordering
+
+1. **Interleaved**: Editor/clicked articles alternate with auto articles
+2. **Source spread**: Same source doesn't stack (Denver7 → FOX31 → 9NEWS → Denver7...)
+3. **Max 50 articles** on news page
 
 ### Running the Fetch Script
 
@@ -264,12 +271,28 @@ node scripts/fetch-news.js
 }
 ```
 
+## News Page Design (Mobile-First)
+
+The `/news/` page is optimized for mobile with a Google News-style layout:
+
+1. **Header**: Back arrow + logo (mobile only)
+2. **Today's Weather**: Compact widget with temp, condition, sunrise/sunset
+3. **Filter Pills**: Horizontal scroll (All, Local, Weather, Traffic, Events, Sports, Videos)
+4. **News Cards**: Full-width images, edge-to-edge on mobile
+
+### No-Image Fallback
+
+Instead of intrusive "NO IMAGE" text, uses a subtle gradient with a small image icon:
+- Light gray gradient background
+- Small SVG image placeholder icon
+- Minimal visual impact
+
 ## Notes
-- Source displayed in blue, uppercase
 - Homepage shows max 5 active articles
-- News page shows all active articles (up to 30)
+- News page shows up to 50 articles
 - Expired articles are automatically filtered out
 - Editor articles show blue "PICK" badge
-- Auto articles show green "NEW" badge
-- Set `clicks: 42` for popular articles (shows pink ♥ 42)
-- Thumbnails are optional - falls back to gray "NO IMAGE" placeholder
+- Clicked articles show pink "♥" badge
+- Thumbnails are optional - falls back to subtle placeholder
+- Sources spread out (no stacking same source)
+- Editor/clicked alternate with auto articles

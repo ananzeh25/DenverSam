@@ -25,52 +25,17 @@
       "expiresAt": "2026-12-06T15:10:03.172Z"
     },
     {
-      "id": "auto-denver7-5myyfd",
-      "title": "Officials still searching for answers nine years after murder of Maggie Long",
-      "source": "Denver7",
-      "date": "2026-12-01",
-      "category": "local",
-      "thumbnail": "https://ewscripps.brightspotcdn.com/8e/e6/3bb20aab40d5966b02cd0c1dac91/maggie-long.JPG",
-      "link": "https://www.denver7.com/news/crime/officials-still-searching-for-answers-nine-years-after-murder-of-maggie-long",
-      "type": "auto",
-      "addedAt": "2026-12-01T15:10:03.172Z",
-      "expiresAt": "2026-12-06T15:10:03.172Z"
-    },
-    {
-      "id": "auto-denver7-el0j2",
-      "title": "Driving You Crazy: What's with all the big black screens located all along the new section of I-70?",
-      "source": "Denver7",
-      "date": "2026-12-01",
-      "category": "local",
-      "thumbnail": null,
-      "link": "https://www.denver7.com/traffic/driving-you-crazy/driving-you-crazy-whats-with-all-the-big-black-screens-located-all-along-the-new-section-of-i-70",
-      "type": "auto",
-      "addedAt": "2026-12-01T15:10:03.172Z",
-      "expiresAt": "2026-12-06T15:10:03.172Z"
-    },
-    {
-      "id": "auto-denver7-h17bke",
-      "title": "More people are starting businesses in Denver, and a new chamber of commerce wants to help them succeed",
-      "source": "Denver7",
-      "date": "2026-12-01",
-      "category": "local",
-      "thumbnail": "https://ewscripps.brightspotcdn.com/25/86/17049ccd4e2ab5ba35975ae3c7bf/arica-and-candice.jpg",
-      "link": "https://www.denver7.com/news/local-news/more-people-are-starting-businesses-in-denver-and-a-new-chamber-of-commerce-wants-to-help-them-succeed",
-      "type": "auto",
-      "addedAt": "2026-12-01T15:10:03.172Z",
-      "expiresAt": "2026-12-06T15:10:03.172Z"
-    },
-    {
-      "id": "auto-denver7-dxf3l1",
-      "title": "John Collins scores season-high 33 points and banged-up Pistons beat short-handed Nuggets 112-99",
-      "source": "Denver7",
-      "date": "2026-12-01",
-      "category": "local",
-      "thumbnail": null,
-      "link": "https://www.denver7.com/sports/nuggets/john-collins-scores-season-high-33-points-and-banged-up-pistons-beat-short-handed-nuggets-112-99",
-      "type": "auto",
-      "addedAt": "2026-12-01T15:10:03.172Z",
-      "expiresAt": "2026-12-06T15:10:03.172Z"
+      "id": 9,
+      "title": "UPS Semi Truck Loses Control On I-70 Snow",
+      "source": "YouTube",
+      "date": "2026-11-30",
+      "category": "traffic",
+      "thumbnail": "https://i.ytimg.com/vi/bbI48Zoe_Uw/hqdefault.jpg",
+      "link": "https://youtube.com/shorts/bbI48Zoe_Uw",
+      "status": "new",
+      "type": "editor",
+      "addedAt": "2026-11-30T18:42:03.564Z",
+      "expiresAt": "2026-12-05T18:42:03.564Z"
     },
     {
       "id": "auto-fox31-c67xpb",
@@ -80,54 +45,6 @@
       "category": "local",
       "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/6b0eb88278b716.85587041.jpeg?w=900",
       "link": "https://kdvr.com/news/money/ap-nvidias-jensen-huang-to-appear-for-questioning-on-capitol-hill-as-probes-begin/",
-      "type": "auto",
-      "addedAt": "2026-12-01T15:10:03.257Z",
-      "expiresAt": "2026-12-06T15:10:03.257Z"
-    },
-    {
-      "id": "auto-fox31-7c9wt8",
-      "title": "World markets are mixed after technology stocks led gains on Wall Street",
-      "source": "FOX31",
-      "date": "2026-12-01",
-      "category": "local",
-      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/6b0e956e6df6d1.94381261.jpeg?w=900",
-      "link": "https://kdvr.com/news/money/ap-asian-shares-trade-mixed-after-technology-stocks-led-gains-on-wall-street/",
-      "type": "auto",
-      "addedAt": "2026-12-01T15:10:03.257Z",
-      "expiresAt": "2026-12-06T15:10:03.257Z"
-    },
-    {
-      "id": "auto-fox31-1h1r3z",
-      "title": "Interpol adds Silver Notice to track criminal assets across borders",
-      "source": "FOX31",
-      "date": "2026-12-01",
-      "category": "local",
-      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/6b0e8177ba1e01.06776796.jpeg?w=900",
-      "link": "https://kdvr.com/news/money/ap-interpol-adds-silver-notice-to-track-criminal-assets-across-borders/",
-      "type": "auto",
-      "addedAt": "2026-12-01T15:10:03.257Z",
-      "expiresAt": "2026-12-06T15:10:03.257Z"
-    },
-    {
-      "id": "auto-fox31-76270",
-      "title": "Canadian government detects suspected AI-assisted cyberattack, warns some services may go offline",
-      "source": "FOX31",
-      "date": "2026-12-01",
-      "category": "local",
-      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/11/6b0e5177498f81.83908057.jpeg?w=900",
-      "link": "https://kdvr.com/news/technology/ap-canada-detects-a-suspected-ai-assisted-cyberattack-and-warns-some-services-may-be-taken-offline/",
-      "type": "auto",
-      "addedAt": "2026-12-01T15:10:03.257Z",
-      "expiresAt": "2026-12-06T15:10:03.257Z"
-    },
-    {
-      "id": "auto-fox31-7d3hwj",
-      "title": "Fundraiser announced for families of 3 Lakewood agents injured in line of duty",
-      "source": "FOX31",
-      "date": "2026-12-01",
-      "category": "local",
-      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/11/mc-e1796097849636.png?w=900",
-      "link": "https://kdvr.com/news/local/fundraiser-announced-for-families-of-3-lakewood-agents-injured-in-line-of-duty/",
       "type": "auto",
       "addedAt": "2026-12-01T15:10:03.257Z",
       "expiresAt": "2026-12-06T15:10:03.257Z"
@@ -145,6 +62,30 @@
       "expiresAt": "2026-12-06T15:10:03.252Z"
     },
     {
+      "id": "auto-denver7-5myyfd",
+      "title": "Officials still searching for answers nine years after murder of Maggie Long",
+      "source": "Denver7",
+      "date": "2026-12-01",
+      "category": "local",
+      "thumbnail": "https://ewscripps.brightspotcdn.com/8e/e6/3bb20aab40d5966b02cd0c1dac91/maggie-long.JPG",
+      "link": "https://www.denver7.com/news/crime/officials-still-searching-for-answers-nine-years-after-murder-of-maggie-long",
+      "type": "auto",
+      "addedAt": "2026-12-01T15:10:03.172Z",
+      "expiresAt": "2026-12-06T15:10:03.172Z"
+    },
+    {
+      "id": "auto-fox31-7c9wt8",
+      "title": "World markets are mixed after technology stocks led gains on Wall Street",
+      "source": "FOX31",
+      "date": "2026-12-01",
+      "category": "local",
+      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/6b0e956e6df6d1.94381261.jpeg?w=900",
+      "link": "https://kdvr.com/news/money/ap-asian-shares-trade-mixed-after-technology-stocks-led-gains-on-wall-street/",
+      "type": "auto",
+      "addedAt": "2026-12-01T15:10:03.257Z",
+      "expiresAt": "2026-12-06T15:10:03.257Z"
+    },
+    {
       "id": "auto-youtube-y1thv8",
       "title": "The myColorado app is still down. Here's what we know about the outage.",
       "source": "9NEWS",
@@ -155,6 +96,30 @@
       "type": "auto",
       "addedAt": "2026-12-01T15:10:03.252Z",
       "expiresAt": "2026-12-06T15:10:03.252Z"
+    },
+    {
+      "id": "auto-denver7-el0j2",
+      "title": "Driving You Crazy: What's with all the big black screens located all along the new section of I-70?",
+      "source": "Denver7",
+      "date": "2026-12-01",
+      "category": "local",
+      "thumbnail": null,
+      "link": "https://www.denver7.com/traffic/driving-you-crazy/driving-you-crazy-whats-with-all-the-big-black-screens-located-all-along-the-new-section-of-i-70",
+      "type": "auto",
+      "addedAt": "2026-12-01T15:10:03.172Z",
+      "expiresAt": "2026-12-06T15:10:03.172Z"
+    },
+    {
+      "id": "auto-fox31-1h1r3z",
+      "title": "Interpol adds Silver Notice to track criminal assets across borders",
+      "source": "FOX31",
+      "date": "2026-12-01",
+      "category": "local",
+      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/6b0e8177ba1e01.06776796.jpeg?w=900",
+      "link": "https://kdvr.com/news/money/ap-interpol-adds-silver-notice-to-track-criminal-assets-across-borders/",
+      "type": "auto",
+      "addedAt": "2026-12-01T15:10:03.257Z",
+      "expiresAt": "2026-12-06T15:10:03.257Z"
     },
     {
       "id": "auto-youtube-z1zmi1",
@@ -169,6 +134,30 @@
       "expiresAt": "2026-12-06T15:10:03.252Z"
     },
     {
+      "id": "auto-denver7-h17bke",
+      "title": "More people are starting businesses in Denver, and a new chamber of commerce wants to help them succeed",
+      "source": "Denver7",
+      "date": "2026-12-01",
+      "category": "local",
+      "thumbnail": "https://ewscripps.brightspotcdn.com/25/86/17049ccd4e2ab5ba35975ae3c7bf/arica-and-candice.jpg",
+      "link": "https://www.denver7.com/news/local-news/more-people-are-starting-businesses-in-denver-and-a-new-chamber-of-commerce-wants-to-help-them-succeed",
+      "type": "auto",
+      "addedAt": "2026-12-01T15:10:03.172Z",
+      "expiresAt": "2026-12-06T15:10:03.172Z"
+    },
+    {
+      "id": "auto-fox31-76270",
+      "title": "Canadian government detects suspected AI-assisted cyberattack, warns some services may go offline",
+      "source": "FOX31",
+      "date": "2026-12-01",
+      "category": "local",
+      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/11/6b0e5177498f81.83908057.jpeg?w=900",
+      "link": "https://kdvr.com/news/technology/ap-canada-detects-a-suspected-ai-assisted-cyberattack-and-warns-some-services-may-be-taken-offline/",
+      "type": "auto",
+      "addedAt": "2026-12-01T15:10:03.257Z",
+      "expiresAt": "2026-12-06T15:10:03.257Z"
+    },
+    {
       "id": "auto-youtube-e6wd37",
       "title": "State pushes delays plan to notify myColorado users whose data was impacted by breach",
       "source": "9NEWS",
@@ -179,6 +168,30 @@
       "type": "auto",
       "addedAt": "2026-12-01T15:10:03.252Z",
       "expiresAt": "2026-12-06T15:10:03.252Z"
+    },
+    {
+      "id": "auto-denver7-dxf3l1",
+      "title": "John Collins scores season-high 33 points and banged-up Pistons beat short-handed Nuggets 112-99",
+      "source": "Denver7",
+      "date": "2026-12-01",
+      "category": "local",
+      "thumbnail": null,
+      "link": "https://www.denver7.com/sports/nuggets/john-collins-scores-season-high-33-points-and-banged-up-pistons-beat-short-handed-nuggets-112-99",
+      "type": "auto",
+      "addedAt": "2026-12-01T15:10:03.172Z",
+      "expiresAt": "2026-12-06T15:10:03.172Z"
+    },
+    {
+      "id": "auto-fox31-7d3hwj",
+      "title": "Fundraiser announced for families of 3 Lakewood agents injured in line of duty",
+      "source": "FOX31",
+      "date": "2026-12-01",
+      "category": "local",
+      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/11/mc-e1796097849636.png?w=900",
+      "link": "https://kdvr.com/news/local/fundraiser-announced-for-families-of-3-lakewood-agents-injured-in-line-of-duty/",
+      "type": "auto",
+      "addedAt": "2026-12-01T15:10:03.257Z",
+      "expiresAt": "2026-12-06T15:10:03.257Z"
     },
     {
       "id": "auto-youtube-mx25ov",
@@ -193,19 +206,6 @@
       "expiresAt": "2026-12-06T15:10:03.252Z"
     },
     {
-      "id": 9,
-      "title": "UPS Semi Truck Loses Control On I-70 Snow",
-      "source": "YouTube",
-      "date": "2026-11-30",
-      "category": "traffic",
-      "thumbnail": "https://i.ytimg.com/vi/bbI48Zoe_Uw/hqdefault.jpg",
-      "link": "https://youtube.com/shorts/bbI48Zoe_Uw",
-      "status": "new",
-      "type": "editor",
-      "addedAt": "2026-11-30T18:42:03.564Z",
-      "expiresAt": "2026-12-05T18:42:03.564Z"
-    },
-    {
       "id": "auto-denver7-34afw5",
       "title": "Neighbors of DougCo data center share frustrations with Denver7",
       "source": "Denver7",
@@ -213,30 +213,6 @@
       "category": "local",
       "thumbnail": null,
       "link": "https://www.denver7.com/news/local-news/in-your-community/dougco/neighbors-of-dougco-data-center-share-frustrations-with-denver7",
-      "type": "auto",
-      "addedAt": "2026-11-30T18:42:03.553Z",
-      "expiresAt": "2026-12-05T18:42:03.553Z"
-    },
-    {
-      "id": "auto-denver7-8e215v",
-      "title": "Barnes matches career high with 41 points as Raptors beat Nuggets 118-105",
-      "source": "Denver7",
-      "date": "2026-11-30",
-      "category": "local",
-      "thumbnail": null,
-      "link": "https://www.denver7.com/sports/nuggets/barnes-matches-career-high-with-41-points-as-raptors-beat-nuggets-118-105",
-      "type": "auto",
-      "addedAt": "2026-11-30T18:42:03.553Z",
-      "expiresAt": "2026-12-05T18:42:03.553Z"
-    },
-    {
-      "id": "auto-denver7-nlzkvn",
-      "title": "Left-hander Patrick Sandoval and Colorado Rockies finalize $42 million, 3-year contract",
-      "source": "Denver7",
-      "date": "2026-11-30",
-      "category": "local",
-      "thumbnail": null,
-      "link": "https://www.denver7.com/sports/rockies/left-hander-patrick-sandoval-and-colorado-rockies-finalize-42-million-3-year-contract",
       "type": "auto",
       "addedAt": "2026-11-30T18:42:03.553Z",
       "expiresAt": "2026-12-05T18:42:03.553Z"
@@ -254,54 +230,6 @@
       "expiresAt": "2026-12-05T18:42:03.507Z"
     },
     {
-      "id": "auto-fox31-56aj7k",
-      "title": "US futures rise as Nvidia's Jensen Huang heads to the Hill",
-      "source": "FOX31",
-      "date": "2026-11-30",
-      "category": "local",
-      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/11/6b0d777a337a89.19872575.jpeg?w=900",
-      "link": "https://kdvr.com/news/money/ap-asian-markets-advance-following-last-weeks-rally-on-wall-street/",
-      "type": "auto",
-      "addedAt": "2026-11-30T18:42:03.507Z",
-      "expiresAt": "2026-12-05T18:42:03.507Z"
-    },
-    {
-      "id": "auto-fox31-2untkc",
-      "title": "World's biggest producer Congo suspends export of cobalt critical for rechargeable batteries",
-      "source": "FOX31",
-      "date": "2026-11-30",
-      "category": "local",
-      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/11/6b0d5c80123dc9.14826582.jpeg?w=900",
-      "link": "https://kdvr.com/news/money/ap-worlds-biggest-producer-congo-suspends-export-of-cobalt-critical-for-rechargeable-batteries/",
-      "type": "auto",
-      "addedAt": "2026-11-30T18:42:03.507Z",
-      "expiresAt": "2026-12-05T18:42:03.507Z"
-    },
-    {
-      "id": "auto-fox31-qx43rs",
-      "title": "Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks",
-      "source": "FOX31",
-      "date": "2026-11-30",
-      "category": "local",
-      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/11/6b0d2b5059e625.44900105.jpeg?w=900",
-      "link": "https://kdvr.com/news/health/ap-deaths-in-congos-ebola-outbreak-reach-6000-as-health-workers-endure-attacks/",
-      "type": "auto",
-      "addedAt": "2026-11-30T18:42:03.507Z",
-      "expiresAt": "2026-12-05T18:42:03.507Z"
-    },
-    {
-      "id": "auto-fox31-1e2smg",
-      "title": "China manufacturing contracts as weak domestic spending offsets export demand",
-      "source": "FOX31",
-      "date": "2026-11-30",
-      "category": "local",
-      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/11/6b0d15017ca492.52134471.jpeg?w=900",
-      "link": "https://kdvr.com/news/money/ap-china-manufacturing-contracts-as-weak-domestic-spending-offsets-export-demand/",
-      "type": "auto",
-      "addedAt": "2026-11-30T18:42:03.507Z",
-      "expiresAt": "2026-12-05T18:42:03.507Z"
-    },
-    {
       "id": "auto-youtube-669kmb",
       "title": "It's now Denver's second-latest recorded first snow",
       "source": "9NEWS",
@@ -312,6 +240,30 @@
       "type": "auto",
       "addedAt": "2026-11-30T18:42:03.563Z",
       "expiresAt": "2026-12-05T18:42:03.563Z"
+    },
+    {
+      "id": "auto-denver7-8e215v",
+      "title": "Barnes matches career high with 41 points as Raptors beat Nuggets 118-105",
+      "source": "Denver7",
+      "date": "2026-11-30",
+      "category": "local",
+      "thumbnail": null,
+      "link": "https://www.denver7.com/sports/nuggets/barnes-matches-career-high-with-41-points-as-raptors-beat-nuggets-118-105",
+      "type": "auto",
+      "addedAt": "2026-11-30T18:42:03.553Z",
+      "expiresAt": "2026-12-05T18:42:03.553Z"
+    },
+    {
+      "id": "auto-fox31-56aj7k",
+      "title": "US futures rise as Nvidia's Jensen Huang heads to the Hill",
+      "source": "FOX31",
+      "date": "2026-11-30",
+      "category": "local",
+      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/11/6b0d777a337a89.19872575.jpeg?w=900",
+      "link": "https://kdvr.com/news/money/ap-asian-markets-advance-following-last-weeks-rally-on-wall-street/",
+      "type": "auto",
+      "addedAt": "2026-11-30T18:42:03.507Z",
+      "expiresAt": "2026-12-05T18:42:03.507Z"
     },
     {
       "id": "auto-youtube-pbnaow",
@@ -326,6 +278,30 @@
       "expiresAt": "2026-12-05T18:42:03.563Z"
     },
     {
+      "id": "auto-denver7-nlzkvn",
+      "title": "Left-hander Patrick Sandoval and Colorado Rockies finalize $42 million, 3-year contract",
+      "source": "Denver7",
+      "date": "2026-11-30",
+      "category": "local",
+      "thumbnail": null,
+      "link": "https://www.denver7.com/sports/rockies/left-hander-patrick-sandoval-and-colorado-rockies-finalize-42-million-3-year-contract",
+      "type": "auto",
+      "addedAt": "2026-11-30T18:42:03.553Z",
+      "expiresAt": "2026-12-05T18:42:03.553Z"
+    },
+    {
+      "id": "auto-fox31-2untkc",
+      "title": "World's biggest producer Congo suspends export of cobalt critical for rechargeable batteries",
+      "source": "FOX31",
+      "date": "2026-11-30",
+      "category": "local",
+      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/11/6b0d5c80123dc9.14826582.jpeg?w=900",
+      "link": "https://kdvr.com/news/money/ap-worlds-biggest-producer-congo-suspends-export-of-cobalt-critical-for-rechargeable-batteries/",
+      "type": "auto",
+      "addedAt": "2026-11-30T18:42:03.507Z",
+      "expiresAt": "2026-12-05T18:42:03.507Z"
+    },
+    {
       "id": "auto-youtube-8y2w0z",
       "title": "‘Grand Theft Auto IV’ soundtrack makes history with debut at No. 1",
       "source": "9NEWS",
@@ -338,6 +314,18 @@
       "expiresAt": "2026-12-05T18:42:03.563Z"
     },
     {
+      "id": "auto-fox31-qx43rs",
+      "title": "Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks",
+      "source": "FOX31",
+      "date": "2026-11-30",
+      "category": "local",
+      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/11/6b0d2b5059e625.44900105.jpeg?w=900",
+      "link": "https://kdvr.com/news/health/ap-deaths-in-congos-ebola-outbreak-reach-6000-as-health-workers-endure-attacks/",
+      "type": "auto",
+      "addedAt": "2026-11-30T18:42:03.507Z",
+      "expiresAt": "2026-12-05T18:42:03.507Z"
+    },
+    {
       "id": "auto-youtube-b8zwty",
       "title": "Police search for armed robber who zip-tied coin shop owner in Arvada",
       "source": "9NEWS",
@@ -348,6 +336,18 @@
       "type": "auto",
       "addedAt": "2026-11-30T18:42:03.563Z",
       "expiresAt": "2026-12-05T18:42:03.563Z"
+    },
+    {
+      "id": "auto-fox31-1e2smg",
+      "title": "China manufacturing contracts as weak domestic spending offsets export demand",
+      "source": "FOX31",
+      "date": "2026-11-30",
+      "category": "local",
+      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/11/6b0d15017ca492.52134471.jpeg?w=900",
+      "link": "https://kdvr.com/news/money/ap-china-manufacturing-contracts-as-weak-domestic-spending-offsets-export-demand/",
+      "type": "auto",
+      "addedAt": "2026-11-30T18:42:03.507Z",
+      "expiresAt": "2026-12-05T18:42:03.507Z"
     },
     {
       "id": "auto-youtube-sm7vuy",
@@ -363,10 +363,11 @@
     }
   ],
   "config": {
-    "maxArticles": 30,
+    "maxArticles": 50,
     "autoExpireDays": 5,
     "editorExpireDays": 5,
+    "clickedExpireDays": 5,
     "newsJsonPath": "/home/user/DenverSam/data/news.json"
   },
-  "lastUpdated": "2026-12-01T15:10:03.259Z"
+  "lastUpdated": "2026-12-01T15:26:31.207Z"
 }
