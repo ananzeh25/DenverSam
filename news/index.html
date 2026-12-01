@@ -78,11 +78,11 @@
             opacity: 0.9;
         }
 
-        /* Filter pills - horizontal scroll */
+        /* Filter tabs - clean underline style */
         .news-filters {
             display: flex;
-            gap: 8px;
-            padding: 12px 16px;
+            gap: 0;
+            padding: 0 16px;
             overflow-x: auto;
             -webkit-overflow-scrolling: touch;
             background: #fff;
@@ -94,21 +94,25 @@
         }
 
         .news-filter-btn {
-            padding: 8px 16px;
-            border: 1px solid #e5e7eb;
-            border-radius: 20px;
-            background: #fff;
+            padding: 14px 16px;
+            border: none;
+            border-bottom: 2px solid transparent;
+            background: transparent;
             cursor: pointer;
-            font-size: 0.85rem;
+            font-size: 0.9rem;
             font-weight: 500;
             white-space: nowrap;
+            color: #6b7280;
             transition: all 0.2s;
         }
 
+        .news-filter-btn:hover {
+            color: #1f2937;
+        }
+
         .news-filter-btn.active {
-            background: #1f2937;
-            color: #fff;
-            border-color: #1f2937;
+            color: #0369a1;
+            border-bottom-color: #0369a1;
         }
 
         /* News feed - full width edge-to-edge cards on mobile */
@@ -451,15 +455,15 @@
                 `;
             } catch (error) {
                 console.error('Weather error:', error);
-                // Show fallback
+                // Show fallback - just location, no "tap" text
                 container.innerHTML = `
                     <div class="today-weather-main">
                         <span class="today-weather-icon">🌤️</span>
-                        <span class="today-weather-temp">--°F</span>
+                        <span class="today-weather-temp">--°</span>
                     </div>
                     <div class="today-weather-details">
                         <div class="today-weather-condition">Denver Weather</div>
-                        <div class="today-weather-meta">Tap for forecast</div>
+                        <div class="today-weather-meta">Colorado</div>
                     </div>
                 `;
             }
