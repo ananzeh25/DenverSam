@@ -1,6 +1,18 @@
 {
   "news": [
     {
+      "id": 11,
+      "title": "Israeli settlers set fire to church in Palestinian Christian village",
+      "source": "Reuters",
+      "date": "2026-12-01",
+      "category": "local",
+      "thumbnail": "https://media-cldnry.s-nbcnews.com/image/upload/t_focal-760x428,f_auto,q_auto:best/mpx/2704722219/2026_12/west_bank_church-swabuy.jpg",
+      "link": "https://www.reuters.com/world/middle-east/israeli-settlers-set-fire-church-palestinian-christian-village-2026-12-01/",
+      "type": "editor",
+      "addedAt": "2026-12-01T16:30:00.000Z",
+      "expiresAt": "2026-12-06T16:30:00.000Z"
+    },
+    {
       "id": 10,
       "title": "School buses, hazmats would no longer have to stop at many railroad crossings under DOT proposal",
       "source": "NPR",
