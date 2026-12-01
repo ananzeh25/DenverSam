@@ -220,5 +220,66 @@
                 });
         });
     </script>
+
+    <!-- Swipe Navigation: swipe right → home -->
+    <div class="swipe-hint swipe-hint-right" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+        <span>Home</span>
+    </div>
+    <style>
+        .swipe-hint {
+            position: fixed;
+            top: 50%;
+            transform: translateY(-50%);
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            padding: 12px 8px;
+            background: rgba(0,0,0,0.6);
+            color: #fff;
+            font-size: 0.7rem;
+            font-weight: 500;
+            border-radius: 8px;
+            opacity: 0;
+            transition: opacity 0.3s;
+            pointer-events: none;
+            z-index: 1000;
+        }
+        .swipe-hint svg { width: 16px; height: 16px; }
+        .swipe-hint-right { right: 8px; }
+        .swipe-hint.visible { opacity: 1; }
+        @media (min-width: 769px) { .swipe-hint { display: none; } }
+    </style>
+    <script>
+        (function() {
+            if (window.innerWidth >= 769) return;
+            let startX = 0, startY = 0, distX = 0, distY = 0;
+            const threshold = 80;
+            const hint = document.querySelector('.swipe-hint-right');
+
+            document.addEventListener('touchstart', function(e) {
+                startX = e.touches[0].clientX;
+                startY = e.touches[0].clientY;
+            }, { passive: true });
+
+            document.addEventListener('touchmove', function(e) {
+                distX = e.touches[0].clientX - startX;
+                distY = e.touches[0].clientY - startY;
+                if (distX > 30 && Math.abs(distX) > Math.abs(distY)) {
+                    hint.classList.add('visible');
+                } else {
+                    hint.classList.remove('visible');
+                }
+            }, { passive: true });
+
+            document.addEventListener('touchend', function() {
+                hint.classList.remove('visible');
+                if (distX > threshold && Math.abs(distX) > Math.abs(distY) * 2) {
+                    window.location.href = '/';
+                }
+                distX = 0; distY = 0;
+            }, { passive: true });
+        })();
+    </script>
 </body>
 </html>
