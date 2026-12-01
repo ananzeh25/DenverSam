@@ -529,36 +529,35 @@
         async function shareArticle(title, originalUrl, source) {
             event.stopPropagation();
 
-            // Create referral URL that goes through Denver Sam
-            const referralUrl = `https://denversam.com/go/?to=${encodeURIComponent(originalUrl)}&ref=share`;
-            const shareText = `${title} — via Denver Sam`;
+            // Share original URL so social previews show article's image/title
+            // Add branding to text instead
+            trackShare(title, source);
 
             // Try native share API first (mobile)
             if (navigator.share) {
                 try {
                     await navigator.share({
                         title: title,
-                        text: shareText,
-                        url: referralUrl
+                        text: 'found on denversam.com',
+                        url: originalUrl
                     });
                     showToast('Thanks for sharing!');
-                    trackShare(title, source);
                     return;
                 } catch (err) {
                     if (err.name !== 'AbortError') {
                         console.error('Share error:', err);
                     }
+                    return;
                 }
             }
 
-            // Fallback: copy to clipboard
+            // Fallback: copy to clipboard with branding
             try {
-                await navigator.clipboard.writeText(`${shareText}\n${referralUrl}`);
-                showToast('Link copied! Ready to share');
-                trackShare(title, source);
+                await navigator.clipboard.writeText(`${title}\n${originalUrl}\n\nfound on denversam.com`);
+                showToast('Link copied!');
             } catch (err) {
                 // Final fallback: show share options
-                showShareOptions(title, referralUrl);
+                showShareOptions(title, originalUrl);
             }
         }
 
@@ -586,7 +585,7 @@
 
         function showShareOptions(title, url) {
             const encoded = encodeURIComponent(url);
-            const textEncoded = encodeURIComponent(title + ' — via Denver Sam');
+            const textEncoded = encodeURIComponent(title + '\n\nfound on denversam.com');
 
             // Open Twitter/X as fallback
             window.open(`https://twitter.com/intent/tweet?text=${textEncoded}&url=${encoded}`, '_blank', 'width=550,height=420');
