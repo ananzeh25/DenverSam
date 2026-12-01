@@ -530,7 +530,7 @@
             event.stopPropagation();
 
             // Share original URL so social previews show article's image/title
-            // Add branding to text instead
+            // Don't put a domain in text or Facebook will scrape it instead
             trackShare(title, source);
 
             // Try native share API first (mobile)
@@ -538,7 +538,6 @@
                 try {
                     await navigator.share({
                         title: title,
-                        text: 'found on denversam.com',
                         url: originalUrl
                     });
                     showToast('Thanks for sharing!');
@@ -551,9 +550,9 @@
                 }
             }
 
-            // Fallback: copy to clipboard with branding
+            // Fallback: copy to clipboard
             try {
-                await navigator.clipboard.writeText(`${title}\n${originalUrl}\n\nfound on denversam.com`);
+                await navigator.clipboard.writeText(`${title}\n${originalUrl}`);
                 showToast('Link copied!');
             } catch (err) {
                 // Final fallback: show share options
@@ -585,7 +584,7 @@
 
         function showShareOptions(title, url) {
             const encoded = encodeURIComponent(url);
-            const textEncoded = encodeURIComponent(title + '\n\nfound on denversam.com');
+            const textEncoded = encodeURIComponent(title);
 
             // Open Twitter/X as fallback
             window.open(`https://twitter.com/intent/tweet?text=${textEncoded}&url=${encoded}`, '_blank', 'width=550,height=420');
