@@ -647,11 +647,23 @@
                 .then(data => {
                     allNews = filterActiveNews(data.news || []);
                     renderNews(allNews);
+                    hideEmptyCategories(allNews);
                 })
                 .catch(error => {
                     console.error('Error:', error);
                     container.innerHTML = '<p style="padding: 20px; text-align: center;">News coming soon</p>';
                 });
+
+            // Hide filter tabs for categories with no articles
+            function hideEmptyCategories(news) {
+                const categories = new Set(news.map(item => item.category));
+                filterBtns.forEach(btn => {
+                    const filter = btn.dataset.filter;
+                    if (filter !== 'all' && !categories.has(filter)) {
+                        btn.style.display = 'none';
+                    }
+                });
+            }
 
             function renderNews(items) {
                 if (items.length === 0) {
