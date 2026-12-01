@@ -118,13 +118,17 @@
         /* News feed - full width edge-to-edge cards on mobile */
         .news-feed {
             background: #f3f4f6;
-            padding: 0;
+            padding: 0 !important;
+            margin: 0 !important;
         }
 
         .news-card-wrapper {
             background: #fff;
-            margin: 0 0 1px 0;
+            margin: 0 0 1px 0 !important;
+            padding: 0 !important;
             border-radius: 0 !important;
+            box-shadow: none !important;
+            border: none !important;
         }
 
         .news-card {
@@ -132,6 +136,10 @@
             text-decoration: none;
             color: inherit;
             border-radius: 0 !important;
+            box-shadow: none !important;
+            border: none !important;
+            overflow: visible !important;
+            padding: 0 !important;
         }
 
         .news-card-image {
@@ -139,6 +147,7 @@
             height: 220px;
             object-fit: cover;
             display: block;
+            border-radius: 0 !important;
         }
 
         /* Aesthetic no-image placeholder - abstract gradient pattern */
