@@ -235,6 +235,12 @@
             color: #6b7280;
             display: flex;
             align-items: center;
+            justify-content: space-between;
+        }
+
+        .news-card-meta-left {
+            display: flex;
+            align-items: center;
             gap: 8px;
         }
 
@@ -253,25 +259,17 @@
         .news-card-category[data-cat="sports"] { background: #dcfce7; color: #166534; }
         .news-card-category[data-cat="videos"] { background: #fee2e2; color: #991b1b; }
 
-        /* Share button */
-        .news-card-footer {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            padding: 8px 16px 12px;
-            border-top: 1px solid #f3f4f6;
-        }
-
+        /* Share button - inline with date */
         .news-card-share {
             display: flex;
             align-items: center;
-            gap: 6px;
-            padding: 8px 14px;
+            gap: 4px;
+            padding: 6px 12px;
             border: none;
-            border-radius: 20px;
+            border-radius: 16px;
             background: #f3f4f6;
             color: #4b5563;
-            font-size: 0.8rem;
+            font-size: 0.75rem;
             font-weight: 500;
             cursor: pointer;
             transition: all 0.2s;
@@ -280,6 +278,11 @@
         .news-card-share:hover {
             background: #e5e7eb;
             color: #1f2937;
+        }
+
+        .news-card-share svg {
+            width: 14px;
+            height: 14px;
         }
 
         .news-card-share:active {
@@ -513,22 +516,21 @@
                             </div>
                             <h2 class="news-card-title">${item.title}</h2>
                             <div class="news-card-meta">
-                                <span class="news-card-category" data-cat="${item.category}">${item.category}</span>
-                                <span>${formattedDate}</span>
+                                <div class="news-card-meta-left">
+                                    <span class="news-card-category" data-cat="${item.category}">${item.category}</span>
+                                    <span>${formattedDate}</span>
+                                </div>
+                                <button class="news-card-share" onclick="event.preventDefault(); shareArticle('${item.title.replace(/'/g, "\\'")}', '${item.link}', '${item.source}')">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M4 12v8a2 2 0 002 2h12a2 2 0 002-2v-8"/>
+                                        <polyline points="16 6 12 2 8 6"/>
+                                        <line x1="12" y1="2" x2="12" y2="15"/>
+                                    </svg>
+                                    Share
+                                </button>
                             </div>
                         </div>
                     </a>
-                    <div class="news-card-footer">
-                        <span style="font-size: 0.75rem; color: #9ca3af;">${item.source}</span>
-                        <button class="news-card-share" onclick="shareArticle('${item.title.replace(/'/g, "\\'")}', '${item.link}', '${item.source}')">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <path d="M4 12v8a2 2 0 002 2h12a2 2 0 002-2v-8"/>
-                                <polyline points="16 6 12 2 8 6"/>
-                                <line x1="12" y1="2" x2="12" y2="15"/>
-                            </svg>
-                            Share
-                        </button>
-                    </div>
                 </div>
             `;
         }
