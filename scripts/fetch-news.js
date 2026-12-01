@@ -12,6 +12,7 @@ const path = require('path');
 // Configuration
 const CONFIG = {
     maxArticles: 50,
+    maxNoThumbnail: 5,  // Limit articles without thumbnails
     autoExpireDays: 5,
     editorExpireDays: 5,
     clickedExpireDays: 5,
@@ -77,15 +78,25 @@ function extractThumbnail(item, category) {
         if (match) return `https://img.youtube.com/vi/${match[1]}/hqdefault.jpg`;
     }
 
-    // Check common thumbnail locations
-    if (item.thumbnail) return item.thumbnail;
+    // Check common thumbnail locations (must be non-empty string)
+    if (item.thumbnail && item.thumbnail.trim()) return item.thumbnail;
     if (item.enclosure?.link) return item.enclosure.link;
     if (item.enclosure?.url) return item.enclosure.url;
 
-    // Extract from content/description
+    // Extract from content/description - try multiple patterns
     const content = item.content || item.description || '';
+
+    // Pattern 1: Standard img src
     const imgMatch = content.match(/<img[^>]+src=["']([^"']+)["']/i);
     if (imgMatch) return imgMatch[1];
+
+    // Pattern 2: Figure > img
+    const figureMatch = content.match(/<figure[^>]*>.*?<img[^>]+src=["']([^"']+)["']/is);
+    if (figureMatch) return figureMatch[1];
+
+    // Pattern 3: data-src (lazy loading)
+    const dataSrcMatch = content.match(/data-src=["']([^"']+)["']/i);
+    if (dataSrcMatch) return dataSrcMatch[1];
 
     return null;
 }
@@ -176,8 +187,24 @@ function mergeNews(existing, fetched) {
     // Interleave: editor, auto, editor, auto...
     const interleaved = interleaveArticles(editorArticles, spreadAutoArticles);
 
+    // Limit articles without thumbnails for better UX
+    const limited = limitNoThumbnail(interleaved);
+
     // Limit to max articles
-    return interleaved.slice(0, CONFIG.maxArticles);
+    return limited.slice(0, CONFIG.maxArticles);
+}
+
+// Limit articles without thumbnails
+function limitNoThumbnail(articles) {
+    let noThumbCount = 0;
+    return articles.filter(article => {
+        if (article.thumbnail) return true;
+        if (noThumbCount < CONFIG.maxNoThumbnail) {
+            noThumbCount++;
+            return true;
+        }
+        return false;
+    });
 }
 
 // Spread articles so same source doesn't appear consecutively

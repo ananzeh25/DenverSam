@@ -131,20 +131,56 @@
             display: block;
         }
 
-        /* Subtle no-image placeholder */
+        /* Aesthetic no-image placeholder - abstract gradient pattern */
         .news-card-no-image {
             width: 100%;
-            height: 120px;
-            background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
-            display: flex;
-            align-items: center;
-            justify-content: center;
+            height: 100px;
+            background: linear-gradient(135deg,
+                #667eea 0%,
+                #764ba2 25%,
+                #f093fb 50%,
+                #f5576c 75%,
+                #4facfe 100%);
+            background-size: 200% 200%;
+            animation: gradientShift 8s ease infinite;
+            position: relative;
+            overflow: hidden;
         }
 
-        .news-card-no-image svg {
-            width: 40px;
-            height: 40px;
-            opacity: 0.3;
+        .news-card-no-image::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: rgba(0,0,0,0.1);
+            backdrop-filter: blur(1px);
+        }
+
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* Alternative: Category-based colors */
+        .news-card-no-image[data-cat="weather"] {
+            background: linear-gradient(135deg, #74b9ff 0%, #0984e3 100%);
+            animation: none;
+        }
+        .news-card-no-image[data-cat="traffic"] {
+            background: linear-gradient(135deg, #fdcb6e 0%, #e17055 100%);
+            animation: none;
+        }
+        .news-card-no-image[data-cat="local"] {
+            background: linear-gradient(135deg, #81ecec 0%, #00cec9 100%);
+            animation: none;
+        }
+        .news-card-no-image[data-cat="sports"] {
+            background: linear-gradient(135deg, #55efc4 0%, #00b894 100%);
+            animation: none;
+        }
+        .news-card-no-image[data-cat="events"] {
+            background: linear-gradient(135deg, #a29bfe 0%, #6c5ce7 100%);
+            animation: none;
         }
 
         .news-card-content {
@@ -370,9 +406,10 @@
                 badge = `<span class="news-card-badge popular">♥ ${item.clicks}</span>`;
             }
 
+            // Category-colored gradient placeholder (no icons, clean look)
             const imageHtml = item.thumbnail
-                ? `<img src="${item.thumbnail}" alt="" class="news-card-image" loading="lazy" onerror="this.outerHTML='<div class=\\'news-card-no-image\\'><svg viewBox=\\'0 0 24 24\\' fill=\\'none\\' stroke=\\'currentColor\\'><rect x=\\'3\\' y=\\'3\\' width=\\'18\\' height=\\'18\\' rx=\\'2\\'/><circle cx=\\'8.5\\' cy=\\'8.5\\' r=\\'1.5\\'/><path d=\\'M21 15l-5-5L5 21\\'/></svg></div>'">`
-                : `<div class="news-card-no-image"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg></div>`;
+                ? `<img src="${item.thumbnail}" alt="" class="news-card-image" loading="lazy" onerror="this.outerHTML='<div class=\\'news-card-no-image\\' data-cat=\\'${item.category}\\'></div>'">`
+                : `<div class="news-card-no-image" data-cat="${item.category}"></div>`;
 
             return `
                 <a href="${item.link}" class="news-card" target="_blank" rel="noopener"
