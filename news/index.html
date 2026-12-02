@@ -118,8 +118,7 @@
         /* News feed - full width edge-to-edge cards on mobile */
         .news-feed {
             background: #f3f4f6;
-            padding: 0 !important;
-            margin: 0 !important;
+            padding: 0;
         }
 
         .news-card-wrapper {
@@ -387,6 +386,19 @@
 
             .news-card-image {
                 height: 160px;
+            }
+        }
+
+        /* Center weather and filters on tablet/desktop to match grid */
+        @media (min-width: 768px) {
+            .today-weather {
+                max-width: 1200px;
+                margin: 0 auto;
+            }
+
+            .news-filters {
+                max-width: 1200px;
+                margin: 0 auto;
             }
         }
     </style>
