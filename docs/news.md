@@ -1,37 +1,33 @@
 # News System
 
 ## Overview
-The news system is a **hybrid** that combines:
-1. **Auto-fetched articles** from RSS feeds (Denver7, FOX31, YouTube) - expire in 7 days
-2. **Editor-picked articles** manually added - expire in 30 days
 
-GitHub Actions runs every 6 hours to fetch new articles and merge them with existing ones.
+The news system is a **hybrid** that combines:
+1. **Editor-picked articles** - manually curated news (max 30)
+2. **Auto-fetched articles** - from RSS feeds (max 30)
+
+**Total limit: 60 articles maximum**
+
+Both types expire based on age. GitHub Actions runs every 6 hours to fetch new articles and enforce limits.
+
+## Article Limits
+
+| Type | Max Articles | Expiration |
+|------|--------------|------------|
+| Editor (manual) | 30 | 5 days from added |
+| Feed (auto RSS) | 30 | 5 days from added |
+| **Total** | **60** | — |
+
+When limits are exceeded:
+- Oldest articles are removed first
+- Expired articles are removed regardless of count
+- Editor and feed counts are tracked separately
 
 ## Locations
-- **Homepage:** News section below featured cards
-- **News page:** `/news/index.html`
+
+- **Homepage:** News section below featured cards (shows 5 articles)
+- **News page:** `/news/index.html` (shows all active articles)
 - **Data file:** `/data/news.json`
-
-## Features
-- **Hand-picked:** Articles manually curated, not auto-scraped
-- **Thumbnail fallback:** Shows "NO IMAGE" gray placeholder if no thumbnail
-- **Category tags:** Colored pills showing category (weather=orange, traffic=orange, etc.)
-- **Status badges:** Shows "NEW" for new articles or "♥ 42" for popular articles with clicks
-- **GA tracking:** Clicks tracked as `news_click` events
-- **Responsive:** List → 2-column cards → 1-column cards
-
-## Card Layout
-
-```
-┌─────────────────────────────────────────────────┐
-│ THUMBNAIL │ SOURCE (blue)          │ WEATHER   │
-│ (or NO    │ Title headline here    │ NEW       │
-│ IMAGE)    │ Nov 29, 2026           │ or ♥ 42   │
-└─────────────────────────────────────────────────┘
-```
-
-Desktop: Horizontal list layout
-Tablet/Mobile: Vertical card grid
 
 ## Data Structure
 
@@ -44,255 +40,229 @@ Tablet/Mobile: Vertical card grid
       "source": "9NEWS",
       "date": "2026-11-30",
       "category": "weather",
-      "thumbnail": "https://...",  // optional
+      "thumbnail": "https://...",
       "link": "https://external-news-article.com",
-      "status": "new",             // optional: "new" shows NEW badge
-      "clicks": 42                 // optional: shows ♥ 42 instead of NEW
+      "type": "editor",
+      "addedAt": "2026-11-30T10:00:00Z",
+      "expiresAt": "2026-12-05T10:00:00Z"
     }
-  ]
+  ],
+  "config": {
+    "maxArticles": 60,
+    "maxEditorArticles": 30,
+    "maxFeedArticles": 30,
+    "editorExpireDays": 5,
+    "feedExpireDays": 5
+  },
+  "lastUpdated": "2026-12-01T15:00:00Z"
 }
 ```
 
-**Fields:**
-- `id` - Unique identifier
-- `title` - Headline text
-- `source` - News outlet name (displayed uppercase)
-- `date` - Publication date (YYYY-MM-DD)
-- `category` - For filtering and colored tag (weather, traffic, events, local, sports, crime, business, politics)
-- `thumbnail` - Optional image URL (falls back to "NO IMAGE" if missing)
-- `link` - External article URL
-- `status` - Optional: "new" shows green NEW badge
-- `clicks` - Optional: number shows pink heart with count (♥ 42), overrides NEW badge
+### Required Fields
 
-## Thumbnail Handling
+| Field | Description |
+|-------|-------------|
+| `id` | Unique identifier (number for editor, string for auto) |
+| `title` | Headline text |
+| `source` | News outlet name |
+| `date` | Publication date (YYYY-MM-DD) |
+| `category` | For filtering (weather, traffic, local, events, sports, videos) |
+| `link` | External article URL |
+| `type` | **"editor"** or **"auto"** |
+| `addedAt` | ISO timestamp when added |
+| `expiresAt` | ISO timestamp when it expires |
 
-Thumbnails come from the **external article's Open Graph image** (og:image meta tag).
+### Optional Fields
 
-### How to Get a Thumbnail
+| Field | Description |
+|-------|-------------|
+| `thumbnail` | Image URL (falls back to gradient placeholder) |
+| `status` | "new" shows NEW badge |
+| `clicks` | Number shows ♥ badge |
 
-1. Visit the external article URL
-2. View page source or use curl:
-   ```bash
-   curl -sL -A "Mozilla/5.0" "https://example.com/article" | grep -oP 'og:image[^>]*content="[^"]*"'
-   ```
-3. Copy the og:image URL to the `thumbnail` field
+## Expiration Logic
 
-### Example Sources
+Articles expire based on `expiresAt` timestamp:
 
-| Source | OG Image Available |
-|--------|-------------------|
-| Visit Denver | ✓ Yes |
-| Colorado Parent | ✓ Yes |
-| RTD Denver | ✓ Yes |
-| Westword | ✓ Yes |
-| Denver Drop | ✓ Yes |
-| Denverite | ✗ Blocked |
-| 9NEWS | ✗ Empty |
-| KDVR | ✗ Blocked |
-
-### Rendering
-
-**With thumbnail:**
-```json
-"thumbnail": "https://external-site.com/og-image.jpg"
 ```
-→ Shows image, with onerror fallback to NO IMAGE
-
-**Without thumbnail:**
-```json
-// no thumbnail field
-```
-→ Shows gray "NO IMAGE" placeholder
-
-**Note:** Some sites block automated fetches (403 errors). For these, either:
-- Manually copy the og:image URL from browser dev tools
-- Leave thumbnail empty (shows "NO IMAGE" fallback)
-
-## Responsive Breakpoints
-
-| Breakpoint | Layout | Thumbnail Size |
-|------------|--------|----------------|
-| Desktop (>1024px) | List | 180x120px |
-| Tablet (1024px) | 2-column cards | 160px height |
-| Mobile (768px) | 1-column cards | 180px height |
-| Small (480px) | 1-column cards | 160px height |
-
-## CSS Classes
-
-- `.news-section` - Container (max-width: 1200px)
-- `.news-list` - List/grid container
-- `.news-item` - Individual news item
-- `.news-item-thumbnail` - Image container
-- `.news-no-image` - Gray "NO IMAGE" fallback
-- `.news-item-source` - Source name (blue, uppercase)
-- `.news-item-title` - Headline
-- `.news-item-date` - Publication date
-- `.news-item-actions` - Container for category tag and badge
-- `.news-category-tag` - Colored category pill
-- `.news-status-badge` - NEW or heart badge
-
-## Category Tag Colors
-
-| Category | Background | Text |
-|----------|------------|------|
-| weather | #fef3c7 (amber) | #92400e |
-| traffic | #ffedd5 (orange) | #c2410c |
-| local | #dbeafe (blue) | #1e40af |
-| events | #e0e7ff (indigo) | #4338ca |
-| sports | #dcfce7 (green) | #166534 |
-| business | #f3e8ff (purple) | #7c3aed |
-| crime | #fee2e2 (red) | #991b1b |
-| politics | #e2e8f0 (slate) | #475569 |
-
-## JavaScript Functions
-
-Located in `/script.js`:
-- `initNewsWidget()` - Loads and renders news on homepage
-- `getNewsThumbnail(item)` - Returns image or NO IMAGE fallback
-- `getNewsStatusBadge(item)` - Returns NEW badge or heart with clicks
-- `trackNewsClick(title, source, category)` - GA tracking
-
-## Google Analytics Tracking
-
-Every click fires:
-```javascript
-gtag('event', 'news_click', {
-    'event_category': 'News',
-    'event_label': title,
-    'news_source': source,
-    'news_category': category
-});
+Editor article added → expiresAt = addedAt + 5 days
+Feed article added   → expiresAt = addedAt + 5 days
 ```
 
-## News Page Filters
+The fetch script:
+1. Removes all articles past their `expiresAt`
+2. Counts remaining editor vs feed articles
+3. If over limit, removes oldest first (by `addedAt`)
+4. Enforces: max 30 editor, max 30 feed, max 60 total
 
-The `/news/` page has filter buttons:
-- All News
-- Weather
-- Traffic
-- Events
-- Local
-
-Filtering is done client-side based on `category` field.
-
-## Adding a News Article
-
-1. Find news article on external site (9NEWS, Denverite, Westword, etc.)
-2. Copy the article URL
-3. Get the og:image URL from the article (view source or curl)
-4. Edit `/data/news.json`
-5. Add article object:
-   ```json
-   {
-     "id": 9,
-     "title": "Article headline here",
-     "source": "9NEWS",
-     "date": "2026-12-01",
-     "category": "weather",
-     "thumbnail": "https://og-image-url...",
-     "link": "https://article-url...",
-     "status": "new"
-   }
-   ```
-6. If no og:image available, omit `thumbnail` field (shows "NO IMAGE")
-7. Set appropriate `category` for filtering
-8. External links open in new tab automatically
-
-## Hybrid System Architecture
+## Architecture
 
 ```
 GitHub Actions (every 6 hours)
          │
          ▼
-┌─────────────────────────────────┐
-│   scripts/fetch-news.js        │
-│   - Fetch RSS from 3 sources   │
-│   - Merge with existing        │
-│   - Apply expiration rules     │
-│   - Limit to 30 articles       │
-└─────────────────────────────────┘
+┌─────────────────────────────────────────┐
+│       scripts/fetch-news.js             │
+│  1. Fetch RSS from sources              │
+│  2. Load existing news.json             │
+│  3. Remove expired articles             │
+│  4. Merge new articles                  │
+│  5. Enforce limits (30/30/60)           │
+│  6. Save updated news.json              │
+└─────────────────────────────────────────┘
          │
          ▼
-┌─────────────────────────────────┐
-│      /data/news.json           │
-│  ┌───────────┬───────────────┐ │
-│  │  EDITOR   │     AUTO      │ │
-│  │  (30 day) │   (7 day)     │ │
-│  │  PICK     │   expires     │ │
-│  └───────────┴───────────────┘ │
-└─────────────────────────────────┘
+┌─────────────────────────────────────────┐
+│          /data/news.json                │
+│  ┌─────────────┬─────────────────────┐  │
+│  │   EDITOR    │        FEED         │  │
+│  │   max 30    │       max 30        │  │
+│  │  (5 days)   │      (5 days)       │  │
+│  └─────────────┴─────────────────────┘  │
+│              TOTAL: max 60              │
+└─────────────────────────────────────────┘
 ```
 
-### RSS Sources (Auto)
+## RSS Sources (Feed)
 
 | Source | Feed URL | Category |
 |--------|----------|----------|
 | Denver7 | denver7.com/news/local-news.rss | local |
 | FOX31 | kdvr.com/news/feed/ | local |
-| YouTube | Channel UC72nbKQLSDyiSARhg0Ywj4w | videos |
+| 9NEWS YouTube | Channel UC72nbKQLSDyiSARhg0Ywj4w | videos |
 
-### Expiration Rules
+## Categories
 
-| Type | Lifespan | Badge |
-|------|----------|-------|
-| Editor (manual) | 5 days | Blue "PICK" |
-| Auto (RSS) | 5 days | - |
-| Clicked articles | 5 days | Pink "♥" |
+| Category | Tag Color | Use For |
+|----------|-----------|---------|
+| weather | Amber | Weather forecasts, alerts |
+| traffic | Orange | Road conditions, accidents |
+| local | Blue | Denver metro news |
+| events | Indigo | Concerts, festivals |
+| sports | Green | Broncos, Nuggets, Rockies |
+| videos | Red | YouTube clips |
 
-### Article Ordering
+## Adding an Editor Article
 
-1. **Interleaved**: Editor/clicked articles alternate with auto articles
-2. **Source spread**: Same source doesn't stack (Denver7 → FOX31 → 9NEWS → Denver7...)
-3. **Max 50 articles** on news page
+1. Find news article on external site
+2. Get the og:image URL (view source or browser dev tools)
+3. Edit `/data/news.json`
+4. Add article with `type: "editor"`:
 
-### Running the Fetch Script
+```json
+{
+  "id": 12,
+  "title": "Article headline here",
+  "source": "9NEWS",
+  "date": "2026-12-02",
+  "category": "local",
+  "thumbnail": "https://og-image-url...",
+  "link": "https://article-url...",
+  "type": "editor",
+  "addedAt": "2026-12-02T10:00:00Z",
+  "expiresAt": "2026-12-07T10:00:00Z"
+}
+```
 
-**Automatic:** GitHub Actions runs every 6 hours
+**Tip:** Calculate `expiresAt` as 5 days after `addedAt`.
+
+## Thumbnail Handling
+
+Thumbnails come from the article's Open Graph image (`og:image` meta tag).
+
+### How to Get a Thumbnail
+
+```bash
+curl -sL -A "Mozilla/5.0" "https://example.com/article" | grep -oP 'og:image[^>]*content="\K[^"]*'
+```
+
+### Sources with OG Images
+
+| Source | OG Image |
+|--------|----------|
+| Visit Denver | ✓ Yes |
+| Colorado Parent | ✓ Yes |
+| Westword | ✓ Yes |
+| RTD Denver | ✓ Yes |
+| Denver7 | ✓ Sometimes |
+| 9NEWS | ✗ Empty |
+| Denverite | ✗ Blocked |
+
+**No thumbnail?** Omit the field - shows a gradient placeholder.
+
+## Card Display
+
+### Badges
+
+| Badge | Condition | Color |
+|-------|-----------|-------|
+| PICK | `type: "editor"` | Blue |
+| NEW | `status: "new"` | Green |
+| ♥ 42 | `clicks: 42` | Pink |
+
+### Layout
+
+| Viewport | Layout |
+|----------|--------|
+| Mobile (<768px) | Full-width cards, edge-to-edge |
+| Tablet (768-1024px) | 2-column grid, centered |
+| Desktop (>1024px) | 3-column grid, centered |
+
+## News Page Features
+
+1. **Weather Widget** - Current Denver conditions
+2. **Filter Tabs** - All, Local, Weather, Traffic, Events, Sports, Videos
+3. **Empty Tab Hiding** - Tabs with no articles are hidden
+4. **Share Button** - Native share or copy to clipboard
+5. **Swipe Navigation** - Swipe to return to homepage (mobile)
+
+## Google Analytics Tracking
+
+Clicks tracked as:
+```javascript
+gtag('event', 'news_click', {
+  'event_category': 'News',
+  'event_label': title,
+  'news_source': source,
+  'news_category': category
+});
+```
+
+## Running the Fetch Script
+
+**Automatic:** GitHub Actions every 6 hours
 
 **Manual:**
 ```bash
 node scripts/fetch-news.js
 ```
 
-### Data Structure (Hybrid)
+## Config Reference
+
+In `news.json`:
 
 ```json
-{
-  "id": "auto-denver7-abc123",    // auto-generated for RSS
-  "title": "Headline",
-  "source": "Denver7",
-  "date": "2026-11-30",
-  "category": "local",
-  "thumbnail": "https://...",
-  "link": "https://...",
-  "type": "auto",                  // "auto" or "editor"
-  "addedAt": "2026-11-30T10:00:00Z",
-  "expiresAt": "2026-12-07T10:00:00Z"
+"config": {
+  "maxArticles": 60,
+  "maxEditorArticles": 30,
+  "maxFeedArticles": 30,
+  "editorExpireDays": 5,
+  "feedExpireDays": 5
 }
 ```
 
-## News Page Design (Mobile-First)
-
-The `/news/` page is optimized for mobile with a Google News-style layout:
-
-1. **Header**: Back arrow + logo (mobile only)
-2. **Today's Weather**: Compact widget with temp, condition, sunrise/sunset
-3. **Filter Pills**: Horizontal scroll (All, Local, Weather, Traffic, Events, Sports, Videos)
-4. **News Cards**: Full-width images, edge-to-edge on mobile
-
-### No-Image Fallback
-
-Instead of intrusive "NO IMAGE" text, uses a subtle gradient with a small image icon:
-- Light gray gradient background
-- Small SVG image placeholder icon
-- Minimal visual impact
+| Setting | Default | Description |
+|---------|---------|-------------|
+| maxArticles | 60 | Total article limit |
+| maxEditorArticles | 30 | Editor picks limit |
+| maxFeedArticles | 30 | RSS feed limit |
+| editorExpireDays | 5 | Days until editor article expires |
+| feedExpireDays | 5 | Days until feed article expires |
 
 ## Notes
+
 - Homepage shows max 5 active articles
-- News page shows up to 50 articles
-- Expired articles are automatically filtered out
-- Editor articles show blue "PICK" badge
-- Clicked articles show pink "♥" badge
-- Thumbnails are optional - falls back to subtle placeholder
-- Sources spread out (no stacking same source)
-- Editor/clicked alternate with auto articles
+- News page shows all active articles (up to 60)
+- Expired articles filtered out client-side via `filterActiveNews()`
+- Articles open in new tab (`target="_blank"`)
+- Sources spread out in display (no stacking same source)

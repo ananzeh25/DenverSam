@@ -375,12 +375,11 @@
     }
   ],
   "config": {
-    "maxArticles": 50,
-    "maxNoThumbnail": 5,
-    "autoExpireDays": 5,
+    "maxArticles": 60,
+    "maxEditorArticles": 30,
+    "maxFeedArticles": 30,
     "editorExpireDays": 5,
-    "clickedExpireDays": 5,
-    "newsJsonPath": "/home/user/DenverSam/data/news.json"
+    "feedExpireDays": 5
   },
   "lastUpdated": "2026-12-01T15:28:39.758Z"
 }
