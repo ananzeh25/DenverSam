@@ -1,6 +1,18 @@
 {
   "news": [
     {
+      "id": 12,
+      "title": "Denver area rents drop to lowest levels in four years",
+      "source": "CBS News",
+      "date": "2026-12-01",
+      "category": "local",
+      "thumbnail": "https://assets2.cbsnewsstatic.com/hub/i/r/2025/06/20/f03bfabc-a9f7-4581-903e-2197b1f7c473/thumbnail/1200x630/2b150502e49b093e972806d246ba93b3/denver.jpg",
+      "link": "https://www.cbsnews.com/colorado/news/denver-area-rents-drop-to-lowest-levels-four-years/",
+      "type": "editor",
+      "addedAt": "2026-12-02T03:15:00.000Z",
+      "expiresAt": "2026-12-07T03:15:00.000Z"
+    },
+    {
       "id": 11,
       "title": "Israeli settlers set fire to church in Palestinian Christian village",
       "source": "Reuters",
