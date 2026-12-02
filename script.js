@@ -792,6 +792,30 @@ function filterActiveNews(articles) {
     });
 }
 
+// Interleave editor and feed articles: editor, feed, editor, feed...
+// Each type sorted by addedAt (newest first)
+function interleaveNews(articles) {
+    // Separate by type
+    const editor = articles
+        .filter(a => a.type === 'editor')
+        .sort((a, b) => new Date(b.addedAt || b.date) - new Date(a.addedAt || a.date));
+
+    const feed = articles
+        .filter(a => a.type === 'auto' || a.type === 'feed')
+        .sort((a, b) => new Date(b.addedAt || b.date) - new Date(a.addedAt || a.date));
+
+    // Interleave: editor, feed, editor, feed...
+    const result = [];
+    const maxLen = Math.max(editor.length, feed.length);
+
+    for (let i = 0; i < maxLen; i++) {
+        if (i < editor.length) result.push(editor[i]);
+        if (i < feed.length) result.push(feed[i]);
+    }
+
+    return result;
+}
+
 function initNewsWidget() {
     const newsContainer = document.getElementById('news-container');
     if (!newsContainer) return;
@@ -802,9 +826,10 @@ function initNewsWidget() {
             return response.json();
         })
         .then(data => {
-            // Filter expired articles and show top 5
+            // Filter expired articles, interleave editor/feed, show top 5
             const activeNews = filterActiveNews(data.news || []);
-            const newsItems = activeNews.slice(0, 5);
+            const interleavedNews = interleaveNews(activeNews);
+            const newsItems = interleavedNews.slice(0, 5);
 
             if (newsItems.length === 0) {
                 newsContainer.innerHTML = '<p style="color: #6b7280; padding: 20px;">No news available</p>';

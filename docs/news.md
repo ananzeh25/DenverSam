@@ -259,10 +259,31 @@ In `news.json`:
 | editorExpireDays | 5 | Days until editor article expires |
 | feedExpireDays | 5 | Days until feed article expires |
 
+## Display Order (Interleaved)
+
+Articles are displayed in an **alternating pattern**: editor, feed, editor, feed...
+
+```
+1. Editor (newest)
+2. Feed (newest)
+3. Editor (2nd newest)
+4. Feed (2nd newest)
+5. Editor (3rd newest)
+6. Feed (3rd newest)
+...continues until one type runs out, then continues with remaining type
+```
+
+**Example with 5 editor and 8 feed articles:**
+```
+E1, F1, E2, F2, E3, F3, E4, F4, E5, F5, F6, F7, F8
+```
+
+Each type is sorted by `addedAt` (newest first) before interleaving.
+
 ## Notes
 
-- Homepage shows max 5 active articles
-- News page shows all active articles (up to 60)
+- Homepage shows max 5 active articles (interleaved)
+- News page shows all active articles up to 60 (interleaved)
 - Expired articles filtered out client-side via `filterActiveNews()`
+- Interleaving done client-side via `interleaveNews()`
 - Articles open in new tab (`target="_blank"`)
-- Sources spread out in display (no stacking same source)

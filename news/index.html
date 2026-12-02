@@ -654,12 +654,30 @@
             const filterBtns = document.querySelectorAll('.news-filter-btn');
             let allNews = [];
 
+            // Interleave editor and feed articles: editor, feed, editor, feed...
+            function interleaveNews(articles) {
+                const editor = articles
+                    .filter(a => a.type === 'editor')
+                    .sort((a, b) => new Date(b.addedAt || b.date) - new Date(a.addedAt || a.date));
+                const feed = articles
+                    .filter(a => a.type === 'auto' || a.type === 'feed')
+                    .sort((a, b) => new Date(b.addedAt || b.date) - new Date(a.addedAt || a.date));
+                const result = [];
+                const maxLen = Math.max(editor.length, feed.length);
+                for (let i = 0; i < maxLen; i++) {
+                    if (i < editor.length) result.push(editor[i]);
+                    if (i < feed.length) result.push(feed[i]);
+                }
+                return result;
+            }
+
             fetch('/data/news.json')
                 .then(response => response.json())
                 .then(data => {
-                    allNews = filterActiveNews(data.news || []);
+                    const activeNews = filterActiveNews(data.news || []);
+                    allNews = interleaveNews(activeNews);
                     renderNews(allNews);
-                    hideEmptyCategories(allNews);
+                    hideEmptyCategories(activeNews); // Use activeNews for category detection
                 })
                 .catch(error => {
                     console.error('Error:', error);
