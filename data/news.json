@@ -1,6 +1,18 @@
 {
   "news": [
     {
+      "id": 13,
+      "title": "1 dead, 2 injured in shooting in Denver's Park Hill neighborhood",
+      "source": "CBS News",
+      "date": "2026-12-02",
+      "category": "local",
+      "thumbnail": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/09/02/d74fd6a5-9078-4c46-8d53-32ddfa6fb7e5/thumbnail/1200x630/141e8db6a5da68e48992fabb19d6f21e/frame-7159.jpg",
+      "link": "https://www.cbsnews.com/colorado/news/denver-police-investigate-shooting-oneida-street/",
+      "type": "editor",
+      "addedAt": "2026-12-02T03:25:00.000Z",
+      "expiresAt": "2026-12-07T03:25:00.000Z"
+    },
+    {
       "id": 12,
       "title": "Denver area rents drop to lowest levels in four years",
       "source": "CBS News",
