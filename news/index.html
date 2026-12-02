@@ -117,7 +117,7 @@
 
         /* News feed - full width edge-to-edge cards on mobile */
         .news-feed {
-            background: #f3f4f6;
+            background: transparent;
             padding: 0;
         }
 
@@ -750,7 +750,11 @@
     </style>
     <script>
         (function() {
+            // Only enable swipe on actual touch devices (phones, tablets)
+            // This prevents Mac trackpad gestures from triggering navigation
+            if (!window.matchMedia('(pointer: coarse)').matches) return;
             if (window.innerWidth >= 769) return;
+
             let startX = 0, startY = 0, distX = 0, distY = 0;
             const threshold = 80;
             const hintLeft = document.querySelector('.swipe-hint-left');
