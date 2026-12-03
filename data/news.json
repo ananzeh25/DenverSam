@@ -1,6 +1,17 @@
 {
   "news": [
     {
+      "id": 15,
+      "title": "California sues Kalshi, accusing it of running 'illegal sports gambling' operation",
+      "source": "The Guardian",
+      "date": "2026-12-02",
+      "category": "local",
+      "link": "https://www.theguardian.com/us-news/2026/dec/02/california-sues-kalshi-gambling",
+      "type": "editor",
+      "addedAt": "2026-12-03T06:25:00.000Z",
+      "expiresAt": "2026-12-08T06:25:00.000Z"
+    },
+    {
       "id": 14,
       "title": "Trump says US is not looking for an agreement with Iran",
       "source": "US News",
