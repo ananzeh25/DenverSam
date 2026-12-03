@@ -1,6 +1,17 @@
 {
   "news": [
     {
+      "id": 14,
+      "title": "Trump says US is not looking for an agreement with Iran",
+      "source": "US News",
+      "date": "2026-12-01",
+      "category": "local",
+      "link": "https://www.usnews.com/news/top-news/articles/2026-12-01/trump-says-us-is-not-looking-for-an-agreement-with-iran",
+      "type": "editor",
+      "addedAt": "2026-12-03T06:20:00.000Z",
+      "expiresAt": "2026-12-08T06:20:00.000Z"
+    },
+    {
       "id": 13,
       "title": "1 dead, 2 injured in shooting in Denver's Park Hill neighborhood",
       "source": "CBS News",
