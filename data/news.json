@@ -24,6 +24,18 @@
       "expiresAt": "2026-12-07T03:25:00.000Z"
     },
     {
+      "id": "auto-denver7-5vtqok",
+      "title": "Evergreen resident pushes for speed enforcement on Evergreen Parkway, Jefferson County deputies defend efforts",
+      "source": "Denver7",
+      "date": "2026-12-02",
+      "category": "local",
+      "thumbnail": null,
+      "link": "https://www.denver7.com/news/local-news/in-your-community/jeffco/evergreen-resident-pushes-for-speed-enforcement-along-evergreen-parkway-jefferson-county-deputies-defend-efforts",
+      "type": "auto",
+      "addedAt": "2026-12-03T06:13:46.036Z",
+      "expiresAt": "2026-12-08T06:13:46.036Z"
+    },
+    {
       "id": 12,
       "title": "Denver area rents drop to lowest levels in four years",
       "source": "CBS News",
@@ -34,6 +46,18 @@
       "type": "editor",
       "addedAt": "2026-12-02T03:15:00.000Z",
       "expiresAt": "2026-12-07T03:15:00.000Z"
+    },
+    {
+      "id": "auto-fox31-dgbuu0",
+      "title": "Violent clashes in Indonesia's Papua region after independence anniversary protests leave 17 dead",
+      "source": "FOX31",
+      "date": "2026-12-02",
+      "category": "local",
+      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/6b101ba54b92d2.42131595.jpeg?w=900",
+      "link": "https://kdvr.com/news/money/ap-violent-clashes-in-indonesias-papua-region-after-independence-anniversary-protests-leave-17-dead/",
+      "type": "auto",
+      "addedAt": "2026-12-03T06:13:46.033Z",
+      "expiresAt": "2026-12-08T06:13:46.033Z"
     },
     {
       "id": 11,
@@ -48,6 +72,18 @@
       "expiresAt": "2026-12-06T16:30:00.000Z"
     },
     {
+      "id": "auto-youtube-ozpv1h",
+      "title": "Latest headlines | Vail Resorts wants 16M more gallons from Breckenridge for snow",
+      "source": "9NEWS",
+      "date": "2026-12-02",
+      "category": "videos",
+      "thumbnail": "https://img.youtube.com/vi/KvqM9gGdcJ4/hqdefault.jpg",
+      "link": "https://www.youtube.com/watch?v=KvqM9gGdcJ4",
+      "type": "auto",
+      "addedAt": "2026-12-03T06:13:46.034Z",
+      "expiresAt": "2026-12-08T06:13:46.034Z"
+    },
+    {
       "id": 10,
       "title": "School buses, hazmats would no longer have to stop at many railroad crossings under DOT proposal",
       "source": "NPR",
@@ -60,16 +96,16 @@
       "expiresAt": "2026-12-06T00:00:00.000Z"
     },
     {
-      "id": "auto-denver7-8lvj6q",
-      "title": "An unseasonably warm start to December across the Denver Metro Area",
+      "id": "auto-denver7-9hac42",
+      "title": "Denver unanimously approves Burnham Yard Broncos stadium plan after Baker neighbors push for traffic safety",
       "source": "Denver7",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "category": "local",
-      "thumbnail": "https://ewscripps.brightspotcdn.com/2d/3d/0ff07c5841a99d7553c4df55f5f0/poster-image-2026-12-01t072746-826.jpg",
-      "link": "https://www.denver7.com/weather/denver-weather/an-unseasonably-warm-start-to-december-across-the-denver-metro-area",
+      "thumbnail": null,
+      "link": "https://www.denver7.com/news/front-range/denver/baker-neighbors-push-for-traffic-safeguards-as-denver-weighs-burnham-yard-broncos-stadium-plan",
       "type": "auto",
-      "addedAt": "2026-12-01T15:10:03.172Z",
-      "expiresAt": "2026-12-06T15:10:03.172Z"
+      "addedAt": "2026-12-03T06:13:46.036Z",
+      "expiresAt": "2026-12-08T06:13:46.036Z"
     },
     {
       "id": 9,
@@ -83,6 +119,150 @@
       "type": "editor",
       "addedAt": "2026-11-30T18:42:03.564Z",
       "expiresAt": "2026-12-05T18:42:03.564Z"
+    },
+    {
+      "id": "auto-fox31-j91gm4",
+      "title": "US futures mixed, tech sector falls, ahead of appearance by Nvidia's general counsel before Congress",
+      "source": "FOX31",
+      "date": "2026-12-02",
+      "category": "local",
+      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/6b1014a4151158.72021518.jpeg?w=900",
+      "link": "https://kdvr.com/news/money/ap-asian-stocks-mostly-rise-after-a-tech-led-rebound-on-wall-street/",
+      "type": "auto",
+      "addedAt": "2026-12-03T06:13:46.033Z",
+      "expiresAt": "2026-12-08T06:13:46.033Z"
+    },
+    {
+      "id": "auto-youtube-9xywwb",
+      "title": "Whiskey fans to camp out for rare bottle of Stranahan's 'Snowflake' in Denver",
+      "source": "9NEWS",
+      "date": "2026-12-02",
+      "category": "videos",
+      "thumbnail": "https://img.youtube.com/vi/9xcevxGwafY/hqdefault.jpg",
+      "link": "https://www.youtube.com/watch?v=9xcevxGwafY",
+      "type": "auto",
+      "addedAt": "2026-12-03T06:13:46.034Z",
+      "expiresAt": "2026-12-08T06:13:46.034Z"
+    },
+    {
+      "id": "auto-denver7-7oevmr",
+      "title": "'Positively Colorado' highlights inspiring stories from across the state",
+      "source": "Denver7",
+      "date": "2026-12-02",
+      "category": "local",
+      "thumbnail": null,
+      "link": "https://www.denver7.com/lifestyle/positively-colorado/positively-colorado-highlights-inspiring-stories-from-across-the-state",
+      "type": "auto",
+      "addedAt": "2026-12-03T06:13:46.036Z",
+      "expiresAt": "2026-12-08T06:13:46.036Z"
+    },
+    {
+      "id": "auto-fox31-a0htn",
+      "title": "Democrats eye big spending and tax rewrites, but Trump likely to narrow what becomes law",
+      "source": "FOX31",
+      "date": "2026-12-02",
+      "category": "local",
+      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/6b100c68b31d98.68837724.jpeg?w=900",
+      "link": "https://kdvr.com/news/money/ap-democrats-eye-big-spending-and-tax-rewrites-but-trump-likely-to-narrow-what-becomes-law/",
+      "type": "auto",
+      "addedAt": "2026-12-03T06:13:46.033Z",
+      "expiresAt": "2026-12-08T06:13:46.033Z"
+    },
+    {
+      "id": "auto-youtube-8xdzm5",
+      "title": "World remembers Warren Buffett after his death at 96",
+      "source": "9NEWS",
+      "date": "2026-12-02",
+      "category": "videos",
+      "thumbnail": "https://img.youtube.com/vi/eMT05YmE82c/hqdefault.jpg",
+      "link": "https://www.youtube.com/watch?v=eMT05YmE82c",
+      "type": "auto",
+      "addedAt": "2026-12-03T06:13:46.034Z",
+      "expiresAt": "2026-12-08T06:13:46.034Z"
+    },
+    {
+      "id": "auto-denver7-kmv9vc",
+      "title": "Winter storm warning goes into effect Thursday for portions of the Palmer Divide",
+      "source": "Denver7",
+      "date": "2026-12-02",
+      "category": "local",
+      "thumbnail": null,
+      "link": "https://www.denver7.com/weather/denver-weather/fast-moving-storm-will-roll-through-colorado-over-the-next-24-hours",
+      "type": "auto",
+      "addedAt": "2026-12-03T06:13:46.036Z",
+      "expiresAt": "2026-12-08T06:13:46.036Z"
+    },
+    {
+      "id": "auto-fox31-w3l7q1",
+      "title": "A lone voice of dissent against Trump's agenda remains at a civil rights agency. But for how long?",
+      "source": "FOX31",
+      "date": "2026-12-02",
+      "category": "local",
+      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/6b1000b205d906.58064600.jpeg?w=900",
+      "link": "https://kdvr.com/news/money/ap-a-lone-voice-of-dissent-against-trumps-agenda-remains-at-a-civil-rights-agency-but-for-how-long/",
+      "type": "auto",
+      "addedAt": "2026-12-03T06:13:46.033Z",
+      "expiresAt": "2026-12-08T06:13:46.033Z"
+    },
+    {
+      "id": "auto-youtube-qb5r7o",
+      "title": "Sir Michael Caine dies at 93 | Christopher Nolan, The Muppets remember the Oscar-winning legend",
+      "source": "9NEWS",
+      "date": "2026-12-02",
+      "category": "videos",
+      "thumbnail": "https://img.youtube.com/vi/4qR6FjgvHIg/hqdefault.jpg",
+      "link": "https://www.youtube.com/watch?v=4qR6FjgvHIg",
+      "type": "auto",
+      "addedAt": "2026-12-03T06:13:46.034Z",
+      "expiresAt": "2026-12-08T06:13:46.034Z"
+    },
+    {
+      "id": "auto-denver7-dhmm50",
+      "title": "New organ donation rules create standardized nationwide process",
+      "source": "Denver7",
+      "date": "2026-12-02",
+      "category": "local",
+      "thumbnail": null,
+      "link": "https://www.denver7.com/news/local-news/new-organ-donation-rules-create-standardized-nationwide-process",
+      "type": "auto",
+      "addedAt": "2026-12-03T06:13:46.036Z",
+      "expiresAt": "2026-12-08T06:13:46.036Z"
+    },
+    {
+      "id": "auto-fox31-8j72ah",
+      "title": "Jensen Huang has argued chip sales to China will help the US. Not everyone agrees",
+      "source": "FOX31",
+      "date": "2026-12-02",
+      "category": "local",
+      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/6b1001d87eac18.92933602.jpeg?w=900",
+      "link": "https://kdvr.com/news/money/ap-jensen-huang-has-argued-chip-sales-to-china-will-help-the-us-not-everyone-agrees/",
+      "type": "auto",
+      "addedAt": "2026-12-03T06:13:46.033Z",
+      "expiresAt": "2026-12-08T06:13:46.033Z"
+    },
+    {
+      "id": "auto-youtube-9jqzb3",
+      "title": "CSU head coach Jim Mora fired for cause",
+      "source": "9NEWS",
+      "date": "2026-12-02",
+      "category": "videos",
+      "thumbnail": "https://img.youtube.com/vi/bVfaIW9i56c/hqdefault.jpg",
+      "link": "https://www.youtube.com/watch?v=bVfaIW9i56c",
+      "type": "auto",
+      "addedAt": "2026-12-03T06:13:46.034Z",
+      "expiresAt": "2026-12-08T06:13:46.034Z"
+    },
+    {
+      "id": "auto-denver7-8lvj6q",
+      "title": "An unseasonably warm start to December across the Denver Metro Area",
+      "source": "Denver7",
+      "date": "2026-12-01",
+      "category": "local",
+      "thumbnail": "https://ewscripps.brightspotcdn.com/2d/3d/0ff07c5841a99d7553c4df55f5f0/poster-image-2026-12-01t072746-826.jpg",
+      "link": "https://www.denver7.com/weather/denver-weather/an-unseasonably-warm-start-to-december-across-the-denver-metro-area",
+      "type": "auto",
+      "addedAt": "2026-12-01T15:10:03.172Z",
+      "expiresAt": "2026-12-06T15:10:03.172Z"
     },
     {
       "id": "auto-fox31-c67xpb",
@@ -145,18 +325,6 @@
       "expiresAt": "2026-12-06T15:10:03.252Z"
     },
     {
-      "id": "auto-denver7-el0j2",
-      "title": "Driving You Crazy: What's with all the big black screens located all along the new section of I-70?",
-      "source": "Denver7",
-      "date": "2026-12-01",
-      "category": "local",
-      "thumbnail": null,
-      "link": "https://www.denver7.com/traffic/driving-you-crazy/driving-you-crazy-whats-with-all-the-big-black-screens-located-all-along-the-new-section-of-i-70",
-      "type": "auto",
-      "addedAt": "2026-12-01T15:10:03.172Z",
-      "expiresAt": "2026-12-06T15:10:03.172Z"
-    },
-    {
       "id": "auto-fox31-1h1r3z",
       "title": "Interpol adds Silver Notice to track criminal assets across borders",
       "source": "FOX31",
@@ -217,18 +385,6 @@
       "expiresAt": "2026-12-06T15:10:03.252Z"
     },
     {
-      "id": "auto-denver7-dxf3l1",
-      "title": "John Collins scores season-high 33 points and banged-up Pistons beat short-handed Nuggets 112-99",
-      "source": "Denver7",
-      "date": "2026-12-01",
-      "category": "local",
-      "thumbnail": null,
-      "link": "https://www.denver7.com/sports/nuggets/john-collins-scores-season-high-33-points-and-banged-up-pistons-beat-short-handed-nuggets-112-99",
-      "type": "auto",
-      "addedAt": "2026-12-01T15:10:03.172Z",
-      "expiresAt": "2026-12-06T15:10:03.172Z"
-    },
-    {
       "id": "auto-fox31-7d3hwj",
       "title": "Fundraiser announced for families of 3 Lakewood agents injured in line of duty",
       "source": "FOX31",
@@ -251,18 +407,6 @@
       "type": "auto",
       "addedAt": "2026-12-01T15:10:03.252Z",
       "expiresAt": "2026-12-06T15:10:03.252Z"
-    },
-    {
-      "id": "auto-denver7-34afw5",
-      "title": "Neighbors of DougCo data center share frustrations with Denver7",
-      "source": "Denver7",
-      "date": "2026-11-30",
-      "category": "local",
-      "thumbnail": null,
-      "link": "https://www.denver7.com/news/local-news/in-your-community/dougco/neighbors-of-dougco-data-center-share-frustrations-with-denver7",
-      "type": "auto",
-      "addedAt": "2026-11-30T18:42:03.553Z",
-      "expiresAt": "2026-12-05T18:42:03.553Z"
     },
     {
       "id": "auto-fox31-svamsr",
@@ -289,18 +433,6 @@
       "expiresAt": "2026-12-05T18:42:03.563Z"
     },
     {
-      "id": "auto-denver7-8e215v",
-      "title": "Barnes matches career high with 41 points as Raptors beat Nuggets 118-105",
-      "source": "Denver7",
-      "date": "2026-11-30",
-      "category": "local",
-      "thumbnail": null,
-      "link": "https://www.denver7.com/sports/nuggets/barnes-matches-career-high-with-41-points-as-raptors-beat-nuggets-118-105",
-      "type": "auto",
-      "addedAt": "2026-11-30T18:42:03.553Z",
-      "expiresAt": "2026-12-05T18:42:03.553Z"
-    },
-    {
       "id": "auto-fox31-56aj7k",
       "title": "US futures rise as Nvidia's Jensen Huang heads to the Hill",
       "source": "FOX31",
@@ -323,18 +455,6 @@
       "type": "auto",
       "addedAt": "2026-11-30T18:42:03.563Z",
       "expiresAt": "2026-12-05T18:42:03.563Z"
-    },
-    {
-      "id": "auto-denver7-nlzkvn",
-      "title": "Left-hander Patrick Sandoval and Colorado Rockies finalize $42 million, 3-year contract",
-      "source": "Denver7",
-      "date": "2026-11-30",
-      "category": "local",
-      "thumbnail": null,
-      "link": "https://www.denver7.com/sports/rockies/left-hander-patrick-sandoval-and-colorado-rockies-finalize-42-million-3-year-contract",
-      "type": "auto",
-      "addedAt": "2026-11-30T18:42:03.553Z",
-      "expiresAt": "2026-12-05T18:42:03.553Z"
     },
     {
       "id": "auto-fox31-2untkc",
@@ -410,11 +530,12 @@
     }
   ],
   "config": {
-    "maxArticles": 60,
-    "maxEditorArticles": 30,
-    "maxFeedArticles": 30,
+    "maxArticles": 50,
+    "maxNoThumbnail": 5,
+    "autoExpireDays": 5,
     "editorExpireDays": 5,
-    "feedExpireDays": 5
+    "clickedExpireDays": 5,
+    "newsJsonPath": "/home/runner/work/DenverSam/DenverSam/data/news.json"
   },
-  "lastUpdated": "2026-12-01T15:28:39.758Z"
+  "lastUpdated": "2026-12-03T06:13:46.038Z"
 }
