@@ -121,50 +121,55 @@
             padding: 0;
         }
 
+        .news-feed {
+            padding: 12px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
         .news-card-wrapper {
             background: #fff;
-            margin: 0 0 1px 0 !important;
-            padding: 0 !important;
-            border-radius: 0 !important;
-            box-shadow: none !important;
-            border: none !important;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.08), 0 1px 2px rgba(0,0,0,0.06);
         }
 
         .news-card {
             display: block;
             text-decoration: none;
             color: inherit;
-            border-radius: 0 !important;
-            box-shadow: none !important;
-            border: none !important;
-            overflow: visible !important;
+            overflow: hidden;
             padding: 0 !important;
+            margin: 0 !important;
         }
 
         .news-card-image {
             width: 100%;
-            height: 220px;
+            height: 200px;
             object-fit: cover;
             display: block;
-            border-radius: 0 !important;
+            margin: 0;
+            padding: 0;
+            border: none;
         }
 
         /* No-image placeholders - 3 rotating Colorado-themed designs (CSS-only) */
         .news-card-no-image {
             width: 100%;
-            height: 160px;
+            height: 200px;
             position: relative;
             overflow: hidden;
             display: flex;
             flex-direction: column;
             justify-content: space-between;
-            padding: 16px 20px;
+            padding: 20px;
             box-sizing: border-box;
         }
 
         /* Source and title inside the gradient */
         .news-card-no-thumb .news-card-source {
-            font-size: 0.75rem;
+            font-size: 0.8rem;
             font-weight: 600;
             color: #0369a1;
             text-transform: uppercase;
@@ -172,12 +177,13 @@
             display: flex;
             align-items: center;
             gap: 8px;
+            margin-bottom: 8px;
         }
 
         .news-card-no-thumb .news-card-title {
-            font-size: 1.25rem;
+            font-size: 1.15rem;
             font-weight: 700;
-            line-height: 1.25;
+            line-height: 1.3;
             color: #1f2937;
             margin: 0;
             display: -webkit-box;
@@ -191,9 +197,8 @@
             display: flex;
             justify-content: space-between;
             align-items: center;
-            padding: 10px 16px;
+            padding: 12px 16px;
             background: #fff;
-            border-top: 1px solid #f3f4f6;
         }
 
         /* Design 1: Colorado Sky Blue - soft wave (cards 1, 4, 7...) */
@@ -271,7 +276,7 @@
         }
 
         .news-card-content {
-            padding: 12px 16px 16px;
+            padding: 16px;
         }
 
         .news-card-source {
@@ -423,21 +428,15 @@
             .news-feed {
                 display: grid;
                 grid-template-columns: repeat(2, 1fr);
-                gap: 16px;
+                gap: 20px;
                 max-width: 1200px;
                 margin: 0 auto;
-                padding: 20px;
+                padding: 24px;
             }
 
             .news-card-wrapper {
-                border-radius: 12px !important;
-                overflow: hidden;
-                box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-                margin: 0 !important;
-            }
-
-            .news-card {
-                border-radius: 12px !important;
+                border-radius: 16px;
+                box-shadow: 0 2px 8px rgba(0,0,0,0.08), 0 4px 12px rgba(0,0,0,0.04);
             }
 
             .news-card-image,
@@ -445,8 +444,16 @@
                 height: 180px;
             }
 
+            .news-card-content {
+                padding: 16px 20px 20px;
+            }
+
+            .news-card-footer {
+                padding: 14px 20px;
+            }
+
             .news-card-no-thumb .news-card-title {
-                font-size: 1.35rem;
+                font-size: 1.3rem;
             }
         }
 
@@ -454,18 +461,35 @@
         @media (min-width: 1024px) {
             .news-feed {
                 grid-template-columns: repeat(3, 1fr);
-                gap: 20px;
-                padding: 24px;
+                gap: 24px;
+                padding: 32px;
             }
 
             .news-card-image,
             .news-card-no-image {
-                height: 160px;
+                height: 170px;
             }
 
             .news-card-no-thumb .news-card-title {
-                font-size: 1.4rem;
-                -webkit-line-clamp: 5;
+                font-size: 1.35rem;
+                -webkit-line-clamp: 4;
+            }
+
+            .news-card-no-image {
+                padding: 24px;
+            }
+        }
+
+        /* Large desktop */
+        @media (min-width: 1280px) {
+            .news-feed {
+                gap: 28px;
+                padding: 40px;
+            }
+
+            .news-card-image,
+            .news-card-no-image {
+                height: 180px;
             }
         }
 
