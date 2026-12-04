@@ -1,6 +1,18 @@
 {
   "news": [
     {
+      "id": 18,
+      "title": "71-year-old Colorado woman sets powerlifting world record",
+      "source": "KCEN-TV",
+      "date": "2026-12-02",
+      "category": "local",
+      "thumbnail": "https://media.kcentv.com/assets/CCT/images/aa01e557-fb40-4345-b6b4-c346b4da9c0f/20261202T163627/aa01e557-fb40-4345-b6b4-c346b4da9c0f_750x422.jpg",
+      "link": "https://www.kcentv.com/article/news/nation-world/colorado-woman-sets-powerlifting-world-record/507-375aa5da-af47-4b1c-9cff-fbd7cee17ab0",
+      "type": "editor",
+      "addedAt": "2026-12-04T02:50:00.000Z",
+      "expiresAt": "2026-12-09T02:50:00.000Z"
+    },
+    {
       "id": 17,
       "title": "Humanoid AI robot seeks to win over skeptical New Yorkers",
       "source": "Yahoo Tech",
