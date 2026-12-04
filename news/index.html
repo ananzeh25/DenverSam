@@ -121,67 +121,56 @@
             padding: 0;
         }
 
-        .news-feed {
-            padding: 12px;
-            display: flex;
-            flex-direction: column;
-            gap: 12px;
-        }
-
         .news-card-wrapper {
             background: #fff;
-            border-radius: 12px;
-            overflow: hidden;
-            box-shadow: 0 1px 3px rgba(0,0,0,0.08), 0 1px 2px rgba(0,0,0,0.06);
         }
 
         .news-card {
             display: block;
             text-decoration: none;
             color: inherit;
-            overflow: hidden;
             padding: 0 !important;
             margin: 0 !important;
         }
 
         .news-card-image {
             width: 100%;
-            height: 200px;
+            height: 180px;
             object-fit: cover;
             display: block;
-            margin: 0;
-            padding: 0;
-            border: none;
         }
 
-        /* No-image placeholders - 3 rotating Colorado-themed designs (CSS-only) */
+        /* No-image cards: gradient replaces image, text centered inside */
         .news-card-no-image {
             width: 100%;
-            height: 200px;
+            height: 180px;
             position: relative;
             overflow: hidden;
             display: flex;
             flex-direction: column;
-            justify-content: space-between;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
             padding: 20px;
             box-sizing: border-box;
         }
 
-        /* Source and title inside the gradient */
+        /* Source and title centered inside the gradient */
         .news-card-no-thumb .news-card-source {
-            font-size: 0.8rem;
+            font-size: 0.75rem;
             font-weight: 600;
             color: #0369a1;
             text-transform: uppercase;
             letter-spacing: 0.03em;
             display: flex;
             align-items: center;
+            justify-content: center;
             gap: 8px;
-            margin-bottom: 8px;
+            margin-bottom: 12px;
         }
 
         .news-card-no-thumb .news-card-title {
-            font-size: 1.15rem;
+            font-size: 1.1rem;
             font-weight: 700;
             line-height: 1.3;
             color: #1f2937;
@@ -192,12 +181,12 @@
             overflow: hidden;
         }
 
-        /* Footer bar for no-image cards */
+        /* Footer bar for no-image cards - matches content area of image cards */
         .news-card-footer {
             display: flex;
             justify-content: space-between;
             align-items: center;
-            padding: 12px 16px;
+            padding: 12px 16px 16px;
             background: #fff;
         }
 
@@ -428,32 +417,14 @@
             .news-feed {
                 display: grid;
                 grid-template-columns: repeat(2, 1fr);
-                gap: 20px;
+                gap: 16px;
                 max-width: 1200px;
                 margin: 0 auto;
-                padding: 24px;
-            }
-
-            .news-card-wrapper {
-                border-radius: 16px;
-                box-shadow: 0 2px 8px rgba(0,0,0,0.08), 0 4px 12px rgba(0,0,0,0.04);
-            }
-
-            .news-card-image,
-            .news-card-no-image {
-                height: 180px;
-            }
-
-            .news-card-content {
-                padding: 16px 20px 20px;
-            }
-
-            .news-card-footer {
-                padding: 14px 20px;
+                padding: 20px;
             }
 
             .news-card-no-thumb .news-card-title {
-                font-size: 1.3rem;
+                font-size: 1.2rem;
             }
         }
 
@@ -461,35 +432,17 @@
         @media (min-width: 1024px) {
             .news-feed {
                 grid-template-columns: repeat(3, 1fr);
-                gap: 24px;
-                padding: 32px;
+                gap: 20px;
+                padding: 24px;
             }
 
             .news-card-image,
             .news-card-no-image {
-                height: 170px;
+                height: 160px;
             }
 
             .news-card-no-thumb .news-card-title {
-                font-size: 1.35rem;
-                -webkit-line-clamp: 4;
-            }
-
-            .news-card-no-image {
-                padding: 24px;
-            }
-        }
-
-        /* Large desktop */
-        @media (min-width: 1280px) {
-            .news-feed {
-                gap: 28px;
-                padding: 40px;
-            }
-
-            .news-card-image,
-            .news-card-no-image {
-                height: 180px;
+                font-size: 1.25rem;
             }
         }
 
@@ -649,7 +602,7 @@
                     <div class="news-card-wrapper">
                         <a href="${item.link}" class="news-card" target="_blank" rel="noopener noreferrer"
                            onclick="trackNewsClick('${item.title.replace(/'/g, "\\'")}', '${item.source}', '${item.category}')">
-                            <img src="${item.thumbnail}" alt="" class="news-card-image" loading="lazy" onerror="this.parentElement.classList.add('no-thumb')">
+                            <img src="${item.thumbnail}" alt="" class="news-card-image" loading="lazy" onerror="handleImageError(this, '${item.source.replace(/'/g, "\\'")}', '${item.title.replace(/'/g, "\\'")}', '${item.type === 'editor' ? 'pick' : ''}')">
                             <div class="news-card-content">
                                 <div class="news-card-source">
                                     ${item.source}
@@ -705,6 +658,41 @@
                     </div>
                 `;
             }
+        }
+
+        // Handle broken image - convert to gradient card
+        function handleImageError(img, source, title, badgeType) {
+            const card = img.closest('.news-card');
+            const content = card.querySelector('.news-card-content');
+
+            // Generate badge HTML
+            const badge = badgeType === 'pick' ? '<span class="news-card-badge pick">PICK</span>' : '';
+
+            // Create gradient div with source and title
+            const gradientDiv = document.createElement('div');
+            gradientDiv.className = 'news-card-no-image';
+            gradientDiv.innerHTML = `
+                <div class="news-card-source">${source} ${badge}</div>
+                <h2 class="news-card-title">${title}</h2>
+            `;
+
+            // Replace image with gradient
+            img.replaceWith(gradientDiv);
+
+            // Convert content to footer
+            if (content) {
+                // Remove source and title from content (they're now in gradient)
+                const sourceEl = content.querySelector('.news-card-source');
+                const titleEl = content.querySelector('.news-card-title');
+                if (sourceEl) sourceEl.remove();
+                if (titleEl) titleEl.remove();
+
+                // Change content class to footer
+                content.className = 'news-card-footer';
+            }
+
+            // Add no-thumb class for styling
+            card.classList.add('news-card-no-thumb');
         }
 
         // Share article with referral link
