@@ -152,9 +152,48 @@
         /* No-image placeholders - 3 rotating Colorado-themed designs (CSS-only) */
         .news-card-no-image {
             width: 100%;
-            height: 120px;
+            height: 160px;
             position: relative;
             overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 16px 20px;
+            box-sizing: border-box;
+        }
+
+        /* Source and title inside the gradient */
+        .news-card-no-thumb .news-card-source {
+            font-size: 0.75rem;
+            font-weight: 600;
+            color: #0369a1;
+            text-transform: uppercase;
+            letter-spacing: 0.03em;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .news-card-no-thumb .news-card-title {
+            font-size: 1.25rem;
+            font-weight: 700;
+            line-height: 1.25;
+            color: #1f2937;
+            margin: 0;
+            display: -webkit-box;
+            -webkit-line-clamp: 4;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+
+        /* Footer bar for no-image cards */
+        .news-card-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 16px;
+            background: #fff;
+            border-top: 1px solid #f3f4f6;
         }
 
         /* Design 1: Colorado Sky Blue - soft wave (cards 1, 4, 7...) */
@@ -405,6 +444,10 @@
             .news-card-no-image {
                 height: 180px;
             }
+
+            .news-card-no-thumb .news-card-title {
+                font-size: 1.35rem;
+            }
         }
 
         /* Desktop - 3 column grid */
@@ -418,6 +461,11 @@
             .news-card-image,
             .news-card-no-image {
                 height: 160px;
+            }
+
+            .news-card-no-thumb .news-card-title {
+                font-size: 1.4rem;
+                -webkit-line-clamp: 5;
             }
         }
 
@@ -570,30 +618,52 @@
                 badge = `<span class="news-card-badge popular">♥ ${item.clicks}</span>`;
             }
 
-            // CSS handles rotating designs via nth-child selectors
-            const imageHtml = item.thumbnail
-                ? `<img src="${item.thumbnail}" alt="" class="news-card-image" loading="lazy" onerror="this.outerHTML='<div class=\\'news-card-no-image\\'></div>'">`
-                : `<div class="news-card-no-image"></div>`;
-
-            // Create referral link for sharing
-            const shareData = encodeURIComponent(JSON.stringify({
-                title: item.title,
-                url: item.link,
-                source: item.source
-            }));
-
-            return `
-                <div class="news-card-wrapper">
-                    <a href="${item.link}" class="news-card" target="_blank" rel="noopener noreferrer"
-                       onclick="trackNewsClick('${item.title.replace(/'/g, "\\'")}', '${item.source}', '${item.category}')">
-                        ${imageHtml}
-                        <div class="news-card-content">
-                            <div class="news-card-source">
-                                ${item.source}
-                                ${badge}
+            // Different structure for cards with vs without images
+            if (item.thumbnail) {
+                // Card WITH image: image on top, full content below
+                return `
+                    <div class="news-card-wrapper">
+                        <a href="${item.link}" class="news-card" target="_blank" rel="noopener noreferrer"
+                           onclick="trackNewsClick('${item.title.replace(/'/g, "\\'")}', '${item.source}', '${item.category}')">
+                            <img src="${item.thumbnail}" alt="" class="news-card-image" loading="lazy" onerror="this.parentElement.classList.add('no-thumb')">
+                            <div class="news-card-content">
+                                <div class="news-card-source">
+                                    ${item.source}
+                                    ${badge}
+                                </div>
+                                <h2 class="news-card-title">${item.title}</h2>
+                                <div class="news-card-meta">
+                                    <div class="news-card-meta-left">
+                                        <span class="news-card-category" data-cat="${item.category}">${item.category}</span>
+                                        <span>${formattedDate}</span>
+                                    </div>
+                                    <button class="news-card-share" onclick="event.preventDefault(); shareArticle('${item.title.replace(/'/g, "\\'")}', '${item.link}', '${item.source}')">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M4 12v8a2 2 0 002 2h12a2 2 0 002-2v-8"/>
+                                            <polyline points="16 6 12 2 8 6"/>
+                                            <line x1="12" y1="2" x2="12" y2="15"/>
+                                        </svg>
+                                        Share
+                                    </button>
+                                </div>
                             </div>
-                            <h2 class="news-card-title">${item.title}</h2>
-                            <div class="news-card-meta">
+                        </a>
+                    </div>
+                `;
+            } else {
+                // Card WITHOUT image: source + headline inside gradient, only footer below
+                return `
+                    <div class="news-card-wrapper">
+                        <a href="${item.link}" class="news-card news-card-no-thumb" target="_blank" rel="noopener noreferrer"
+                           onclick="trackNewsClick('${item.title.replace(/'/g, "\\'")}', '${item.source}', '${item.category}')">
+                            <div class="news-card-no-image">
+                                <div class="news-card-source">
+                                    ${item.source}
+                                    ${badge}
+                                </div>
+                                <h2 class="news-card-title">${item.title}</h2>
+                            </div>
+                            <div class="news-card-footer">
                                 <div class="news-card-meta-left">
                                     <span class="news-card-category" data-cat="${item.category}">${item.category}</span>
                                     <span>${formattedDate}</span>
@@ -607,10 +677,10 @@
                                     Share
                                 </button>
                             </div>
-                        </div>
-                    </a>
-                </div>
-            `;
+                        </a>
+                    </div>
+                `;
+            }
         }
 
         // Share article with referral link
