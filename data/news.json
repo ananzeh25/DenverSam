@@ -1,6 +1,18 @@
 {
   "news": [
     {
+      "id": 16,
+      "title": "Jon Stewart criticizes Schumer, calls for new Democratic leadership",
+      "source": "The Hill",
+      "date": "2026-12-04",
+      "category": "local",
+      "thumbnail": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=800&h=500&fit=crop",
+      "link": "https://thehill.com/homenews/senate/6254625-jon-stewart-criticizes-schumer-re-election/",
+      "type": "editor",
+      "addedAt": "2026-12-04T02:40:00.000Z",
+      "expiresAt": "2026-12-09T02:40:00.000Z"
+    },
+    {
       "id": 15,
       "title": "California sues Kalshi, accusing it of running 'illegal sports gambling' operation",
       "source": "The Guardian",
