@@ -157,50 +157,6 @@
             overflow: hidden;
         }
 
-        /* When card has no image, make it a full overlay layout */
-        .news-card:has(.news-card-no-image) {
-            position: relative;
-        }
-
-        .news-card:has(.news-card-no-image) .news-card-no-image {
-            position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            bottom: 0;
-            height: 100%;
-            z-index: 0;
-        }
-
-        .news-card:has(.news-card-no-image) .news-card-content {
-            position: relative;
-            z-index: 1;
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-            min-height: 180px;
-            padding: 16px 20px;
-        }
-
-        .news-card:has(.news-card-no-image) .news-card-title {
-            font-size: 1.35rem;
-            font-weight: 700;
-            line-height: 1.25;
-            color: #1f2937;
-            margin: 8px 0;
-            flex-grow: 1;
-            display: flex;
-            align-items: center;
-        }
-
-        .news-card:has(.news-card-no-image) .news-card-source {
-            font-size: 0.8rem;
-        }
-
-        .news-card:has(.news-card-no-image) .news-card-meta {
-            margin-top: auto;
-        }
-
         /* Design 1: Colorado Sky Blue - soft wave (cards 1, 4, 7...) */
         .news-card-wrapper:nth-child(3n+1) .news-card-no-image {
             background: linear-gradient(135deg, #e8f4fc 0%, #b8dff7 50%, #89c4e8 100%);
@@ -445,17 +401,9 @@
                 border-radius: 12px !important;
             }
 
-            .news-card-image {
+            .news-card-image,
+            .news-card-no-image {
                 height: 180px;
-            }
-
-            /* Tablet: no-image cards with larger headlines */
-            .news-card:has(.news-card-no-image) .news-card-content {
-                min-height: 190px;
-            }
-
-            .news-card:has(.news-card-no-image) .news-card-title {
-                font-size: 1.4rem;
             }
         }
 
@@ -467,19 +415,9 @@
                 padding: 24px;
             }
 
-            .news-card-image {
+            .news-card-image,
+            .news-card-no-image {
                 height: 160px;
-            }
-
-            /* Larger headlines for no-image cards on desktop */
-            .news-card:has(.news-card-no-image) .news-card-content {
-                min-height: 200px;
-                padding: 20px 24px;
-            }
-
-            .news-card:has(.news-card-no-image) .news-card-title {
-                font-size: 1.5rem;
-                line-height: 1.2;
             }
         }
 
