@@ -1,6 +1,18 @@
 {
   "news": [
     {
+      "id": 17,
+      "title": "Humanoid AI robot seeks to win over skeptical New Yorkers",
+      "source": "Yahoo Tech",
+      "date": "2026-12-04",
+      "category": "local",
+      "thumbnail": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=800&h=500&fit=crop",
+      "link": "https://tech.yahoo.com/ai/meta-ai/articles/humanoid-ai-robot-seeks-win-231957060.html",
+      "type": "editor",
+      "addedAt": "2026-12-04T02:45:00.000Z",
+      "expiresAt": "2026-12-09T02:45:00.000Z"
+    },
+    {
       "id": 16,
       "title": "Jon Stewart criticizes Schumer, calls for new Democratic leadership",
       "source": "The Hill",
