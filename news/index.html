@@ -733,16 +733,17 @@
             // Replace image with gradient
             img.replaceWith(gradientDiv);
 
-            // Convert content to footer
+            // Convert content to footer - restructure to have meta-left and share button as direct children
             if (content) {
-                // Remove source and title from content (they're now in gradient)
-                const sourceEl = content.querySelector('.news-card-source');
-                const titleEl = content.querySelector('.news-card-title');
-                if (sourceEl) sourceEl.remove();
-                if (titleEl) titleEl.remove();
+                const metaLeft = content.querySelector('.news-card-meta-left');
+                const shareBtn = content.querySelector('.news-card-share');
 
-                // Change content class to footer
+                // Clear content and rebuild as footer
+                content.innerHTML = '';
                 content.className = 'news-card-footer';
+
+                if (metaLeft) content.appendChild(metaLeft);
+                if (shareBtn) content.appendChild(shareBtn);
             }
 
             // Add no-thumb class for styling
