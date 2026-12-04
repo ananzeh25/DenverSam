@@ -13,16 +13,16 @@
       "expiresAt": "2026-12-08T06:25:00.000Z"
     },
     {
-      "id": 14,
-      "title": "Trump says US is not looking for an agreement with Iran",
-      "source": "US News",
-      "date": "2026-12-01",
+      "id": "auto-denver7-9xwhs6",
+      "title": "Denver to commit more to road safety spending as advocates push for improvements",
+      "source": "Denver7",
+      "date": "2026-12-03",
       "category": "local",
-      "thumbnail": "https://images.unsplash.com/photo-1501466044931-62695aada8e9?w=800&h=500&fit=crop",
-      "link": "https://www.usnews.com/news/top-news/articles/2026-12-01/trump-says-us-is-not-looking-for-an-agreement-with-iran",
-      "type": "editor",
-      "addedAt": "2026-12-03T06:20:00.000Z",
-      "expiresAt": "2026-12-08T06:20:00.000Z"
+      "thumbnail": null,
+      "link": "https://www.denver7.com/news/local-news/in-your-community/east-denver/denver-to-commit-more-to-road-safety-spending-as-advocates-push-for-improvements",
+      "type": "auto",
+      "addedAt": "2026-12-03T19:08:56.102Z",
+      "expiresAt": "2026-12-08T19:08:56.102Z"
     },
     {
       "id": 13,
@@ -37,16 +37,40 @@
       "expiresAt": "2026-12-07T03:25:00.000Z"
     },
     {
-      "id": "auto-denver7-5vtqok",
-      "title": "Evergreen resident pushes for speed enforcement on Evergreen Parkway, Jefferson County deputies defend efforts",
-      "source": "Denver7",
-      "date": "2026-12-02",
+      "id": "auto-fox31-2ymoub",
+      "title": "Haiti opens new public hospital in major triumph over violent gangs",
+      "source": "FOX31",
+      "date": "2026-12-03",
       "category": "local",
-      "thumbnail": null,
-      "link": "https://www.denver7.com/news/local-news/in-your-community/jeffco/evergreen-resident-pushes-for-speed-enforcement-along-evergreen-parkway-jefferson-county-deputies-defend-efforts",
+      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/6b1104df009c62.65580768.jpeg?w=900",
+      "link": "https://kdvr.com/news/health/ap-haiti-opens-new-public-hospital-in-major-triumph-over-violent-gangs/",
       "type": "auto",
-      "addedAt": "2026-12-03T06:13:46.036Z",
-      "expiresAt": "2026-12-08T06:13:46.036Z"
+      "addedAt": "2026-12-03T19:08:56.112Z",
+      "expiresAt": "2026-12-08T19:08:56.112Z"
+    },
+    {
+      "id": 14,
+      "title": "Trump says US is not looking for an agreement with Iran",
+      "source": "US News",
+      "date": "2026-12-01",
+      "category": "local",
+      "thumbnail": "https://images.unsplash.com/photo-1501466044931-62695aada8e9?w=800&h=500&fit=crop",
+      "link": "https://www.usnews.com/news/top-news/articles/2026-12-01/trump-says-us-is-not-looking-for-an-agreement-with-iran",
+      "type": "editor",
+      "addedAt": "2026-12-03T06:20:00.000Z",
+      "expiresAt": "2026-12-08T06:20:00.000Z"
+    },
+    {
+      "id": "auto-youtube-pwrx5v",
+      "title": "DPD crime lab's DNA testing backlog increases",
+      "source": "9NEWS",
+      "date": "2026-12-03",
+      "category": "videos",
+      "thumbnail": "https://img.youtube.com/vi/e9XAPbEjvc4/hqdefault.jpg",
+      "link": "https://www.youtube.com/watch?v=e9XAPbEjvc4",
+      "type": "auto",
+      "addedAt": "2026-12-03T19:08:56.132Z",
+      "expiresAt": "2026-12-08T19:08:56.132Z"
     },
     {
       "id": 12,
@@ -61,16 +85,16 @@
       "expiresAt": "2026-12-07T03:15:00.000Z"
     },
     {
-      "id": "auto-fox31-dgbuu0",
-      "title": "Violent clashes in Indonesia's Papua region after independence anniversary protests leave 17 dead",
-      "source": "FOX31",
-      "date": "2026-12-02",
+      "id": "auto-denver7-vrkuc5",
+      "title": "Nuggets suffer embarrassing loss to the short-handed 76ers",
+      "source": "Denver7",
+      "date": "2026-12-03",
       "category": "local",
-      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/6b101ba54b92d2.42131595.jpeg?w=900",
-      "link": "https://kdvr.com/news/money/ap-violent-clashes-in-indonesias-papua-region-after-independence-anniversary-protests-leave-17-dead/",
+      "thumbnail": null,
+      "link": "https://www.denver7.com/sports/nuggets/nuggets-suffer-embarrassing-loss-to-the-short-handed-76ers",
       "type": "auto",
-      "addedAt": "2026-12-03T06:13:46.033Z",
-      "expiresAt": "2026-12-08T06:13:46.033Z"
+      "addedAt": "2026-12-03T19:08:56.102Z",
+      "expiresAt": "2026-12-08T19:08:56.102Z"
     },
     {
       "id": 11,
@@ -85,16 +109,16 @@
       "expiresAt": "2026-12-06T16:30:00.000Z"
     },
     {
-      "id": "auto-youtube-ozpv1h",
-      "title": "Latest headlines | Vail Resorts wants 16M more gallons from Breckenridge for snow",
-      "source": "9NEWS",
-      "date": "2026-12-02",
-      "category": "videos",
-      "thumbnail": "https://img.youtube.com/vi/KvqM9gGdcJ4/hqdefault.jpg",
-      "link": "https://www.youtube.com/watch?v=KvqM9gGdcJ4",
+      "id": "auto-fox31-b7z2g6",
+      "title": "Asian stocks are mixed as the Nvidia inquiry widens in the US",
+      "source": "FOX31",
+      "date": "2026-12-03",
+      "category": "local",
+      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/6b10fdd8acb915.25978583.jpeg?w=900",
+      "link": "https://kdvr.com/news/money/ap-asian-stocks-are-mixed-as-the-nvidia-inquiry-widens-in-the-us/",
       "type": "auto",
-      "addedAt": "2026-12-03T06:13:46.034Z",
-      "expiresAt": "2026-12-08T06:13:46.034Z"
+      "addedAt": "2026-12-03T19:08:56.112Z",
+      "expiresAt": "2026-12-08T19:08:56.112Z"
     },
     {
       "id": 10,
@@ -109,16 +133,16 @@
       "expiresAt": "2026-12-06T00:00:00.000Z"
     },
     {
-      "id": "auto-denver7-9hac42",
-      "title": "Denver unanimously approves Burnham Yard Broncos stadium plan after Baker neighbors push for traffic safety",
-      "source": "Denver7",
-      "date": "2026-12-02",
-      "category": "local",
-      "thumbnail": null,
-      "link": "https://www.denver7.com/news/front-range/denver/baker-neighbors-push-for-traffic-safeguards-as-denver-weighs-burnham-yard-broncos-stadium-plan",
+      "id": "auto-youtube-51prlu",
+      "title": "Latest headlines | CSU fires athletic director for cause",
+      "source": "9NEWS",
+      "date": "2026-12-03",
+      "category": "videos",
+      "thumbnail": "https://img.youtube.com/vi/6f3xFNE676A/hqdefault.jpg",
+      "link": "https://www.youtube.com/watch?v=6f3xFNE676A",
       "type": "auto",
-      "addedAt": "2026-12-03T06:13:46.036Z",
-      "expiresAt": "2026-12-08T06:13:46.036Z"
+      "addedAt": "2026-12-03T19:08:56.132Z",
+      "expiresAt": "2026-12-08T19:08:56.132Z"
     },
     {
       "id": 9,
@@ -132,6 +156,162 @@
       "type": "editor",
       "addedAt": "2026-11-30T18:42:03.564Z",
       "expiresAt": "2026-12-05T18:42:03.564Z"
+    },
+    {
+      "id": "auto-denver7-vpuy2u",
+      "title": "Sterling Ranch families enjoy a sensory-friendly visit with Santa",
+      "source": "Denver7",
+      "date": "2026-12-03",
+      "category": "local",
+      "thumbnail": null,
+      "link": "https://www.denver7.com/news/local-news/in-your-community/dougco/sterling-ranch-families-enjoy-a-sensory-friendly-visit-with-santa",
+      "type": "auto",
+      "addedAt": "2026-12-03T19:08:56.102Z",
+      "expiresAt": "2026-12-08T19:08:56.102Z"
+    },
+    {
+      "id": "auto-fox31-ujmsys",
+      "title": "Jensen Huang to testify publicly as Nvidia scrutiny deepens on Capitol Hill",
+      "source": "FOX31",
+      "date": "2026-12-03",
+      "category": "local",
+      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/6b10f91c10a860.97409076.jpeg?w=900",
+      "link": "https://kdvr.com/news/money/ap-jensen-huang-to-testify-publicly-as-nvidia-scrutiny-deepens-on-capitol-hill/",
+      "type": "auto",
+      "addedAt": "2026-12-03T19:08:56.112Z",
+      "expiresAt": "2026-12-08T19:08:56.112Z"
+    },
+    {
+      "id": "auto-youtube-x8gowp",
+      "title": "CSU fires athletic director John Weber for cause",
+      "source": "9NEWS",
+      "date": "2026-12-03",
+      "category": "videos",
+      "thumbnail": "https://img.youtube.com/vi/4vTidlp7A3g/hqdefault.jpg",
+      "link": "https://www.youtube.com/watch?v=4vTidlp7A3g",
+      "type": "auto",
+      "addedAt": "2026-12-03T19:08:56.132Z",
+      "expiresAt": "2026-12-08T19:08:56.132Z"
+    },
+    {
+      "id": "auto-denver7-2iwwf",
+      "title": "Denver Planning Board approves Burnham Yard Plan, charting 20-year vision around proposed Broncos stadium site",
+      "source": "Denver7",
+      "date": "2026-12-03",
+      "category": "local",
+      "thumbnail": "https://ewscripps.brightspotcdn.com/d8/3f/581d89ab49fc8ecda3e247e7c850/denver-planning-meeting.png",
+      "link": "https://www.denver7.com/news/local-news/denver-planning-board-approves-burnham-yard-plan-charting-20-year-vision-around-proposed-broncos-stadium-site",
+      "type": "auto",
+      "addedAt": "2026-12-03T19:08:56.102Z",
+      "expiresAt": "2026-12-08T19:08:56.102Z"
+    },
+    {
+      "id": "auto-fox31-j3gqxc",
+      "title": "About 1 in 3 Americans skipped medical care in recent months because of costs, new Gallup poll finds",
+      "source": "FOX31",
+      "date": "2026-12-03",
+      "category": "local",
+      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/6b10f7fa3486f4.30165914.jpeg?w=900",
+      "link": "https://kdvr.com/news/health/ap-about-1-in-3-americans-skipped-medical-care-in-recent-months-because-of-costs-new-gallup-poll-finds/",
+      "type": "auto",
+      "addedAt": "2026-12-03T19:08:56.112Z",
+      "expiresAt": "2026-12-08T19:08:56.112Z"
+    },
+    {
+      "id": "auto-youtube-8qwt1t",
+      "title": "Flock cutting staff by 28% as cities cut ties with the company",
+      "source": "9NEWS",
+      "date": "2026-12-03",
+      "category": "videos",
+      "thumbnail": "https://img.youtube.com/vi/yAhp_AVtUik/hqdefault.jpg",
+      "link": "https://www.youtube.com/watch?v=yAhp_AVtUik",
+      "type": "auto",
+      "addedAt": "2026-12-03T19:08:56.132Z",
+      "expiresAt": "2026-12-08T19:08:56.132Z"
+    },
+    {
+      "id": "auto-denver7-bb07w1",
+      "title": "GEO Group releases some records in Aurora ICE facility tuberculosis probe, but officials say it's not enough",
+      "source": "Denver7",
+      "date": "2026-12-03",
+      "category": "local",
+      "thumbnail": "https://ewscripps.brightspotcdn.com/ce/ca/5b26846341fd8b2e6bd953a64b03/daly-image.jpg",
+      "link": "https://www.denver7.com/news/local-news/in-your-community/north-metro/geo-group-releases-some-records-in-aurora-ice-facility-tuberculosis-probe-but-officials-say-its-not-enough",
+      "type": "auto",
+      "addedAt": "2026-12-03T19:08:56.102Z",
+      "expiresAt": "2026-12-08T19:08:56.102Z"
+    },
+    {
+      "id": "auto-fox31-waiwqy",
+      "title": "'Staple' of South Broadway business community detained by ICE",
+      "source": "FOX31",
+      "date": "2026-12-03",
+      "category": "local",
+      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/La-Loteria.jpg?w=900",
+      "link": "https://kdvr.com/news/local/staple-of-south-broadway-business-community-detained-by-ice/",
+      "type": "auto",
+      "addedAt": "2026-12-03T19:08:56.112Z",
+      "expiresAt": "2026-12-08T19:08:56.112Z"
+    },
+    {
+      "id": "auto-youtube-x0haqs",
+      "title": "Volunteers ready to help with snow shoveling",
+      "source": "9NEWS",
+      "date": "2026-12-03",
+      "category": "videos",
+      "thumbnail": "https://img.youtube.com/vi/t7_r9SCi2aw/hqdefault.jpg",
+      "link": "https://www.youtube.com/watch?v=t7_r9SCi2aw",
+      "type": "auto",
+      "addedAt": "2026-12-03T19:08:56.132Z",
+      "expiresAt": "2026-12-08T19:08:56.132Z"
+    },
+    {
+      "id": "auto-denver7-5vtqok",
+      "title": "Evergreen resident pushes for speed enforcement on Evergreen Parkway, Jefferson County deputies defend efforts",
+      "source": "Denver7",
+      "date": "2026-12-02",
+      "category": "local",
+      "thumbnail": null,
+      "link": "https://www.denver7.com/news/local-news/in-your-community/jeffco/evergreen-resident-pushes-for-speed-enforcement-along-evergreen-parkway-jefferson-county-deputies-defend-efforts",
+      "type": "auto",
+      "addedAt": "2026-12-03T06:13:46.036Z",
+      "expiresAt": "2026-12-08T06:13:46.036Z"
+    },
+    {
+      "id": "auto-fox31-dgbuu0",
+      "title": "Violent clashes in Indonesia's Papua region after independence anniversary protests leave 17 dead",
+      "source": "FOX31",
+      "date": "2026-12-02",
+      "category": "local",
+      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/6b101ba54b92d2.42131595.jpeg?w=900",
+      "link": "https://kdvr.com/news/money/ap-violent-clashes-in-indonesias-papua-region-after-independence-anniversary-protests-leave-17-dead/",
+      "type": "auto",
+      "addedAt": "2026-12-03T06:13:46.033Z",
+      "expiresAt": "2026-12-08T06:13:46.033Z"
+    },
+    {
+      "id": "auto-youtube-ozpv1h",
+      "title": "Latest headlines | Vail Resorts wants 16M more gallons from Breckenridge for snow",
+      "source": "9NEWS",
+      "date": "2026-12-02",
+      "category": "videos",
+      "thumbnail": "https://img.youtube.com/vi/KvqM9gGdcJ4/hqdefault.jpg",
+      "link": "https://www.youtube.com/watch?v=KvqM9gGdcJ4",
+      "type": "auto",
+      "addedAt": "2026-12-03T06:13:46.034Z",
+      "expiresAt": "2026-12-08T06:13:46.034Z"
+    },
+    {
+      "id": "auto-denver7-9hac42",
+      "title": "Denver unanimously approves Burnham Yard Broncos stadium plan after Baker neighbors push for traffic safety",
+      "source": "Denver7",
+      "date": "2026-12-02",
+      "category": "local",
+      "thumbnail": null,
+      "link": "https://www.denver7.com/news/front-range/denver/baker-neighbors-push-for-traffic-safeguards-as-denver-weighs-burnham-yard-broncos-stadium-plan",
+      "type": "auto",
+      "addedAt": "2026-12-03T06:13:46.036Z",
+      "expiresAt": "2026-12-08T06:13:46.036Z"
     },
     {
       "id": "auto-fox31-j91gm4",
@@ -158,18 +338,6 @@
       "expiresAt": "2026-12-08T06:13:46.034Z"
     },
     {
-      "id": "auto-denver7-7oevmr",
-      "title": "'Positively Colorado' highlights inspiring stories from across the state",
-      "source": "Denver7",
-      "date": "2026-12-02",
-      "category": "local",
-      "thumbnail": null,
-      "link": "https://www.denver7.com/lifestyle/positively-colorado/positively-colorado-highlights-inspiring-stories-from-across-the-state",
-      "type": "auto",
-      "addedAt": "2026-12-03T06:13:46.036Z",
-      "expiresAt": "2026-12-08T06:13:46.036Z"
-    },
-    {
       "id": "auto-fox31-a0htn",
       "title": "Democrats eye big spending and tax rewrites, but Trump likely to narrow what becomes law",
       "source": "FOX31",
@@ -194,18 +362,6 @@
       "expiresAt": "2026-12-08T06:13:46.034Z"
     },
     {
-      "id": "auto-denver7-kmv9vc",
-      "title": "Winter storm warning goes into effect Thursday for portions of the Palmer Divide",
-      "source": "Denver7",
-      "date": "2026-12-02",
-      "category": "local",
-      "thumbnail": null,
-      "link": "https://www.denver7.com/weather/denver-weather/fast-moving-storm-will-roll-through-colorado-over-the-next-24-hours",
-      "type": "auto",
-      "addedAt": "2026-12-03T06:13:46.036Z",
-      "expiresAt": "2026-12-08T06:13:46.036Z"
-    },
-    {
       "id": "auto-fox31-w3l7q1",
       "title": "A lone voice of dissent against Trump's agenda remains at a civil rights agency. But for how long?",
       "source": "FOX31",
@@ -228,18 +384,6 @@
       "type": "auto",
       "addedAt": "2026-12-03T06:13:46.034Z",
       "expiresAt": "2026-12-08T06:13:46.034Z"
-    },
-    {
-      "id": "auto-denver7-dhmm50",
-      "title": "New organ donation rules create standardized nationwide process",
-      "source": "Denver7",
-      "date": "2026-12-02",
-      "category": "local",
-      "thumbnail": null,
-      "link": "https://www.denver7.com/news/local-news/new-organ-donation-rules-create-standardized-nationwide-process",
-      "type": "auto",
-      "addedAt": "2026-12-03T06:13:46.036Z",
-      "expiresAt": "2026-12-08T06:13:46.036Z"
     },
     {
       "id": "auto-fox31-8j72ah",
@@ -338,6 +482,18 @@
       "expiresAt": "2026-12-06T15:10:03.252Z"
     },
     {
+      "id": "auto-denver7-h17bke",
+      "title": "More people are starting businesses in Denver, and a new chamber of commerce wants to help them succeed",
+      "source": "Denver7",
+      "date": "2026-12-01",
+      "category": "local",
+      "thumbnail": "https://ewscripps.brightspotcdn.com/25/86/17049ccd4e2ab5ba35975ae3c7bf/arica-and-candice.jpg",
+      "link": "https://www.denver7.com/news/local-news/more-people-are-starting-businesses-in-denver-and-a-new-chamber-of-commerce-wants-to-help-them-succeed",
+      "type": "auto",
+      "addedAt": "2026-12-01T15:10:03.172Z",
+      "expiresAt": "2026-12-06T15:10:03.172Z"
+    },
+    {
       "id": "auto-fox31-1h1r3z",
       "title": "Interpol adds Silver Notice to track criminal assets across borders",
       "source": "FOX31",
@@ -360,18 +516,6 @@
       "type": "auto",
       "addedAt": "2026-12-01T15:10:03.252Z",
       "expiresAt": "2026-12-06T15:10:03.252Z"
-    },
-    {
-      "id": "auto-denver7-h17bke",
-      "title": "More people are starting businesses in Denver, and a new chamber of commerce wants to help them succeed",
-      "source": "Denver7",
-      "date": "2026-12-01",
-      "category": "local",
-      "thumbnail": "https://ewscripps.brightspotcdn.com/25/86/17049ccd4e2ab5ba35975ae3c7bf/arica-and-candice.jpg",
-      "link": "https://www.denver7.com/news/local-news/more-people-are-starting-businesses-in-denver-and-a-new-chamber-of-commerce-wants-to-help-them-succeed",
-      "type": "auto",
-      "addedAt": "2026-12-01T15:10:03.172Z",
-      "expiresAt": "2026-12-06T15:10:03.172Z"
     },
     {
       "id": "auto-fox31-76270",
@@ -456,90 +600,6 @@
       "type": "auto",
       "addedAt": "2026-11-30T18:42:03.507Z",
       "expiresAt": "2026-12-05T18:42:03.507Z"
-    },
-    {
-      "id": "auto-youtube-pbnaow",
-      "title": "Deion Sanders asked about his future at Colorado after finishing 4th season with 5-7 record",
-      "source": "9NEWS",
-      "date": "2026-11-30",
-      "category": "videos",
-      "thumbnail": "https://img.youtube.com/vi/E-MQNmOyYSE/hqdefault.jpg",
-      "link": "https://www.youtube.com/watch?v=E-MQNmOyYSE",
-      "type": "auto",
-      "addedAt": "2026-11-30T18:42:03.563Z",
-      "expiresAt": "2026-12-05T18:42:03.563Z"
-    },
-    {
-      "id": "auto-fox31-2untkc",
-      "title": "World's biggest producer Congo suspends export of cobalt critical for rechargeable batteries",
-      "source": "FOX31",
-      "date": "2026-11-30",
-      "category": "local",
-      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/11/6b0d5c80123dc9.14826582.jpeg?w=900",
-      "link": "https://kdvr.com/news/money/ap-worlds-biggest-producer-congo-suspends-export-of-cobalt-critical-for-rechargeable-batteries/",
-      "type": "auto",
-      "addedAt": "2026-11-30T18:42:03.507Z",
-      "expiresAt": "2026-12-05T18:42:03.507Z"
-    },
-    {
-      "id": "auto-youtube-8y2w0z",
-      "title": "‘Grand Theft Auto IV’ soundtrack makes history with debut at No. 1",
-      "source": "9NEWS",
-      "date": "2026-11-30",
-      "category": "videos",
-      "thumbnail": "https://img.youtube.com/vi/SdJZEzZ7IRU/hqdefault.jpg",
-      "link": "https://www.youtube.com/watch?v=SdJZEzZ7IRU",
-      "type": "auto",
-      "addedAt": "2026-11-30T18:42:03.563Z",
-      "expiresAt": "2026-12-05T18:42:03.563Z"
-    },
-    {
-      "id": "auto-fox31-qx43rs",
-      "title": "Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks",
-      "source": "FOX31",
-      "date": "2026-11-30",
-      "category": "local",
-      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/11/6b0d2b5059e625.44900105.jpeg?w=900",
-      "link": "https://kdvr.com/news/health/ap-deaths-in-congos-ebola-outbreak-reach-6000-as-health-workers-endure-attacks/",
-      "type": "auto",
-      "addedAt": "2026-11-30T18:42:03.507Z",
-      "expiresAt": "2026-12-05T18:42:03.507Z"
-    },
-    {
-      "id": "auto-youtube-b8zwty",
-      "title": "Police search for armed robber who zip-tied coin shop owner in Arvada",
-      "source": "9NEWS",
-      "date": "2026-11-30",
-      "category": "videos",
-      "thumbnail": "https://i2.ytimg.com/vi/AopYNf6UZ-0/hqdefault.jpg",
-      "link": "https://www.youtube.com/shorts/AopYNf6UZ-0",
-      "type": "auto",
-      "addedAt": "2026-11-30T18:42:03.563Z",
-      "expiresAt": "2026-12-05T18:42:03.563Z"
-    },
-    {
-      "id": "auto-fox31-1e2smg",
-      "title": "China manufacturing contracts as weak domestic spending offsets export demand",
-      "source": "FOX31",
-      "date": "2026-11-30",
-      "category": "local",
-      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/11/6b0d15017ca492.52134471.jpeg?w=900",
-      "link": "https://kdvr.com/news/money/ap-china-manufacturing-contracts-as-weak-domestic-spending-offsets-export-demand/",
-      "type": "auto",
-      "addedAt": "2026-11-30T18:42:03.507Z",
-      "expiresAt": "2026-12-05T18:42:03.507Z"
-    },
-    {
-      "id": "auto-youtube-sm7vuy",
-      "title": "Woman accused of causing $13,000 of damage after entering Aurora home",
-      "source": "9NEWS",
-      "date": "2026-11-30",
-      "category": "videos",
-      "thumbnail": "https://i3.ytimg.com/vi/RXztiajDQt8/hqdefault.jpg",
-      "link": "https://www.youtube.com/shorts/RXztiajDQt8",
-      "type": "auto",
-      "addedAt": "2026-11-30T18:42:03.563Z",
-      "expiresAt": "2026-12-05T18:42:03.563Z"
     }
   ],
   "config": {
@@ -550,5 +610,5 @@
     "clickedExpireDays": 5,
     "newsJsonPath": "/home/runner/work/DenverSam/DenverSam/data/news.json"
   },
-  "lastUpdated": "2026-12-03T06:13:46.038Z"
+  "lastUpdated": "2026-12-03T19:08:56.134Z"
 }
