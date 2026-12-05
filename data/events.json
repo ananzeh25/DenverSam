@@ -1,6 +1,144 @@
 {
   "events": [
     {
+      "id": 30,
+      "title": "Mile High Tree & Drone Show",
+      "description": "Walk inside illuminated tree, 600-drone show nightly over downtown",
+      "location": "Tivoli Quad, Auraria Campus",
+      "date": "2026-12-05",
+      "endDate": "2026-12-31",
+      "category": "free",
+      "link": "https://www.denver.org/holidays/"
+    },
+    {
+      "id": 29,
+      "title": "Cherry Creek Holiday Market",
+      "description": "45+ local artisans, heated Mistletoe Lounge cocktail tent",
+      "location": "Fillmore Plaza, Cherry Creek",
+      "date": "2026-12-05",
+      "endDate": "2026-12-24",
+      "category": "market",
+      "link": "https://www.cherrycreekholidaymarket.com/"
+    },
+    {
+      "id": 28,
+      "title": "Denver Christkindlmarket",
+      "description": "German-style market with glühwein, Bavarian food, European gifts",
+      "location": "Tivoli Quad, Auraria Campus",
+      "date": "2026-12-05",
+      "endDate": "2026-12-23",
+      "category": "market",
+      "link": "https://www.christkindlmarketdenver.com/"
+    },
+    {
+      "id": 27,
+      "title": "Spookadelia: Unspoken",
+      "description": "Immersive art and theatrical exhibition, evening slots at 5PM",
+      "location": "Spectra Art Space, South Broadway",
+      "date": "2026-12-07",
+      "category": "theater",
+      "link": "https://www.spectraartspace.com/"
+    },
+    {
+      "id": 26,
+      "title": "RunDenver Winter Series",
+      "description": "Winter race series with collectible finisher medals, 9AM start",
+      "location": "Denver City Park",
+      "date": "2026-12-06",
+      "category": "outdoor",
+      "link": "https://www.rundenver.com/"
+    },
+    {
+      "id": 25,
+      "title": "Santa at the Station",
+      "description": "Free indoor visits and photos with Santa and Mrs. Claus",
+      "location": "Great Hall, Denver Union Station",
+      "date": "2026-12-06",
+      "category": "family",
+      "link": "https://www.unionstationindenver.com/"
+    },
+    {
+      "id": 24,
+      "title": "Mistletoe Market at Dairy Block",
+      "description": "20+ local makers, carolers, cocktails, story time with Cindy Lou Who",
+      "location": "Dairy Block, LoDo",
+      "date": "2026-12-06",
+      "category": "market",
+      "link": "https://www.dairyblock.com/"
+    },
+    {
+      "id": 23,
+      "title": "Broncos vs Dolphins",
+      "description": "Denver hosts Miami. Heavy traffic expected around I-25 and Colfax",
+      "location": "Empower Field at Mile High",
+      "date": "2026-12-06",
+      "category": "sports",
+      "link": "https://www.denverbroncos.com/"
+    },
+    {
+      "id": 22,
+      "title": "Denver Pioneers vs North Dakota",
+      "description": "Men's hockey, 6PM puck drop",
+      "location": "Magness Arena",
+      "date": "2026-12-05",
+      "category": "sports",
+      "link": "https://denverpioneers.com/"
+    },
+    {
+      "id": 21,
+      "title": "A Classical Christmas",
+      "description": "Colorado Symphony performs holiday favorites, 7:30PM",
+      "location": "Boettcher Concert Hall",
+      "date": "2026-12-05",
+      "category": "concert",
+      "link": "https://coloradosymphony.org/"
+    },
+    {
+      "id": 20,
+      "title": "History On Tap: Krampus Night",
+      "description": "$20 guided walking tour of Denver's first historic district, 2PM",
+      "location": "Terminal Bar, Union Station",
+      "date": "2026-12-05",
+      "category": "nightlife",
+      "link": "https://www.historycolorado.org/"
+    },
+    {
+      "id": 19,
+      "title": "Merry Market at McGregor Square",
+      "description": "Local vendors, free photos with Santa Dinger, 11AM-9PM",
+      "location": "McGregor Square",
+      "date": "2026-12-05",
+      "category": "market",
+      "link": "https://www.mcgregorsquare.com/"
+    },
+    {
+      "id": 18,
+      "title": "Christmas Beer & Cookie Tour",
+      "description": "Guided tour of 4 breweries with 10+ craft pours and gourmet cookies",
+      "location": "Starts at Ratio Beerworks, 11:45AM",
+      "date": "2026-12-05",
+      "category": "food",
+      "link": "https://www.denverbeertour.com/"
+    },
+    {
+      "id": 17,
+      "title": "9NEWS Parade of Lights",
+      "description": "52nd annual parade with illuminated floats, bands, giant balloons",
+      "location": "Downtown Denver",
+      "date": "2026-12-05",
+      "category": "parade",
+      "link": "https://www.denverparadeoflights.com/"
+    },
+    {
+      "id": 16,
+      "title": "9NEWS Parade of Lights",
+      "description": "52nd annual parade with illuminated floats, bands, giant balloons",
+      "location": "Downtown Denver",
+      "date": "2026-12-06",
+      "category": "parade",
+      "link": "https://www.denverparadeoflights.com/"
+    },
+    {
       "id": 15,
       "title": "The Nutcracker",
       "description": "Colorado Ballet's beloved holiday classic",
