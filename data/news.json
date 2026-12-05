@@ -6,9 +6,9 @@
       "source": "US News",
       "date": "2026-12-05",
       "category": "local",
-      "thumbnail": null,
+      "thumbnail": "https://images.unsplash.com/photo-1518639192441-8fce0a366e2e?w=800&h=500&fit=crop",
       "link": "https://www.usnews.com/news/world/articles/2026-12-03/mexico-in-talks-with-russia-over-citizens-recruited-for-ukraine-war-president-says",
-      "type": "feed",
+      "type": "editor",
       "addedAt": "2026-12-05T14:30:00.000Z",
       "expiresAt": "2026-12-10T14:30:00.000Z"
     },
@@ -18,9 +18,9 @@
       "source": "Maritime Executive",
       "date": "2026-12-05",
       "category": "local",
-      "thumbnail": null,
+      "thumbnail": "https://images.unsplash.com/photo-1524522173746-f628baad3644?w=800&h=500&fit=crop",
       "link": "https://maritime-executive.com/article/court-dismisses-us-forfeiture-claim-for-oil-tanker-seized-off-venezuela",
-      "type": "feed",
+      "type": "editor",
       "addedAt": "2026-12-05T14:00:00.000Z",
       "expiresAt": "2026-12-10T14:00:00.000Z"
     },
