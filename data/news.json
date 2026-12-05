@@ -1,6 +1,18 @@
 {
   "news": [
     {
+      "id": 19,
+      "title": "Opinion: They Gave Me a Ticket While I Was Fighting Eviction",
+      "source": "Denver Sam",
+      "date": "2026-12-05",
+      "category": "local",
+      "thumbnail": "/media/uploads/Market-and-Walnut-.jpg",
+      "link": "/denver/mail-in-parking-citations/",
+      "type": "editor",
+      "addedAt": "2026-12-05T12:00:00.000Z",
+      "expiresAt": "2026-12-12T12:00:00.000Z"
+    },
+    {
       "id": 17,
       "title": "Humanoid AI robot seeks to win over skeptical New Yorkers",
       "source": "Yahoo Tech",
