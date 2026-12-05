@@ -313,19 +313,6 @@
       "expiresAt": "2026-12-10T14:51:08.798Z"
     },
     {
-      "id": 9,
-      "title": "UPS Semi Truck Loses Control On I-70 Snow",
-      "source": "YouTube",
-      "date": "2026-11-30",
-      "category": "traffic",
-      "thumbnail": "https://i.ytimg.com/vi/bbI48Zoe_Uw/hqdefault.jpg",
-      "link": "https://youtube.com/shorts/bbI48Zoe_Uw",
-      "status": "new",
-      "type": "editor",
-      "addedAt": "2026-11-30T18:42:03.564Z",
-      "expiresAt": "2026-12-05T18:42:03.564Z"
-    },
-    {
       "id": "auto-fox31-pzw1su",
       "title": "Park Hill neighbors raise questions over possible opioid addiction treatment building",
       "source": "FOX31",
@@ -350,6 +337,42 @@
       "expiresAt": "2026-12-10T14:51:08.651Z"
     },
     {
+      "id": "auto-denver7-uhbljq",
+      "title": "A strong winter storm will bring snow and gusty wind to Colorado this weekend",
+      "source": "Denver7",
+      "date": "2026-12-05",
+      "category": "local",
+      "thumbnail": "https://ewscripps.brightspotcdn.com/1c/df/84bb78f3448eab4f125b3e1d0536/highs-today-120526.jpg",
+      "link": "https://www.denver7.com/weather/denver-weather/a-strong-winter-storm-will-bring-snow-and-gusty-wind-to-colorado-this-weekend",
+      "type": "auto",
+      "addedAt": "2026-12-05T23:35:17.315Z",
+      "expiresAt": "2026-12-10T23:35:17.315Z"
+    },
+    {
+      "id": "auto-fox31-csz9ch",
+      "title": "Democrats see new leverage to restrict Trump’s war in Iran as a possible government shutdown looms",
+      "source": "FOX31",
+      "date": "2026-12-05",
+      "category": "local",
+      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/6b140dd3713c53.04002511.jpeg?w=900",
+      "link": "https://kdvr.com/news/money/ap-democrats-see-new-leverage-to-restrict-trumps-war-in-iran-as-a-possible-government-shutdown-looms/",
+      "type": "auto",
+      "addedAt": "2026-12-05T23:35:17.220Z",
+      "expiresAt": "2026-12-10T23:35:17.220Z"
+    },
+    {
+      "id": "auto-youtube-30zpjq",
+      "title": "Latest forecast | Expect gusty snow at Parade of Lights and other weekend events",
+      "source": "9NEWS",
+      "date": "2026-12-05",
+      "category": "videos",
+      "thumbnail": "https://img.youtube.com/vi/0RIzFTrBL0U/hqdefault.jpg",
+      "link": "https://www.youtube.com/watch?v=0RIzFTrBL0U",
+      "type": "auto",
+      "addedAt": "2026-12-05T23:35:17.199Z",
+      "expiresAt": "2026-12-10T23:35:17.199Z"
+    },
+    {
       "id": "auto-denver7-ca2u27",
       "title": "Wedgewood makes 31 saves to help Avalanche to 4-0 win over Red Wings",
       "source": "Denver7",
@@ -357,6 +380,78 @@
       "category": "local",
       "thumbnail": null,
       "link": "https://www.denver7.com/sports/avalanche/wedgewood-makes-31-saves-to-help-avalanche-to-4-0-win-over-red-wings",
+      "type": "auto",
+      "addedAt": "2026-12-04T11:55:32.370Z",
+      "expiresAt": "2026-12-09T11:55:32.370Z"
+    },
+    {
+      "id": "auto-fox31-e9baoq",
+      "title": "New guidelines will result in more Americans being diagnosed with iron deficiency",
+      "source": "FOX31",
+      "date": "2026-12-05",
+      "category": "local",
+      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/6b140b6c98b8c1.22069482.jpeg?w=900",
+      "link": "https://kdvr.com/news/health/ap-new-guidelines-will-result-in-more-americans-being-diagnosed-with-iron-deficiency/",
+      "type": "auto",
+      "addedAt": "2026-12-05T23:35:17.220Z",
+      "expiresAt": "2026-12-10T23:35:17.220Z"
+    },
+    {
+      "id": "auto-youtube-lnllbp",
+      "title": "Latest headlines | Chaos at Colorado State as athletic officials sue university over firings",
+      "source": "9NEWS",
+      "date": "2026-12-05",
+      "category": "videos",
+      "thumbnail": "https://img.youtube.com/vi/lDsOZ86gKVY/hqdefault.jpg",
+      "link": "https://www.youtube.com/watch?v=lDsOZ86gKVY",
+      "type": "auto",
+      "addedAt": "2026-12-05T23:35:17.199Z",
+      "expiresAt": "2026-12-10T23:35:17.199Z"
+    },
+    {
+      "id": "auto-denver7-y1sg1",
+      "title": "Cold truth: Cheesman Park condo building without heat since October",
+      "source": "Denver7",
+      "date": "2026-12-04",
+      "category": "local",
+      "thumbnail": null,
+      "link": "https://www.denver7.com/news/local-news/in-your-community/east-denver/cold-truth-cheesman-park-condo-building-without-heat-since-october",
+      "type": "auto",
+      "addedAt": "2026-12-04T11:55:32.370Z",
+      "expiresAt": "2026-12-09T11:55:32.370Z"
+    },
+    {
+      "id": "auto-fox31-hprsdw",
+      "title": "British spy chief warns of AI's 'catastrophic risks' and cyber disruption ahead",
+      "source": "FOX31",
+      "date": "2026-12-05",
+      "category": "local",
+      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/6b140593963133.99529742.jpeg?w=900",
+      "link": "https://kdvr.com/news/money/ap-british-spy-chief-warns-of-ai-peril-and-cyber-disruption-ahead/",
+      "type": "auto",
+      "addedAt": "2026-12-05T23:35:17.220Z",
+      "expiresAt": "2026-12-10T23:35:17.220Z"
+    },
+    {
+      "id": "auto-youtube-yj6k1",
+      "title": "Colorado State climatologist examines potential winter weather patterns and impacts on snowpack",
+      "source": "9NEWS",
+      "date": "2026-12-05",
+      "category": "videos",
+      "thumbnail": "https://img.youtube.com/vi/x8GBgZ0ypUA/hqdefault.jpg",
+      "link": "https://www.youtube.com/watch?v=x8GBgZ0ypUA",
+      "type": "auto",
+      "addedAt": "2026-12-05T23:35:17.199Z",
+      "expiresAt": "2026-12-10T23:35:17.199Z"
+    },
+    {
+      "id": "auto-denver7-jh6bx3",
+      "title": "Denver7 speaks with newly sworn in Castle Rock councilmembers",
+      "source": "Denver7",
+      "date": "2026-12-04",
+      "category": "local",
+      "thumbnail": "https://ewscripps.brightspotcdn.com/59/bd/db1696aa4ec785140ae83261cb66/screenshot-2026-12-03-at-7-59-10-pm.png",
+      "link": "https://www.denver7.com/news/local-news/in-your-community/dougco/denver7-speaks-with-newly-sworn-in-castle-rock-councilmembers",
       "type": "auto",
       "addedAt": "2026-12-04T11:55:32.370Z",
       "expiresAt": "2026-12-09T11:55:32.370Z"
@@ -374,25 +469,25 @@
       "expiresAt": "2026-12-09T20:04:03.052Z"
     },
     {
-      "id": "auto-youtube-jsyptp",
-      "title": "Ex-CSU AD files suit, fired day after Jim Mora’s termination",
+      "id": "auto-youtube-smbznx",
+      "title": "Former CSU football coach Jim Mora sues, saying he was canned because he uncovered corruption",
       "source": "9NEWS",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "category": "videos",
-      "thumbnail": "https://i2.ytimg.com/vi/IgTxJeywBpE/hqdefault.jpg",
-      "link": "https://www.youtube.com/shorts/IgTxJeywBpE",
+      "thumbnail": "https://img.youtube.com/vi/PehxIhy8m8w/hqdefault.jpg",
+      "link": "https://www.youtube.com/watch?v=PehxIhy8m8w",
       "type": "auto",
-      "addedAt": "2026-12-04T20:04:03.053Z",
-      "expiresAt": "2026-12-09T20:04:03.053Z"
+      "addedAt": "2026-12-05T23:35:17.199Z",
+      "expiresAt": "2026-12-10T23:35:17.199Z"
     },
     {
-      "id": "auto-denver7-y1sg1",
-      "title": "Cold truth: Cheesman Park condo building without heat since October",
+      "id": "auto-denver7-iz3rc3",
+      "title": "New Colorado program would let private companies help truckers chain up on mountain roads this winter",
       "source": "Denver7",
       "date": "2026-12-04",
       "category": "local",
-      "thumbnail": null,
-      "link": "https://www.denver7.com/news/local-news/in-your-community/east-denver/cold-truth-cheesman-park-condo-building-without-heat-since-october",
+      "thumbnail": "https://ewscripps.brightspotcdn.com/8c/6d/961a4a284c9097a7ae3039aa812d/keith-hawkins.png",
+      "link": "https://www.denver7.com/news/local-news/new-colorado-program-would-let-private-companies-help-truckers-chain-up-on-mountain-roads-this-winter",
       "type": "auto",
       "addedAt": "2026-12-04T11:55:32.370Z",
       "expiresAt": "2026-12-09T11:55:32.370Z"
@@ -410,85 +505,13 @@
       "expiresAt": "2026-12-09T20:04:03.052Z"
     },
     {
-      "id": "auto-youtube-fq2vt0",
-      "title": "Arvada residents hear from Walmart, drone operator proposing aerial deliveries",
+      "id": "auto-youtube-jsyptp",
+      "title": "Ex-CSU AD files suit, fired day after Jim Mora’s termination",
       "source": "9NEWS",
       "date": "2026-12-04",
       "category": "videos",
-      "thumbnail": "https://img.youtube.com/vi/u__NSlTXMm0/hqdefault.jpg",
-      "link": "https://www.youtube.com/watch?v=u__NSlTXMm0",
-      "type": "auto",
-      "addedAt": "2026-12-04T20:04:03.053Z",
-      "expiresAt": "2026-12-09T20:04:03.053Z"
-    },
-    {
-      "id": "auto-denver7-jh6bx3",
-      "title": "Denver7 speaks with newly sworn in Castle Rock councilmembers",
-      "source": "Denver7",
-      "date": "2026-12-04",
-      "category": "local",
-      "thumbnail": "https://ewscripps.brightspotcdn.com/59/bd/db1696aa4ec785140ae83261cb66/screenshot-2026-12-03-at-7-59-10-pm.png",
-      "link": "https://www.denver7.com/news/local-news/in-your-community/dougco/denver7-speaks-with-newly-sworn-in-castle-rock-councilmembers",
-      "type": "auto",
-      "addedAt": "2026-12-04T11:55:32.370Z",
-      "expiresAt": "2026-12-09T11:55:32.370Z"
-    },
-    {
-      "id": "auto-fox31-aaq01p",
-      "title": "World shares are mixed, while bitcoin tumbles on worries over encryption risks",
-      "source": "FOX31",
-      "date": "2026-12-04",
-      "category": "local",
-      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/6b129ca0795417.85596977.jpeg?w=900",
-      "link": "https://kdvr.com/news/money/ap-asian-shares-fall-after-us-stocks-zigzag-while-bitcoin-tumbles-past-a-2-year-low/",
-      "type": "auto",
-      "addedAt": "2026-12-04T20:04:03.052Z",
-      "expiresAt": "2026-12-09T20:04:03.052Z"
-    },
-    {
-      "id": "auto-youtube-o8w6xi",
-      "title": "5 bears returned to their natural habitat in Teller County",
-      "source": "9NEWS",
-      "date": "2026-12-04",
-      "category": "videos",
-      "thumbnail": "https://img.youtube.com/vi/3_H5vtdj0vc/hqdefault.jpg",
-      "link": "https://www.youtube.com/watch?v=3_H5vtdj0vc",
-      "type": "auto",
-      "addedAt": "2026-12-04T20:04:03.053Z",
-      "expiresAt": "2026-12-09T20:04:03.053Z"
-    },
-    {
-      "id": "auto-denver7-iz3rc3",
-      "title": "New Colorado program would let private companies help truckers chain up on mountain roads this winter",
-      "source": "Denver7",
-      "date": "2026-12-04",
-      "category": "local",
-      "thumbnail": "https://ewscripps.brightspotcdn.com/8c/6d/961a4a284c9097a7ae3039aa812d/keith-hawkins.png",
-      "link": "https://www.denver7.com/news/local-news/new-colorado-program-would-let-private-companies-help-truckers-chain-up-on-mountain-roads-this-winter",
-      "type": "auto",
-      "addedAt": "2026-12-04T11:55:32.370Z",
-      "expiresAt": "2026-12-09T11:55:32.370Z"
-    },
-    {
-      "id": "auto-fox31-pq03jp",
-      "title": "Trump heads to Arizona to highlight jobs tied to AI boom after a week of bruising Nvidia headlines",
-      "source": "FOX31",
-      "date": "2026-12-04",
-      "category": "local",
-      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/6b124976657ce0.18827230.jpeg?w=900",
-      "link": "https://kdvr.com/news/money/ap-trump-heads-to-arizona-to-highlight-jobs-tied-to-ai-boom-after-a-week-of-bruising-nvidia-headlines/",
-      "type": "auto",
-      "addedAt": "2026-12-04T20:04:03.052Z",
-      "expiresAt": "2026-12-09T20:04:03.052Z"
-    },
-    {
-      "id": "auto-youtube-jdaos1",
-      "title": "Latest headlines | First of 2 storms on way out, south metro hit with more than 6 in. of snow",
-      "source": "9NEWS",
-      "date": "2026-12-04",
-      "category": "videos",
-      "thumbnail": "https://img.youtube.com/vi/5cCytVzMPkY/hqdefault.jpg",
-      "link": "https://www.youtube.com/watch?v=5cCytVzMPkY",
+      "thumbnail": "https://i2.ytimg.com/vi/IgTxJeywBpE/hqdefault.jpg",
+      "link": "https://www.youtube.com/shorts/IgTxJeywBpE",
       "type": "auto",
       "addedAt": "2026-12-04T20:04:03.053Z",
       "expiresAt": "2026-12-09T20:04:03.053Z"
@@ -506,25 +529,25 @@
       "expiresAt": "2026-12-09T11:55:32.370Z"
     },
     {
-      "id": "auto-fox31-yqynir",
-      "title": "US likely added a solid 90,000 jobs in November as AI boom creates factory and construction work",
+      "id": "auto-fox31-aaq01p",
+      "title": "World shares are mixed, while bitcoin tumbles on worries over encryption risks",
       "source": "FOX31",
       "date": "2026-12-04",
       "category": "local",
-      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/6b124cedd20d00.51407096.jpeg?w=900",
-      "link": "https://kdvr.com/news/money/ap-us-likely-added-a-solid-90000-jobs-in-november-as-ai-boom-creates-factory-and-construction-work/",
+      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/6b129ca0795417.85596977.jpeg?w=900",
+      "link": "https://kdvr.com/news/money/ap-asian-shares-fall-after-us-stocks-zigzag-while-bitcoin-tumbles-past-a-2-year-low/",
       "type": "auto",
       "addedAt": "2026-12-04T20:04:03.052Z",
       "expiresAt": "2026-12-09T20:04:03.052Z"
     },
     {
-      "id": "auto-youtube-agdypi",
-      "title": "Police pull over mom and two teens at gunpoint after Flock alert on car that wasn't stolen",
+      "id": "auto-youtube-fq2vt0",
+      "title": "Arvada residents hear from Walmart, drone operator proposing aerial deliveries",
       "source": "9NEWS",
       "date": "2026-12-04",
       "category": "videos",
-      "thumbnail": "https://img.youtube.com/vi/2j5ZDf1m6Bs/hqdefault.jpg",
-      "link": "https://www.youtube.com/watch?v=2j5ZDf1m6Bs",
+      "thumbnail": "https://img.youtube.com/vi/u__NSlTXMm0/hqdefault.jpg",
+      "link": "https://www.youtube.com/watch?v=u__NSlTXMm0",
       "type": "auto",
       "addedAt": "2026-12-04T20:04:03.053Z",
       "expiresAt": "2026-12-09T20:04:03.053Z"
@@ -542,28 +565,28 @@
       "expiresAt": "2026-12-09T20:04:03.223Z"
     },
     {
-      "id": "auto-fox31-w84d6a",
-      "title": "Flu is surging across the US, fueled by shopping and holiday gatherings",
+      "id": "auto-fox31-pq03jp",
+      "title": "Trump heads to Arizona to highlight jobs tied to AI boom after a week of bruising Nvidia headlines",
       "source": "FOX31",
       "date": "2026-12-04",
       "category": "local",
-      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/6b131c537db9d4.79715108.jpeg?w=900",
-      "link": "https://kdvr.com/news/health/ap-flu-is-surging-across-the-us-fueled-by-shopping-and-holiday-gatherings/",
+      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/6b124976657ce0.18827230.jpeg?w=900",
+      "link": "https://kdvr.com/news/money/ap-trump-heads-to-arizona-to-highlight-jobs-tied-to-ai-boom-after-a-week-of-bruising-nvidia-headlines/",
       "type": "auto",
-      "addedAt": "2026-12-05T05:00:34.264Z",
-      "expiresAt": "2026-12-10T05:00:34.264Z"
+      "addedAt": "2026-12-04T20:04:03.052Z",
+      "expiresAt": "2026-12-09T20:04:03.052Z"
     },
     {
-      "id": "auto-youtube-smk4tl",
-      "title": "Officer Pulls Gun on Colorado Mom After False Flock Cam Hit",
+      "id": "auto-youtube-o8w6xi",
+      "title": "5 bears returned to their natural habitat in Teller County",
       "source": "9NEWS",
       "date": "2026-12-04",
       "category": "videos",
-      "thumbnail": "https://i4.ytimg.com/vi/wPfK0riA3Ls/hqdefault.jpg",
-      "link": "https://www.youtube.com/shorts/wPfK0riA3Ls",
+      "thumbnail": "https://img.youtube.com/vi/3_H5vtdj0vc/hqdefault.jpg",
+      "link": "https://www.youtube.com/watch?v=3_H5vtdj0vc",
       "type": "auto",
-      "addedAt": "2026-12-05T05:00:34.260Z",
-      "expiresAt": "2026-12-10T05:00:34.260Z"
+      "addedAt": "2026-12-04T20:04:03.053Z",
+      "expiresAt": "2026-12-09T20:04:03.053Z"
     },
     {
       "id": "auto-denver7-ipzbn4",
@@ -576,30 +599,6 @@
       "type": "auto",
       "addedAt": "2026-12-04T20:04:03.223Z",
       "expiresAt": "2026-12-09T20:04:03.223Z"
-    },
-    {
-      "id": "auto-fox31-9fol2x",
-      "title": "Suspect sought after fatal stabbing in Delta",
-      "source": "FOX31",
-      "date": "2026-12-04",
-      "category": "local",
-      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/police-tape-e1762277918981.jpg?w=800",
-      "link": "https://kdvr.com/news/suspect-sought-after-fatal-stabbing-in-delta/",
-      "type": "auto",
-      "addedAt": "2026-12-05T05:00:34.264Z",
-      "expiresAt": "2026-12-10T05:00:34.264Z"
-    },
-    {
-      "id": "auto-youtube-wcarjn",
-      "title": "Context, creation, content, circulation, consumption | Understanding the new era of AI",
-      "source": "9NEWS",
-      "date": "2026-12-04",
-      "category": "videos",
-      "thumbnail": "https://img.youtube.com/vi/fh8dlf7_3AA/hqdefault.jpg",
-      "link": "https://www.youtube.com/watch?v=fh8dlf7_3AA",
-      "type": "auto",
-      "addedAt": "2026-12-05T05:00:34.260Z",
-      "expiresAt": "2026-12-10T05:00:34.260Z"
     }
   ],
   "config": {
@@ -610,5 +609,5 @@
     "clickedExpireDays": 5,
     "newsJsonPath": "/home/runner/work/DenverSam/DenverSam/data/news.json"
   },
-  "lastUpdated": "2026-12-05T14:51:08.800Z"
+  "lastUpdated": "2026-12-05T23:35:17.317Z"
 }
