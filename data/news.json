@@ -1,6 +1,18 @@
 {
   "news": [
     {
+      "id": 21,
+      "title": "Mexico in Talks With Russia Over Citizens Recruited for Ukraine War",
+      "source": "US News",
+      "date": "2026-12-05",
+      "category": "local",
+      "thumbnail": null,
+      "link": "https://www.usnews.com/news/world/articles/2026-12-03/mexico-in-talks-with-russia-over-citizens-recruited-for-ukraine-war-president-says",
+      "type": "feed",
+      "addedAt": "2026-12-05T14:30:00.000Z",
+      "expiresAt": "2026-12-10T14:30:00.000Z"
+    },
+    {
       "id": 20,
       "title": "Trump Administration Blocked From Selling Seized Oil Tanker in Court Ruling",
       "source": "Maritime Executive",
