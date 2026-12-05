@@ -1,6 +1,18 @@
 {
   "news": [
     {
+      "id": 20,
+      "title": "Trump Administration Blocked From Selling Seized Oil Tanker in Court Ruling",
+      "source": "Bloomberg",
+      "date": "2026-12-05",
+      "category": "local",
+      "thumbnail": null,
+      "link": "https://www.bloomberg.com/news/articles/2026-12-04/trump-loses-bid-to-sell-seized-oil-tanker-in-sanctions-blow",
+      "type": "feed",
+      "addedAt": "2026-12-05T14:00:00.000Z",
+      "expiresAt": "2026-12-10T14:00:00.000Z"
+    },
+    {
       "id": 19,
       "title": "Opinion: They Gave Me a Ticket While I Was Fighting Eviction",
       "source": "Denver Sam",
