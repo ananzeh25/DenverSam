@@ -10,7 +10,19 @@
       "link": "https://youtu.be/iK-d8lD6wqw",
       "type": "editor",
       "addedAt": "2026-12-05T15:00:00.000Z",
-      "expiresAt": "2026-12-12T15:00:00.000Z"
+      "expiresAt": "2026-12-10T15:00:00.000Z"
+    },
+    {
+      "id": "auto-denver7-a930jg",
+      "title": "A training trip sparked a friendship — now Aurora firefighters are gifting an engine to Chihuahua, Mexico",
+      "source": "Denver7",
+      "date": "2026-12-05",
+      "category": "local",
+      "thumbnail": "https://ewscripps.brightspotcdn.com/63/7d/fb5e52a9492588cd71a24b53b0bf/chihuahua-pic1.jpg",
+      "link": "https://www.denver7.com/news/local-news/in-your-community/aurora-arapahoe-county/a-training-trip-sparked-a-friendship-now-aurora-firefighters-are-gifting-an-engine-to-chihuahua-mexico",
+      "type": "auto",
+      "addedAt": "2026-12-05T05:00:34.262Z",
+      "expiresAt": "2026-12-10T05:00:34.262Z"
     },
     {
       "id": 21,
@@ -25,66 +37,6 @@
       "expiresAt": "2026-12-10T14:30:00.000Z"
     },
     {
-      "id": 20,
-      "title": "Trump Administration Blocked From Selling Seized Oil Tanker in Court Ruling",
-      "source": "Maritime Executive",
-      "date": "2026-12-05",
-      "category": "world",
-      "thumbnail": "https://maritime-executive.com/media/images/article/Bella-1-USCG-observation.abfbf2.jpg",
-      "link": "https://maritime-executive.com/article/court-dismisses-us-forfeiture-claim-for-oil-tanker-seized-off-venezuela",
-      "type": "editor",
-      "addedAt": "2026-12-05T14:00:00.000Z",
-      "expiresAt": "2026-12-10T14:00:00.000Z"
-    },
-    {
-      "id": 19,
-      "title": "Opinion: They Gave Me a Ticket While I Was Fighting Eviction",
-      "source": "Denver Sam",
-      "date": "2026-12-05",
-      "category": "local",
-      "thumbnail": "/media/uploads/Market-and-Walnut-.jpg",
-      "link": "/denver/mail-in-parking-citations/",
-      "type": "editor",
-      "addedAt": "2026-12-05T12:00:00.000Z",
-      "expiresAt": "2026-12-12T12:00:00.000Z"
-    },
-    {
-      "id": 17,
-      "title": "Humanoid AI robot seeks to win over skeptical New Yorkers",
-      "source": "Yahoo Tech",
-      "date": "2026-12-04",
-      "category": "local",
-      "thumbnail": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=800&h=500&fit=crop",
-      "link": "https://tech.yahoo.com/ai/meta-ai/articles/humanoid-ai-robot-seeks-win-231957060.html",
-      "type": "editor",
-      "addedAt": "2026-12-04T02:45:00.000Z",
-      "expiresAt": "2026-12-09T02:45:00.000Z"
-    },
-    {
-      "id": "auto-denver7-ca2u27",
-      "title": "Wedgewood makes 31 saves to help Avalanche to 4-0 win over Red Wings",
-      "source": "Denver7",
-      "date": "2026-12-04",
-      "category": "local",
-      "thumbnail": null,
-      "link": "https://www.denver7.com/sports/avalanche/wedgewood-makes-31-saves-to-help-avalanche-to-4-0-win-over-red-wings",
-      "type": "auto",
-      "addedAt": "2026-12-04T11:55:32.370Z",
-      "expiresAt": "2026-12-09T11:55:32.370Z"
-    },
-    {
-      "id": 16,
-      "title": "Jon Stewart criticizes Schumer, calls for new Democratic leadership",
-      "source": "The Hill",
-      "date": "2026-12-04",
-      "category": "local",
-      "thumbnail": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=800&h=500&fit=crop",
-      "link": "https://thehill.com/homenews/senate/6254625-jon-stewart-criticizes-schumer-re-election/",
-      "type": "editor",
-      "addedAt": "2026-12-04T02:40:00.000Z",
-      "expiresAt": "2026-12-09T02:40:00.000Z"
-    },
-    {
       "id": "auto-fox31-ciqvue",
       "title": "Nvidia faces challenges despite Huang's return, from congressional scrutiny to lack of successor",
       "source": "FOX31",
@@ -97,16 +49,16 @@
       "expiresAt": "2026-12-09T20:04:03.052Z"
     },
     {
-      "id": 18,
-      "title": "71-year-old Colorado woman sets powerlifting world record",
-      "source": "KCEN-TV",
-      "date": "2026-12-02",
-      "category": "local",
-      "thumbnail": "https://media.kcentv.com/assets/CCT/images/aa01e557-fb40-4345-b6b4-c346b4da9c0f/20261202T163627/aa01e557-fb40-4345-b6b4-c346b4da9c0f_750x422.jpg",
-      "link": "https://www.kcentv.com/article/news/nation-world/colorado-woman-sets-powerlifting-world-record/507-375aa5da-af47-4b1c-9cff-fbd7cee17ab0",
+      "id": 20,
+      "title": "Trump Administration Blocked From Selling Seized Oil Tanker in Court Ruling",
+      "source": "Maritime Executive",
+      "date": "2026-12-05",
+      "category": "world",
+      "thumbnail": "https://maritime-executive.com/media/images/article/Bella-1-USCG-observation.abfbf2.jpg",
+      "link": "https://maritime-executive.com/article/court-dismisses-us-forfeiture-claim-for-oil-tanker-seized-off-venezuela",
       "type": "editor",
-      "addedAt": "2026-12-04T02:50:00.000Z",
-      "expiresAt": "2026-12-09T02:50:00.000Z"
+      "addedAt": "2026-12-05T14:00:00.000Z",
+      "expiresAt": "2026-12-10T14:00:00.000Z"
     },
     {
       "id": "auto-youtube-jsyptp",
@@ -121,40 +73,40 @@
       "expiresAt": "2026-12-09T20:04:03.053Z"
     },
     {
-      "id": 15,
-      "title": "California sues Kalshi, accusing it of running 'illegal sports gambling' operation",
-      "source": "The Guardian",
-      "date": "2026-12-02",
+      "id": 19,
+      "title": "Opinion: They Gave Me a Ticket While I Was Fighting Eviction",
+      "source": "Denver Sam",
+      "date": "2026-12-05",
       "category": "local",
-      "thumbnail": "https://images.unsplash.com/photo-1596838132731-3301c3fd4317?w=800&h=500&fit=crop",
-      "link": "https://www.theguardian.com/us-news/2026/dec/02/california-sues-kalshi-gambling",
+      "thumbnail": "/media/uploads/Market-and-Walnut-.jpg",
+      "link": "/denver/mail-in-parking-citations/",
       "type": "editor",
-      "addedAt": "2026-12-03T06:25:00.000Z",
-      "expiresAt": "2026-12-08T06:25:00.000Z"
+      "addedAt": "2026-12-05T12:00:00.000Z",
+      "expiresAt": "2026-12-10T12:00:00.000Z"
     },
     {
-      "id": "auto-denver7-y1sg1",
-      "title": "Cold truth: Cheesman Park condo building without heat since October",
+      "id": "auto-denver7-c6ggkb",
+      "title": "Historic Leadville saloon that stood for nearly 150 years destroyed in fire as community rallies to help",
       "source": "Denver7",
+      "date": "2026-12-05",
+      "category": "local",
+      "thumbnail": "https://ewscripps.brightspotcdn.com/a4/c8/97989c2346a59bed08e8f5e70eb0/img-8074.JPG",
+      "link": "https://www.denver7.com/news/local-news/historic-leadville-saloon-that-stood-for-nearly-150-years-destroyed-in-fire-as-community-rallies-to-help",
+      "type": "auto",
+      "addedAt": "2026-12-05T05:00:34.262Z",
+      "expiresAt": "2026-12-10T05:00:34.262Z"
+    },
+    {
+      "id": 17,
+      "title": "Humanoid AI robot seeks to win over skeptical New Yorkers",
+      "source": "Yahoo Tech",
       "date": "2026-12-04",
       "category": "local",
-      "thumbnail": null,
-      "link": "https://www.denver7.com/news/local-news/in-your-community/east-denver/cold-truth-cheesman-park-condo-building-without-heat-since-october",
-      "type": "auto",
-      "addedAt": "2026-12-04T11:55:32.370Z",
-      "expiresAt": "2026-12-09T11:55:32.370Z"
-    },
-    {
-      "id": 13,
-      "title": "1 dead, 2 injured in shooting in Denver's Park Hill neighborhood",
-      "source": "CBS News",
-      "date": "2026-12-02",
-      "category": "local",
-      "thumbnail": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/09/02/d74fd6a5-9078-4c46-8d53-32ddfa6fb7e5/thumbnail/1200x630/141e8db6a5da68e48992fabb19d6f21e/frame-7159.jpg",
-      "link": "https://www.cbsnews.com/colorado/news/denver-police-investigate-shooting-oneida-street/",
+      "thumbnail": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=800&h=500&fit=crop",
+      "link": "https://tech.yahoo.com/ai/meta-ai/articles/humanoid-ai-robot-seeks-win-231957060.html",
       "type": "editor",
-      "addedAt": "2026-12-02T03:25:00.000Z",
-      "expiresAt": "2026-12-07T03:25:00.000Z"
+      "addedAt": "2026-12-04T02:45:00.000Z",
+      "expiresAt": "2026-12-09T02:45:00.000Z"
     },
     {
       "id": "auto-fox31-v2062g",
@@ -169,16 +121,16 @@
       "expiresAt": "2026-12-09T20:04:03.052Z"
     },
     {
-      "id": 14,
-      "title": "Trump says US is not looking for an agreement with Iran",
-      "source": "US News",
-      "date": "2026-12-01",
+      "id": 16,
+      "title": "Jon Stewart criticizes Schumer, calls for new Democratic leadership",
+      "source": "The Hill",
+      "date": "2026-12-04",
       "category": "local",
-      "thumbnail": "https://images.unsplash.com/photo-1501466044931-62695aada8e9?w=800&h=500&fit=crop",
-      "link": "https://www.usnews.com/news/top-news/articles/2026-12-01/trump-says-us-is-not-looking-for-an-agreement-with-iran",
+      "thumbnail": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=800&h=500&fit=crop",
+      "link": "https://thehill.com/homenews/senate/6254625-jon-stewart-criticizes-schumer-re-election/",
       "type": "editor",
-      "addedAt": "2026-12-03T06:20:00.000Z",
-      "expiresAt": "2026-12-08T06:20:00.000Z"
+      "addedAt": "2026-12-04T02:40:00.000Z",
+      "expiresAt": "2026-12-09T02:40:00.000Z"
     },
     {
       "id": "auto-youtube-fq2vt0",
@@ -193,40 +145,40 @@
       "expiresAt": "2026-12-09T20:04:03.053Z"
     },
     {
-      "id": 12,
-      "title": "Denver area rents drop to lowest levels in four years",
-      "source": "CBS News",
-      "date": "2026-12-01",
+      "id": 18,
+      "title": "71-year-old Colorado woman sets powerlifting world record",
+      "source": "KCEN-TV",
+      "date": "2026-12-02",
       "category": "local",
-      "thumbnail": "https://assets2.cbsnewsstatic.com/hub/i/r/2025/06/20/f03bfabc-a9f7-4581-903e-2197b1f7c473/thumbnail/1200x630/2b150502e49b093e972806d246ba93b3/denver.jpg",
-      "link": "https://www.cbsnews.com/colorado/news/denver-area-rents-drop-to-lowest-levels-four-years/",
+      "thumbnail": "https://media.kcentv.com/assets/CCT/images/aa01e557-fb40-4345-b6b4-c346b4da9c0f/20261202T163627/aa01e557-fb40-4345-b6b4-c346b4da9c0f_750x422.jpg",
+      "link": "https://www.kcentv.com/article/news/nation-world/colorado-woman-sets-powerlifting-world-record/507-375aa5da-af47-4b1c-9cff-fbd7cee17ab0",
       "type": "editor",
-      "addedAt": "2026-12-02T03:15:00.000Z",
-      "expiresAt": "2026-12-07T03:15:00.000Z"
+      "addedAt": "2026-12-04T02:50:00.000Z",
+      "expiresAt": "2026-12-09T02:50:00.000Z"
     },
     {
-      "id": "auto-denver7-jh6bx3",
-      "title": "Denver7 speaks with newly sworn in Castle Rock councilmembers",
+      "id": "auto-denver7-9kum7m",
+      "title": "Investor bets on downtown Denver's comeback, buying vacant office towers at a fraction of their former worth",
       "source": "Denver7",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "category": "local",
-      "thumbnail": "https://ewscripps.brightspotcdn.com/59/bd/db1696aa4ec785140ae83261cb66/screenshot-2026-12-03-at-7-59-10-pm.png",
-      "link": "https://www.denver7.com/news/local-news/in-your-community/dougco/denver7-speaks-with-newly-sworn-in-castle-rock-councilmembers",
+      "thumbnail": null,
+      "link": "https://www.denver7.com/news/local-news/investor-bets-on-downtown-denvers-comeback-buying-vacant-office-towers-at-a-fraction-of-what-they-were-once-worth",
       "type": "auto",
-      "addedAt": "2026-12-04T11:55:32.370Z",
-      "expiresAt": "2026-12-09T11:55:32.370Z"
+      "addedAt": "2026-12-05T05:00:34.262Z",
+      "expiresAt": "2026-12-10T05:00:34.262Z"
     },
     {
-      "id": 11,
-      "title": "Israeli settlers set fire to church in Palestinian Christian village",
-      "source": "Reuters",
-      "date": "2026-12-01",
+      "id": 15,
+      "title": "California sues Kalshi, accusing it of running 'illegal sports gambling' operation",
+      "source": "The Guardian",
+      "date": "2026-12-02",
       "category": "local",
-      "thumbnail": "https://media-cldnry.s-nbcnews.com/image/upload/t_focal-760x428,f_auto,q_auto:best/mpx/2704722219/2026_12/west_bank_church-swabuy.jpg",
-      "link": "https://www.reuters.com/world/middle-east/israeli-settlers-set-fire-church-palestinian-christian-village-2026-12-01/",
+      "thumbnail": "https://images.unsplash.com/photo-1596838132731-3301c3fd4317?w=800&h=500&fit=crop",
+      "link": "https://www.theguardian.com/us-news/2026/dec/02/california-sues-kalshi-gambling",
       "type": "editor",
-      "addedAt": "2026-12-01T16:30:00.000Z",
-      "expiresAt": "2026-12-06T16:30:00.000Z"
+      "addedAt": "2026-12-03T06:25:00.000Z",
+      "expiresAt": "2026-12-08T06:25:00.000Z"
     },
     {
       "id": "auto-fox31-aaq01p",
@@ -241,16 +193,16 @@
       "expiresAt": "2026-12-09T20:04:03.052Z"
     },
     {
-      "id": 10,
-      "title": "School buses, hazmats would no longer have to stop at many railroad crossings under DOT proposal",
-      "source": "NPR",
-      "date": "2026-12-01",
-      "category": "traffic",
-      "thumbnail": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3704x2082+0+126/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff2%2Ffb%2Ffff14c104dc48b01fd02e3a86e0b%2F2011-02-25t000000z-1989158278-mt1zuma0004n0lhg-rtrmadp-3-zuma.JPG",
-      "link": "https://www.npr.org/2026/11/24/nx-s1-6051020/school-bus-hazmat-railroad-crossing-dot",
+      "id": 13,
+      "title": "1 dead, 2 injured in shooting in Denver's Park Hill neighborhood",
+      "source": "CBS News",
+      "date": "2026-12-02",
+      "category": "local",
+      "thumbnail": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/09/02/d74fd6a5-9078-4c46-8d53-32ddfa6fb7e5/thumbnail/1200x630/141e8db6a5da68e48992fabb19d6f21e/frame-7159.jpg",
+      "link": "https://www.cbsnews.com/colorado/news/denver-police-investigate-shooting-oneida-street/",
       "type": "editor",
-      "addedAt": "2026-12-01T00:00:00.000Z",
-      "expiresAt": "2026-12-06T00:00:00.000Z"
+      "addedAt": "2026-12-02T03:25:00.000Z",
+      "expiresAt": "2026-12-07T03:25:00.000Z"
     },
     {
       "id": "auto-youtube-o8w6xi",
@@ -265,29 +217,40 @@
       "expiresAt": "2026-12-09T20:04:03.053Z"
     },
     {
-      "id": 9,
-      "title": "UPS Semi Truck Loses Control On I-70 Snow",
-      "source": "YouTube",
-      "date": "2026-11-30",
-      "category": "traffic",
-      "thumbnail": "https://i.ytimg.com/vi/bbI48Zoe_Uw/hqdefault.jpg",
-      "link": "https://youtube.com/shorts/bbI48Zoe_Uw",
-      "status": "new",
+      "id": 14,
+      "title": "Trump says US is not looking for an agreement with Iran",
+      "source": "US News",
+      "date": "2026-12-01",
+      "category": "local",
+      "thumbnail": "https://images.unsplash.com/photo-1501466044931-62695aada8e9?w=800&h=500&fit=crop",
+      "link": "https://www.usnews.com/news/top-news/articles/2026-12-01/trump-says-us-is-not-looking-for-an-agreement-with-iran",
       "type": "editor",
-      "addedAt": "2026-11-30T18:42:03.564Z",
-      "expiresAt": "2026-12-05T18:42:03.564Z"
+      "addedAt": "2026-12-03T06:20:00.000Z",
+      "expiresAt": "2026-12-08T06:20:00.000Z"
     },
     {
-      "id": "auto-denver7-iz3rc3",
-      "title": "New Colorado program would let private companies help truckers chain up on mountain roads this winter",
+      "id": "auto-denver7-ca2u27",
+      "title": "Wedgewood makes 31 saves to help Avalanche to 4-0 win over Red Wings",
       "source": "Denver7",
       "date": "2026-12-04",
       "category": "local",
-      "thumbnail": "https://ewscripps.brightspotcdn.com/8c/6d/961a4a284c9097a7ae3039aa812d/keith-hawkins.png",
-      "link": "https://www.denver7.com/news/local-news/new-colorado-program-would-let-private-companies-help-truckers-chain-up-on-mountain-roads-this-winter",
+      "thumbnail": null,
+      "link": "https://www.denver7.com/sports/avalanche/wedgewood-makes-31-saves-to-help-avalanche-to-4-0-win-over-red-wings",
       "type": "auto",
       "addedAt": "2026-12-04T11:55:32.370Z",
       "expiresAt": "2026-12-09T11:55:32.370Z"
+    },
+    {
+      "id": 12,
+      "title": "Denver area rents drop to lowest levels in four years",
+      "source": "CBS News",
+      "date": "2026-12-01",
+      "category": "local",
+      "thumbnail": "https://assets2.cbsnewsstatic.com/hub/i/r/2025/06/20/f03bfabc-a9f7-4581-903e-2197b1f7c473/thumbnail/1200x630/2b150502e49b093e972806d246ba93b3/denver.jpg",
+      "link": "https://www.cbsnews.com/colorado/news/denver-area-rents-drop-to-lowest-levels-four-years/",
+      "type": "editor",
+      "addedAt": "2026-12-02T03:15:00.000Z",
+      "expiresAt": "2026-12-07T03:15:00.000Z"
     },
     {
       "id": "auto-fox31-pq03jp",
@@ -302,6 +265,18 @@
       "expiresAt": "2026-12-09T20:04:03.052Z"
     },
     {
+      "id": 11,
+      "title": "Israeli settlers set fire to church in Palestinian Christian village",
+      "source": "Reuters",
+      "date": "2026-12-01",
+      "category": "local",
+      "thumbnail": "https://media-cldnry.s-nbcnews.com/image/upload/t_focal-760x428,f_auto,q_auto:best/mpx/2704722219/2026_12/west_bank_church-swabuy.jpg",
+      "link": "https://www.reuters.com/world/middle-east/israeli-settlers-set-fire-church-palestinian-christian-village-2026-12-01/",
+      "type": "editor",
+      "addedAt": "2026-12-01T16:30:00.000Z",
+      "expiresAt": "2026-12-06T16:30:00.000Z"
+    },
+    {
       "id": "auto-youtube-jdaos1",
       "title": "Latest headlines | First of 2 storms on way out, south metro hit with more than 6 in. of snow",
       "source": "9NEWS",
@@ -314,16 +289,41 @@
       "expiresAt": "2026-12-09T20:04:03.053Z"
     },
     {
-      "id": "auto-denver7-tqrvzl",
-      "title": "Denver Police Department working two November homicides",
+      "id": 10,
+      "title": "School buses, hazmats would no longer have to stop at many railroad crossings under DOT proposal",
+      "source": "NPR",
+      "date": "2026-12-01",
+      "category": "traffic",
+      "thumbnail": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3704x2082+0+126/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff2%2Ffb%2Ffff14c104dc48b01fd02e3a86e0b%2F2011-02-25t000000z-1989158278-mt1zuma0004n0lhg-rtrmadp-3-zuma.JPG",
+      "link": "https://www.npr.org/2026/11/24/nx-s1-6051020/school-bus-hazmat-railroad-crossing-dot",
+      "type": "editor",
+      "addedAt": "2026-12-01T00:00:00.000Z",
+      "expiresAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "auto-denver7-y1sg1",
+      "title": "Cold truth: Cheesman Park condo building without heat since October",
       "source": "Denver7",
       "date": "2026-12-04",
       "category": "local",
       "thumbnail": null,
-      "link": "https://www.denver7.com/news/local-news/denver-police-department-working-two-november-homicides",
+      "link": "https://www.denver7.com/news/local-news/in-your-community/east-denver/cold-truth-cheesman-park-condo-building-without-heat-since-october",
       "type": "auto",
       "addedAt": "2026-12-04T11:55:32.370Z",
       "expiresAt": "2026-12-09T11:55:32.370Z"
+    },
+    {
+      "id": 9,
+      "title": "UPS Semi Truck Loses Control On I-70 Snow",
+      "source": "YouTube",
+      "date": "2026-11-30",
+      "category": "traffic",
+      "thumbnail": "https://i.ytimg.com/vi/bbI48Zoe_Uw/hqdefault.jpg",
+      "link": "https://youtube.com/shorts/bbI48Zoe_Uw",
+      "status": "new",
+      "type": "editor",
+      "addedAt": "2026-11-30T18:42:03.564Z",
+      "expiresAt": "2026-12-05T18:42:03.564Z"
     },
     {
       "id": "auto-fox31-yqynir",
@@ -350,6 +350,114 @@
       "expiresAt": "2026-12-09T20:04:03.053Z"
     },
     {
+      "id": "auto-denver7-jh6bx3",
+      "title": "Denver7 speaks with newly sworn in Castle Rock councilmembers",
+      "source": "Denver7",
+      "date": "2026-12-04",
+      "category": "local",
+      "thumbnail": "https://ewscripps.brightspotcdn.com/59/bd/db1696aa4ec785140ae83261cb66/screenshot-2026-12-03-at-7-59-10-pm.png",
+      "link": "https://www.denver7.com/news/local-news/in-your-community/dougco/denver7-speaks-with-newly-sworn-in-castle-rock-councilmembers",
+      "type": "auto",
+      "addedAt": "2026-12-04T11:55:32.370Z",
+      "expiresAt": "2026-12-09T11:55:32.370Z"
+    },
+    {
+      "id": "auto-fox31-w84d6a",
+      "title": "Flu is surging across the US, fueled by shopping and holiday gatherings",
+      "source": "FOX31",
+      "date": "2026-12-04",
+      "category": "local",
+      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/6b131c537db9d4.79715108.jpeg?w=900",
+      "link": "https://kdvr.com/news/health/ap-flu-is-surging-across-the-us-fueled-by-shopping-and-holiday-gatherings/",
+      "type": "auto",
+      "addedAt": "2026-12-05T05:00:34.264Z",
+      "expiresAt": "2026-12-10T05:00:34.264Z"
+    },
+    {
+      "id": "auto-youtube-smk4tl",
+      "title": "Officer Pulls Gun on Colorado Mom After False Flock Cam Hit",
+      "source": "9NEWS",
+      "date": "2026-12-04",
+      "category": "videos",
+      "thumbnail": "https://i4.ytimg.com/vi/wPfK0riA3Ls/hqdefault.jpg",
+      "link": "https://www.youtube.com/shorts/wPfK0riA3Ls",
+      "type": "auto",
+      "addedAt": "2026-12-05T05:00:34.260Z",
+      "expiresAt": "2026-12-10T05:00:34.260Z"
+    },
+    {
+      "id": "auto-denver7-iz3rc3",
+      "title": "New Colorado program would let private companies help truckers chain up on mountain roads this winter",
+      "source": "Denver7",
+      "date": "2026-12-04",
+      "category": "local",
+      "thumbnail": "https://ewscripps.brightspotcdn.com/8c/6d/961a4a284c9097a7ae3039aa812d/keith-hawkins.png",
+      "link": "https://www.denver7.com/news/local-news/new-colorado-program-would-let-private-companies-help-truckers-chain-up-on-mountain-roads-this-winter",
+      "type": "auto",
+      "addedAt": "2026-12-04T11:55:32.370Z",
+      "expiresAt": "2026-12-09T11:55:32.370Z"
+    },
+    {
+      "id": "auto-fox31-9fol2x",
+      "title": "Suspect sought after fatal stabbing in Delta",
+      "source": "FOX31",
+      "date": "2026-12-04",
+      "category": "local",
+      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/police-tape-e1762277918981.jpg?w=800",
+      "link": "https://kdvr.com/news/suspect-sought-after-fatal-stabbing-in-delta/",
+      "type": "auto",
+      "addedAt": "2026-12-05T05:00:34.264Z",
+      "expiresAt": "2026-12-10T05:00:34.264Z"
+    },
+    {
+      "id": "auto-youtube-wcarjn",
+      "title": "Context, creation, content, circulation, consumption | Understanding the new era of AI",
+      "source": "9NEWS",
+      "date": "2026-12-04",
+      "category": "videos",
+      "thumbnail": "https://img.youtube.com/vi/fh8dlf7_3AA/hqdefault.jpg",
+      "link": "https://www.youtube.com/watch?v=fh8dlf7_3AA",
+      "type": "auto",
+      "addedAt": "2026-12-05T05:00:34.260Z",
+      "expiresAt": "2026-12-10T05:00:34.260Z"
+    },
+    {
+      "id": "auto-denver7-tqrvzl",
+      "title": "Denver Police Department working two November homicides",
+      "source": "Denver7",
+      "date": "2026-12-04",
+      "category": "local",
+      "thumbnail": null,
+      "link": "https://www.denver7.com/news/local-news/denver-police-department-working-two-november-homicides",
+      "type": "auto",
+      "addedAt": "2026-12-04T11:55:32.370Z",
+      "expiresAt": "2026-12-09T11:55:32.370Z"
+    },
+    {
+      "id": "auto-fox31-s3xphx",
+      "title": "Pueblo County officials address Aspen Acres fire recovery",
+      "source": "FOX31",
+      "date": "2026-12-04",
+      "category": "local",
+      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/Screenshot-2026-12-03-205924.png?w=900",
+      "link": "https://kdvr.com/news/pueblo-county-officials-address-aspen-acres-fire-recovery/",
+      "type": "auto",
+      "addedAt": "2026-12-05T05:00:34.264Z",
+      "expiresAt": "2026-12-10T05:00:34.264Z"
+    },
+    {
+      "id": "auto-youtube-i62q3r",
+      "title": "What is ARTEX? | How a new AI tool is being used to turn one person into an army of hackers",
+      "source": "9NEWS",
+      "date": "2026-12-04",
+      "category": "videos",
+      "thumbnail": "https://img.youtube.com/vi/H28vP1r-eyg/hqdefault.jpg",
+      "link": "https://www.youtube.com/watch?v=H28vP1r-eyg",
+      "type": "auto",
+      "addedAt": "2026-12-05T05:00:34.260Z",
+      "expiresAt": "2026-12-10T05:00:34.260Z"
+    },
+    {
       "id": "auto-denver7-oihdpk",
       "title": "Stranahan’s Strana-fans spend days lining up for their seasonal snowflake whiskey release",
       "source": "Denver7",
@@ -357,6 +465,42 @@
       "category": "local",
       "thumbnail": "https://ewscripps.brightspotcdn.com/45/fe/74ca30044ac9a6a223dc15aab2ae/screenshot-2026-12-04-at-8-56-06-am.png",
       "link": "https://www.denver7.com/news/local-news/stranahans-strana-fans-spend-days-lining-up-for-their-seasonal-snowflake-whiskey-release",
+      "type": "auto",
+      "addedAt": "2026-12-04T20:04:03.223Z",
+      "expiresAt": "2026-12-09T20:04:03.223Z"
+    },
+    {
+      "id": "auto-fox31-mj4l3c",
+      "title": "How Waymo is preparing for its first winter in Denver",
+      "source": "FOX31",
+      "date": "2026-12-04",
+      "category": "local",
+      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/08/waymo-pic-1.jpg?w=900",
+      "link": "https://kdvr.com/news/local/how-waymo-is-preparing-for-its-first-winter-in-denver/",
+      "type": "auto",
+      "addedAt": "2026-12-05T05:00:34.264Z",
+      "expiresAt": "2026-12-10T05:00:34.264Z"
+    },
+    {
+      "id": "auto-youtube-h7dnrw",
+      "title": "Boulder International Film Festival returns for 23rd year | What to expect from April 8-11, 2027",
+      "source": "9NEWS",
+      "date": "2026-12-04",
+      "category": "videos",
+      "thumbnail": "https://img.youtube.com/vi/XRUTvaqtS7E/hqdefault.jpg",
+      "link": "https://www.youtube.com/watch?v=XRUTvaqtS7E",
+      "type": "auto",
+      "addedAt": "2026-12-05T05:00:34.260Z",
+      "expiresAt": "2026-12-10T05:00:34.260Z"
+    },
+    {
+      "id": "auto-denver7-ipzbn4",
+      "title": "Denver considers mailing parking tickets over staff safety concerns",
+      "source": "Denver7",
+      "date": "2026-12-04",
+      "category": "local",
+      "thumbnail": "https://ewscripps.brightspotcdn.com/3b/74/dde8a7e64d0ba0ab775085aa139b/screenshot-2026-12-04-at-7-46-46-am.png",
+      "link": "https://www.denver7.com/news/local-news/denver-considers-mailing-parking-tickets-over-staff-safety-concerns",
       "type": "auto",
       "addedAt": "2026-12-04T20:04:03.223Z",
       "expiresAt": "2026-12-09T20:04:03.223Z"
@@ -374,25 +518,25 @@
       "expiresAt": "2026-12-08T19:08:56.112Z"
     },
     {
-      "id": "auto-youtube-pwrx5v",
-      "title": "DPD crime lab's DNA testing backlog increases",
+      "id": "auto-youtube-h8b02n",
+      "title": "Navigating AI safely | How to protect yourself as new scams emerge, staying ahead of cyber threats",
       "source": "9NEWS",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "category": "videos",
-      "thumbnail": "https://img.youtube.com/vi/e9XAPbEjvc4/hqdefault.jpg",
-      "link": "https://www.youtube.com/watch?v=e9XAPbEjvc4",
+      "thumbnail": "https://img.youtube.com/vi/JZIrrrjBkJg/hqdefault.jpg",
+      "link": "https://www.youtube.com/watch?v=JZIrrrjBkJg",
       "type": "auto",
-      "addedAt": "2026-12-03T19:08:56.132Z",
-      "expiresAt": "2026-12-08T19:08:56.132Z"
+      "addedAt": "2026-12-05T05:00:34.260Z",
+      "expiresAt": "2026-12-10T05:00:34.260Z"
     },
     {
-      "id": "auto-denver7-ipzbn4",
-      "title": "Denver considers mailing parking tickets over staff safety concerns",
+      "id": "auto-denver7-bz1hzt",
+      "title": "Denver weather: Another storm set to roll through Colorado this weekend",
       "source": "Denver7",
       "date": "2026-12-04",
       "category": "local",
-      "thumbnail": "https://ewscripps.brightspotcdn.com/3b/74/dde8a7e64d0ba0ab775085aa139b/screenshot-2026-12-04-at-7-46-46-am.png",
-      "link": "https://www.denver7.com/news/local-news/denver-considers-mailing-parking-tickets-over-staff-safety-concerns",
+      "thumbnail": "https://ewscripps.brightspotcdn.com/da/26/d48b9db34740a81cf7ac22eb029c/poster-image-2026-12-04t075214-489.jpg",
+      "link": "https://www.denver7.com/weather/denver-weather/another-storm-set-to-roll-through-colorado-this-weekend",
       "type": "auto",
       "addedAt": "2026-12-04T20:04:03.223Z",
       "expiresAt": "2026-12-09T20:04:03.223Z"
@@ -410,28 +554,28 @@
       "expiresAt": "2026-12-08T19:08:56.112Z"
     },
     {
-      "id": "auto-youtube-51prlu",
-      "title": "Latest headlines | CSU fires athletic director for cause",
+      "id": "auto-youtube-pwrx5v",
+      "title": "DPD crime lab's DNA testing backlog increases",
       "source": "9NEWS",
       "date": "2026-12-03",
       "category": "videos",
-      "thumbnail": "https://img.youtube.com/vi/6f3xFNE676A/hqdefault.jpg",
-      "link": "https://www.youtube.com/watch?v=6f3xFNE676A",
+      "thumbnail": "https://img.youtube.com/vi/e9XAPbEjvc4/hqdefault.jpg",
+      "link": "https://www.youtube.com/watch?v=e9XAPbEjvc4",
       "type": "auto",
       "addedAt": "2026-12-03T19:08:56.132Z",
       "expiresAt": "2026-12-08T19:08:56.132Z"
     },
     {
-      "id": "auto-denver7-bz1hzt",
-      "title": "Denver weather: Another storm set to roll through Colorado this weekend",
+      "id": "auto-denver7-eo3eq6",
+      "title": "Make-A-Wish Colorado gives gift of joy, helps kids shop for their families",
       "source": "Denver7",
       "date": "2026-12-04",
       "category": "local",
-      "thumbnail": "https://ewscripps.brightspotcdn.com/da/26/d48b9db34740a81cf7ac22eb029c/poster-image-2026-12-04t075214-489.jpg",
-      "link": "https://www.denver7.com/weather/denver-weather/another-storm-set-to-roll-through-colorado-this-weekend",
+      "thumbnail": null,
+      "link": "https://www.denver7.com/news/local-news/make-a-wish-colorado-gives-gift-of-joy-helps-kids-shop-for-their-families",
       "type": "auto",
-      "addedAt": "2026-12-04T20:04:03.223Z",
-      "expiresAt": "2026-12-09T20:04:03.223Z"
+      "addedAt": "2026-12-05T05:00:34.262Z",
+      "expiresAt": "2026-12-10T05:00:34.262Z"
     },
     {
       "id": "auto-fox31-ujmsys",
@@ -446,208 +590,16 @@
       "expiresAt": "2026-12-08T19:08:56.112Z"
     },
     {
-      "id": "auto-youtube-x8gowp",
-      "title": "CSU fires athletic director John Weber for cause",
+      "id": "auto-youtube-51prlu",
+      "title": "Latest headlines | CSU fires athletic director for cause",
       "source": "9NEWS",
       "date": "2026-12-03",
       "category": "videos",
-      "thumbnail": "https://img.youtube.com/vi/4vTidlp7A3g/hqdefault.jpg",
-      "link": "https://www.youtube.com/watch?v=4vTidlp7A3g",
+      "thumbnail": "https://img.youtube.com/vi/6f3xFNE676A/hqdefault.jpg",
+      "link": "https://www.youtube.com/watch?v=6f3xFNE676A",
       "type": "auto",
       "addedAt": "2026-12-03T19:08:56.132Z",
       "expiresAt": "2026-12-08T19:08:56.132Z"
-    },
-    {
-      "id": "auto-denver7-9xwhs6",
-      "title": "Denver to commit more to road safety spending as advocates push for improvements",
-      "source": "Denver7",
-      "date": "2026-12-03",
-      "category": "local",
-      "thumbnail": null,
-      "link": "https://www.denver7.com/news/local-news/in-your-community/east-denver/denver-to-commit-more-to-road-safety-spending-as-advocates-push-for-improvements",
-      "type": "auto",
-      "addedAt": "2026-12-03T19:08:56.102Z",
-      "expiresAt": "2026-12-08T19:08:56.102Z"
-    },
-    {
-      "id": "auto-fox31-j3gqxc",
-      "title": "About 1 in 3 Americans skipped medical care in recent months because of costs, new Gallup poll finds",
-      "source": "FOX31",
-      "date": "2026-12-03",
-      "category": "local",
-      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/6b10f7fa3486f4.30165914.jpeg?w=900",
-      "link": "https://kdvr.com/news/health/ap-about-1-in-3-americans-skipped-medical-care-in-recent-months-because-of-costs-new-gallup-poll-finds/",
-      "type": "auto",
-      "addedAt": "2026-12-03T19:08:56.112Z",
-      "expiresAt": "2026-12-08T19:08:56.112Z"
-    },
-    {
-      "id": "auto-youtube-8qwt1t",
-      "title": "Flock cutting staff by 28% as cities cut ties with the company",
-      "source": "9NEWS",
-      "date": "2026-12-03",
-      "category": "videos",
-      "thumbnail": "https://img.youtube.com/vi/yAhp_AVtUik/hqdefault.jpg",
-      "link": "https://www.youtube.com/watch?v=yAhp_AVtUik",
-      "type": "auto",
-      "addedAt": "2026-12-03T19:08:56.132Z",
-      "expiresAt": "2026-12-08T19:08:56.132Z"
-    },
-    {
-      "id": "auto-denver7-vrkuc5",
-      "title": "Nuggets suffer embarrassing loss to the short-handed 76ers",
-      "source": "Denver7",
-      "date": "2026-12-03",
-      "category": "local",
-      "thumbnail": null,
-      "link": "https://www.denver7.com/sports/nuggets/nuggets-suffer-embarrassing-loss-to-the-short-handed-76ers",
-      "type": "auto",
-      "addedAt": "2026-12-03T19:08:56.102Z",
-      "expiresAt": "2026-12-08T19:08:56.102Z"
-    },
-    {
-      "id": "auto-fox31-waiwqy",
-      "title": "'Staple' of South Broadway business community detained by ICE",
-      "source": "FOX31",
-      "date": "2026-12-03",
-      "category": "local",
-      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/La-Loteria.jpg?w=900",
-      "link": "https://kdvr.com/news/local/staple-of-south-broadway-business-community-detained-by-ice/",
-      "type": "auto",
-      "addedAt": "2026-12-03T19:08:56.112Z",
-      "expiresAt": "2026-12-08T19:08:56.112Z"
-    },
-    {
-      "id": "auto-youtube-x0haqs",
-      "title": "Volunteers ready to help with snow shoveling",
-      "source": "9NEWS",
-      "date": "2026-12-03",
-      "category": "videos",
-      "thumbnail": "https://img.youtube.com/vi/t7_r9SCi2aw/hqdefault.jpg",
-      "link": "https://www.youtube.com/watch?v=t7_r9SCi2aw",
-      "type": "auto",
-      "addedAt": "2026-12-03T19:08:56.132Z",
-      "expiresAt": "2026-12-08T19:08:56.132Z"
-    },
-    {
-      "id": "auto-denver7-2iwwf",
-      "title": "Denver Planning Board approves Burnham Yard Plan, charting 20-year vision around proposed Broncos stadium site",
-      "source": "Denver7",
-      "date": "2026-12-03",
-      "category": "local",
-      "thumbnail": "https://ewscripps.brightspotcdn.com/d8/3f/581d89ab49fc8ecda3e247e7c850/denver-planning-meeting.png",
-      "link": "https://www.denver7.com/news/local-news/denver-planning-board-approves-burnham-yard-plan-charting-20-year-vision-around-proposed-broncos-stadium-site",
-      "type": "auto",
-      "addedAt": "2026-12-03T19:08:56.102Z",
-      "expiresAt": "2026-12-08T19:08:56.102Z"
-    },
-    {
-      "id": "auto-fox31-50jkow",
-      "title": "The number of billionaires surges past 3,000 as their wealth hits nearly $20 trillion",
-      "source": "FOX31",
-      "date": "2026-12-03",
-      "category": "local",
-      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/6b11b94cb8f4c4.02736433.jpeg?w=900",
-      "link": "https://kdvr.com/news/money/ap-the-number-of-billionaires-surges-past-3000-as-their-wealth-hits-nearly-20-trillion/",
-      "type": "auto",
-      "addedAt": "2026-12-04T11:55:32.209Z",
-      "expiresAt": "2026-12-09T11:55:32.209Z"
-    },
-    {
-      "id": "auto-youtube-dy8x6w",
-      "title": "Denver get first measurable snow of the season",
-      "source": "9NEWS",
-      "date": "2026-12-03",
-      "category": "videos",
-      "thumbnail": "https://img.youtube.com/vi/_1TPkXrGgZQ/hqdefault.jpg",
-      "link": "https://www.youtube.com/watch?v=_1TPkXrGgZQ",
-      "type": "auto",
-      "addedAt": "2026-12-04T11:55:32.207Z",
-      "expiresAt": "2026-12-09T11:55:32.207Z"
-    },
-    {
-      "id": "auto-denver7-bb07w1",
-      "title": "GEO Group releases some records in Aurora ICE facility tuberculosis probe, but officials say it's not enough",
-      "source": "Denver7",
-      "date": "2026-12-03",
-      "category": "local",
-      "thumbnail": "https://ewscripps.brightspotcdn.com/ce/ca/5b26846341fd8b2e6bd953a64b03/daly-image.jpg",
-      "link": "https://www.denver7.com/news/local-news/in-your-community/north-metro/geo-group-releases-some-records-in-aurora-ice-facility-tuberculosis-probe-but-officials-say-its-not-enough",
-      "type": "auto",
-      "addedAt": "2026-12-03T19:08:56.102Z",
-      "expiresAt": "2026-12-08T19:08:56.102Z"
-    },
-    {
-      "id": "auto-fox31-v0mhhx",
-      "title": "Colorado State Patrol warns drivers of increased wildlife crashes in December",
-      "source": "FOX31",
-      "date": "2026-12-03",
-      "category": "local",
-      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/AP17006812730054.jpg?w=900",
-      "link": "https://kdvr.com/news/local/colorado-state-patrol-warns-drivers-of-increased-wildlife-crashes-in-december/",
-      "type": "auto",
-      "addedAt": "2026-12-04T11:55:32.209Z",
-      "expiresAt": "2026-12-09T11:55:32.209Z"
-    },
-    {
-      "id": "auto-youtube-naa4n8",
-      "title": "GorillaT on Denver's EDM scene ahead of Decadence",
-      "source": "9NEWS",
-      "date": "2026-12-03",
-      "category": "videos",
-      "thumbnail": "https://img.youtube.com/vi/-r6wQBMh38I/hqdefault.jpg",
-      "link": "https://www.youtube.com/watch?v=-r6wQBMh38I",
-      "type": "auto",
-      "addedAt": "2026-12-04T11:55:32.207Z",
-      "expiresAt": "2026-12-09T11:55:32.207Z"
-    },
-    {
-      "id": "auto-denver7-8lvj6q",
-      "title": "An unseasonably warm start to December across the Denver Metro Area",
-      "source": "Denver7",
-      "date": "2026-12-01",
-      "category": "local",
-      "thumbnail": "https://ewscripps.brightspotcdn.com/2d/3d/0ff07c5841a99d7553c4df55f5f0/poster-image-2026-12-01t072746-826.jpg",
-      "link": "https://www.denver7.com/weather/denver-weather/an-unseasonably-warm-start-to-december-across-the-denver-metro-area",
-      "type": "auto",
-      "addedAt": "2026-12-01T15:10:03.172Z",
-      "expiresAt": "2026-12-06T15:10:03.172Z"
-    },
-    {
-      "id": "auto-fox31-xk1w4y",
-      "title": "Leadville structure fire prompts evacuation for residents",
-      "source": "FOX31",
-      "date": "2026-12-03",
-      "category": "local",
-      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/11/police-lights-e1775469919711.jpg?w=900",
-      "link": "https://kdvr.com/news/local/leadville-structure-fire-prompts-evacuation-for-residents/",
-      "type": "auto",
-      "addedAt": "2026-12-04T11:55:32.209Z",
-      "expiresAt": "2026-12-09T11:55:32.209Z"
-    },
-    {
-      "id": "auto-youtube-l1hf89",
-      "title": "12/3: It’s Denver’s wettest December day in 44 years!",
-      "source": "9NEWS",
-      "date": "2026-12-03",
-      "category": "videos",
-      "thumbnail": "https://i4.ytimg.com/vi/_rim_35hJwk/hqdefault.jpg",
-      "link": "https://www.youtube.com/shorts/_rim_35hJwk",
-      "type": "auto",
-      "addedAt": "2026-12-04T11:55:32.207Z",
-      "expiresAt": "2026-12-09T11:55:32.207Z"
-    },
-    {
-      "id": "auto-denver7-5myyfd",
-      "title": "Officials still searching for answers nine years after murder of Maggie Long",
-      "source": "Denver7",
-      "date": "2026-12-01",
-      "category": "local",
-      "thumbnail": "https://ewscripps.brightspotcdn.com/8e/e6/3bb20aab40d5966b02cd0c1dac91/maggie-long.JPG",
-      "link": "https://www.denver7.com/news/crime/officials-still-searching-for-answers-nine-years-after-murder-of-maggie-long",
-      "type": "auto",
-      "addedAt": "2026-12-01T15:10:03.172Z",
-      "expiresAt": "2026-12-06T15:10:03.172Z"
     }
   ],
   "config": {
@@ -658,5 +610,5 @@
     "clickedExpireDays": 5,
     "newsJsonPath": "/home/runner/work/DenverSam/DenverSam/data/news.json"
   },
-  "lastUpdated": "2026-12-04T20:04:03.224Z"
+  "lastUpdated": "2026-12-05T05:00:34.266Z"
 }
