@@ -1,6 +1,18 @@
 {
   "news": [
     {
+      "id": 22,
+      "title": "Palestinian Christians in West Bank Vow to Remain on Their Land Despite Repeated Attacks",
+      "source": "Anadolu",
+      "date": "2026-12-05",
+      "category": "local",
+      "thumbnail": "https://i.ytimg.com/vi/iK-d8lD6wqw/hqdefault.jpg",
+      "link": "https://youtu.be/iK-d8lD6wqw",
+      "type": "editor",
+      "addedAt": "2026-12-05T15:00:00.000Z",
+      "expiresAt": "2026-12-12T15:00:00.000Z"
+    },
+    {
       "id": 21,
       "title": "Mexico in Talks With Russia Over Citizens Recruited for Ukraine War",
       "source": "US News",
