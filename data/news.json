@@ -481,6 +481,18 @@
       "expiresAt": "2026-12-10T23:35:17.199Z"
     },
     {
+      "id": "auto-denver7-jh6bx3",
+      "title": "Denver7 speaks with newly sworn in Castle Rock councilmembers",
+      "source": "Denver7",
+      "date": "2026-12-04",
+      "category": "local",
+      "thumbnail": "https://ewscripps.brightspotcdn.com/59/bd/db1696aa4ec785140ae83261cb66/screenshot-2026-12-03-at-7-59-10-pm.png",
+      "link": "https://www.denver7.com/news/local-news/in-your-community/dougco/denver7-speaks-with-newly-sworn-in-castle-rock-councilmembers",
+      "type": "auto",
+      "addedAt": "2026-12-04T11:55:32.370Z",
+      "expiresAt": "2026-12-09T11:55:32.370Z"
+    },
+    {
       "id": "auto-fox31-4yqdu6",
       "title": "Broncos activate RB RJ Harvey ahead of Dolphins matchup",
       "source": "FOX31",
@@ -503,6 +515,18 @@
       "type": "auto",
       "addedAt": "2026-12-06T04:42:26.785Z",
       "expiresAt": "2026-12-11T04:42:26.785Z"
+    },
+    {
+      "id": "auto-denver7-iz3rc3",
+      "title": "New Colorado program would let private companies help truckers chain up on mountain roads this winter",
+      "source": "Denver7",
+      "date": "2026-12-04",
+      "category": "local",
+      "thumbnail": "https://ewscripps.brightspotcdn.com/8c/6d/961a4a284c9097a7ae3039aa812d/keith-hawkins.png",
+      "link": "https://www.denver7.com/news/local-news/new-colorado-program-would-let-private-companies-help-truckers-chain-up-on-mountain-roads-this-winter",
+      "type": "auto",
+      "addedAt": "2026-12-04T11:55:32.370Z",
+      "expiresAt": "2026-12-09T11:55:32.370Z"
     },
     {
       "id": "auto-fox31-zbayfd",
@@ -529,18 +553,6 @@
       "expiresAt": "2026-12-11T04:42:26.785Z"
     },
     {
-      "id": "auto-denver7-jh6bx3",
-      "title": "Denver7 speaks with newly sworn in Castle Rock councilmembers",
-      "source": "Denver7",
-      "date": "2026-12-04",
-      "category": "local",
-      "thumbnail": "https://ewscripps.brightspotcdn.com/59/bd/db1696aa4ec785140ae83261cb66/screenshot-2026-12-03-at-7-59-10-pm.png",
-      "link": "https://www.denver7.com/news/local-news/in-your-community/dougco/denver7-speaks-with-newly-sworn-in-castle-rock-councilmembers",
-      "type": "auto",
-      "addedAt": "2026-12-04T11:55:32.370Z",
-      "expiresAt": "2026-12-09T11:55:32.370Z"
-    },
-    {
       "id": "auto-fox31-9ku44g",
       "title": "Mile High Drone Show canceled due to weather",
       "source": "FOX31",
@@ -563,18 +575,6 @@
       "type": "auto",
       "addedAt": "2026-12-06T04:42:26.785Z",
       "expiresAt": "2026-12-11T04:42:26.785Z"
-    },
-    {
-      "id": "auto-denver7-iz3rc3",
-      "title": "New Colorado program would let private companies help truckers chain up on mountain roads this winter",
-      "source": "Denver7",
-      "date": "2026-12-04",
-      "category": "local",
-      "thumbnail": "https://ewscripps.brightspotcdn.com/8c/6d/961a4a284c9097a7ae3039aa812d/keith-hawkins.png",
-      "link": "https://www.denver7.com/news/local-news/new-colorado-program-would-let-private-companies-help-truckers-chain-up-on-mountain-roads-this-winter",
-      "type": "auto",
-      "addedAt": "2026-12-04T11:55:32.370Z",
-      "expiresAt": "2026-12-09T11:55:32.370Z"
     },
     {
       "id": "auto-fox31-h0txv2",
@@ -609,5 +609,5 @@
     "clickedExpireDays": 5,
     "newsJsonPath": "/home/runner/work/DenverSam/DenverSam/data/news.json"
   },
-  "lastUpdated": "2026-12-06T04:42:26.792Z"
+  "lastUpdated": "2026-12-06T14:49:38.722Z"
 }
