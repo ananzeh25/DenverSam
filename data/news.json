@@ -1,6 +1,18 @@
 {
   "news": [
     {
+      "id": 23,
+      "title": "Judge Rules Against Trump Administration on Utah's Kalshi Crackdown",
+      "source": "Fox 13",
+      "date": "2026-12-06",
+      "category": "world",
+      "thumbnail": "https://ewscripps.brightspotcdn.com/dims4/default/9397c00/2147483647/strip/true/crop/1024x538+0+72/resize/1200x630!/quality/90/?url=https%3A%2F%2Fewscripps.brightspotcdn.com%2F71%2Ff6%2F899f4af745b0ac18e78830c91c36%2Fap26218067458235.jpg",
+      "link": "https://www.fox13now.com/news/politics/judge-rules-against-trump-administration-on-utahs-kalshi-crackdown",
+      "type": "editor",
+      "addedAt": "2026-12-06T10:00:00.000Z",
+      "expiresAt": "2026-12-11T10:00:00.000Z"
+    },
+    {
       "id": 22,
       "title": "Palestinian Christians in West Bank Vow to Remain on Their Land Despite Repeated Attacks",
       "source": "Anadolu",
