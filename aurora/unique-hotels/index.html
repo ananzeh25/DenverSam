@@ -3,14 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="description" content="Looking for hotels in Aurora CO? These hotels in Aurora Colorado range from alpine resorts with lazy rivers to cool hotels Colorado travelers love. Hotels Auror...">
+    <meta name="description" content="12 unique Aurora CO hotels near DIA: Gaylord Rockies lazy river, Woolley's marble tubs, Aloft sci-fi design, Crowne Plaza lagoon pool. Prices $100-400/night.">
     <link rel="canonical" href="https://denversam.com/aurora/unique-hotels/">
     <link rel="icon" type="image/svg+xml" href="/favicon.svg">
     <link rel="icon" type="image/x-icon" href="/favicon.ico">
-    <title>Hotels in Aurora Colorado: 12 Cool &amp; Unusual Stays (Near DIA + Themes 2026) | Denver Sam</title>
+    <title>12 Unique Hotels in Aurora CO Near Denver Airport (2026) | Denver Sam</title>
 
-    <!-- Google Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-LLL4VPHMHH"></script>
     <script>
         window.dataLayer = window.dataLayer || [];
@@ -23,16 +21,510 @@
     <link rel="stylesheet" href="/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://www.instagram.com">
+    <link rel="dns-prefetch" href="https://www.instagram.com">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        /* Aurora Hotels Page Styles - Teal Theme */
+        .ah-hero {
+            background: linear-gradient(135deg, #0d9488 0%, #134e4a 100%);
+            color: white;
+            padding: 40px 20px 32px;
+        }
+        .ah-hero-inner {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        .ah-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: rgba(94, 234, 212, 0.2);
+            border: 1px solid rgba(94, 234, 212, 0.4);
+            color: #5eead4;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+        .ah-hero h1 {
+            font-size: 1.75rem;
+            font-weight: 700;
+            line-height: 1.3;
+            margin: 0 0 8px 0;
+        }
+        .ah-hero-subtitle {
+            font-size: 0.95rem;
+            opacity: 0.85;
+            margin: 0;
+        }
+        .ah-hero-stats {
+            display: flex;
+            gap: 24px;
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255,255,255,0.15);
+            flex-wrap: wrap;
+        }
+        .ah-stat-value {
+            font-size: 1.25rem;
+            font-weight: 700;
+            display: block;
+        }
+        .ah-stat-label {
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            opacity: 0.7;
+        }
+
+        /* Quick Compare Strip */
+        .ah-compare {
+            background: white;
+            border-bottom: 1px solid #e5e7eb;
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+        }
+        .ah-compare-inner {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 16px 20px;
+        }
+        .ah-compare-title {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: #6b7280;
+            margin: 0 0 12px 0;
+            font-weight: 600;
+        }
+        .ah-compare-cards {
+            display: flex;
+            gap: 10px;
+            overflow-x: auto;
+            padding-bottom: 8px;
+            scroll-snap-type: x mandatory;
+        }
+        .ah-compare-card {
+            flex: 0 0 130px;
+            scroll-snap-align: start;
+            background: #f9fafb;
+            border-radius: 10px;
+            padding: 10px;
+            text-decoration: none;
+            color: inherit;
+            border: 2px solid transparent;
+            transition: all 0.2s;
+        }
+        .ah-compare-card:hover {
+            border-color: #0d9488;
+            background: #f0fdfa;
+        }
+        .ah-compare-name {
+            font-weight: 600;
+            font-size: 0.75rem;
+            margin-bottom: 2px;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        .ah-compare-price {
+            font-size: 0.7rem;
+            color: #059669;
+            font-weight: 600;
+        }
+        .ah-compare-vibe {
+            font-size: 0.6rem;
+            color: #6b7280;
+            margin-top: 4px;
+        }
+
+        /* Section Headers */
+        .ah-section-header {
+            background: linear-gradient(135deg, #f0fdfa 0%, #ccfbf1 100%);
+            padding: 16px 20px;
+            margin: 0 -20px 20px;
+            border-radius: 12px;
+        }
+        .ah-section-header h2 {
+            font-size: 1.1rem;
+            margin: 0;
+            color: #134e4a;
+        }
+        .ah-section-header p {
+            font-size: 0.85rem;
+            color: #0f766e;
+            margin: 4px 0 0;
+        }
+
+        /* Hotel Cards */
+        .ah-content {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .ah-hotel-card {
+            background: white;
+            border-radius: 16px;
+            margin-bottom: 20px;
+            overflow: hidden;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+        }
+        .ah-hotel-header {
+            padding: 16px;
+            border-bottom: 1px solid #e5e7eb;
+        }
+        .ah-hotel-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 10px;
+        }
+        .ah-hotel-name {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: #1f2937;
+            margin: 0;
+        }
+        .ah-hotel-price {
+            text-align: right;
+        }
+        .ah-price-value {
+            font-size: 0.95rem;
+            font-weight: 700;
+            color: #059669;
+        }
+        .ah-price-label {
+            font-size: 0.65rem;
+            color: #6b7280;
+        }
+        .ah-hotel-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+        .ah-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            font-size: 0.65rem;
+            padding: 4px 8px;
+            border-radius: 6px;
+            background: #f3f4f6;
+            color: #6b7280;
+        }
+        .ah-tag.vibe {
+            background: #f0fdfa;
+            color: #0d9488;
+            font-weight: 600;
+        }
+        .ah-tag.location {
+            background: #f0fdf4;
+            color: #166534;
+        }
+        .ah-tag.best {
+            background: #fef3c7;
+            color: #92400e;
+        }
+
+        /* Quick Actions */
+        .ah-actions {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1px;
+            background: #e5e7eb;
+        }
+        .ah-action {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 12px 8px;
+            background: white;
+            text-decoration: none;
+            color: #0d9488;
+            font-size: 0.75rem;
+            font-weight: 500;
+            gap: 4px;
+            transition: background 0.2s;
+        }
+        .ah-action:hover {
+            background: #f0fdfa;
+        }
+        .ah-action svg {
+            width: 20px;
+            height: 20px;
+        }
+
+        /* Hotel Details */
+        .ah-details {
+            padding: 20px;
+            border-top: 1px solid #e5e7eb;
+        }
+        .ah-description {
+            font-size: 0.95rem;
+            color: #374151;
+            margin: 0 0 20px 0;
+            line-height: 1.7;
+        }
+        .ah-highlights {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+        .ah-highlight {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            font-size: 0.8rem;
+            padding: 10px;
+            background: #f9fafb;
+            border-radius: 8px;
+        }
+        .ah-highlight-icon {
+            font-size: 1.1rem;
+            line-height: 1;
+        }
+        .ah-highlight-label {
+            display: block;
+            font-size: 0.65rem;
+            color: #6b7280;
+            text-transform: uppercase;
+            letter-spacing: 0.3px;
+            font-weight: 600;
+        }
+        .ah-highlight-text {
+            color: #1f2937;
+        }
+
+        /* Pro Tip */
+        .ah-tip {
+            background: linear-gradient(135deg, #ccfbf1 0%, #99f6e4 100%);
+            border-radius: 10px;
+            padding: 14px;
+            margin: 20px 0;
+        }
+        .ah-tip-label {
+            font-size: 0.65rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: #0f766e;
+            margin-bottom: 4px;
+        }
+        .ah-tip-text {
+            font-size: 0.85rem;
+            color: #134e4a;
+            margin: 0;
+        }
+        .ah-tip.gold {
+            background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+        }
+        .ah-tip.gold .ah-tip-label { color: #92400e; }
+        .ah-tip.gold .ah-tip-text { color: #78350f; }
+        .ah-tip.blue {
+            background: linear-gradient(135deg, #dbeafe 0%, #bfdbfe 100%);
+        }
+        .ah-tip.blue .ah-tip-label { color: #1e40af; }
+        .ah-tip.blue .ah-tip-text { color: #1e3a8a; }
+
+        /* Instagram Container */
+        .ah-instagram {
+            margin: 20px 0;
+            border-radius: 12px;
+            overflow: hidden;
+        }
+        .ah-instagram .instagram-media {
+            margin: 0 !important;
+            width: 100% !important;
+            max-width: 100% !important;
+        }
+
+        /* Image */
+        .ah-image {
+            margin: 20px 0;
+            border-radius: 12px;
+            overflow: hidden;
+        }
+        .ah-image img {
+            width: 100%;
+            height: auto;
+        }
+
+        /* Comparison Table */
+        .ah-table-section {
+            background: white;
+            border-radius: 16px;
+            padding: 20px;
+            margin-bottom: 20px;
+            overflow-x: auto;
+        }
+        .ah-table-section h2 {
+            font-size: 1.1rem;
+            margin: 0 0 16px 0;
+        }
+        .ah-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.7rem;
+            min-width: 550px;
+        }
+        .ah-table th {
+            text-align: left;
+            padding: 10px 6px;
+            background: #f9fafb;
+            font-weight: 600;
+            font-size: 0.6rem;
+            text-transform: uppercase;
+            letter-spacing: 0.3px;
+            color: #6b7280;
+        }
+        .ah-table td {
+            padding: 10px 6px;
+            border-bottom: 1px solid #e5e7eb;
+            vertical-align: top;
+        }
+        .ah-table tr:last-child td {
+            border-bottom: none;
+        }
+        .ah-table-name {
+            font-weight: 600;
+            color: #0d9488;
+        }
+
+        /* FAQ Section */
+        .ah-faq {
+            background: white;
+            border-radius: 16px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+        .ah-faq h2 {
+            font-size: 1.1rem;
+            margin: 0 0 16px 0;
+        }
+        .ah-faq-item {
+            border-bottom: 1px solid #e5e7eb;
+            padding: 14px 0;
+        }
+        .ah-faq-item:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+        .ah-faq-item:first-of-type {
+            padding-top: 0;
+        }
+        .ah-faq-q {
+            font-weight: 600;
+            font-size: 0.9rem;
+            margin: 0 0 6px 0;
+            color: #1f2937;
+        }
+        .ah-faq-a {
+            font-size: 0.85rem;
+            color: #6b7280;
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        /* Related Articles */
+        .ah-related {
+            background: white;
+            border-radius: 16px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+        .ah-related h2 {
+            font-size: 1.1rem;
+            margin: 0 0 12px 0;
+        }
+        .ah-related ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        .ah-related li {
+            padding: 8px 0;
+            border-bottom: 1px solid #f3f4f6;
+        }
+        .ah-related li:last-child {
+            border-bottom: none;
+        }
+        .ah-related a {
+            color: #0d9488;
+            text-decoration: none;
+            font-size: 0.9rem;
+        }
+        .ah-related a:hover {
+            text-decoration: underline;
+        }
+
+        /* Sticky Footer */
+        .ah-sticky-footer {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: white;
+            border-top: 1px solid #e5e7eb;
+            padding: 12px 16px;
+            z-index: 100;
+            box-shadow: 0 -4px 12px rgba(0,0,0,0.08);
+        }
+        .ah-sticky-inner {
+            max-width: 900px;
+            margin: 0 auto;
+            display: flex;
+            gap: 12px;
+        }
+        .ah-sticky-btn {
+            flex: 1;
+            padding: 14px 16px;
+            border-radius: 10px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            text-align: center;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            transition: transform 0.1s;
+        }
+        .ah-sticky-btn:active {
+            transform: scale(0.98);
+        }
+        .ah-sticky-btn.primary {
+            background: #0d9488;
+            color: white;
+        }
+        .ah-sticky-btn.secondary {
+            background: #f3f4f6;
+            color: #1f2937;
+            border: 1px solid #e5e7eb;
+        }
+
+        /* Responsive */
+        @media (min-width: 640px) {
+            .ah-hero h1 { font-size: 2rem; }
+            .ah-highlights { grid-template-columns: repeat(4, 1fr); }
+            .ah-compare-card { flex: 0 0 140px; }
+        }
+
+        body {
+            padding-bottom: 80px;
+        }
+    </style>
 </head>
 <body>
     <a class="skip-link visually-hidden" href="#main-content">Skip to main content</a>
 
     <header class="site-header" role="banner">
         <div class="header-container">
-            <a href="/" class="site-logo" aria-label="Denver Sam - Home">
-                DENVER SAM
-            </a>
+            <a href="/" class="site-logo" aria-label="Denver Sam - Home">DENVER SAM</a>
             <nav class="main-nav" aria-label="Main navigation">
                 <ul>
                     <li><a href="/denver">Denver</a></li>
@@ -41,621 +533,1130 @@
                     <li><a href="/cities">All Cities</a></li>
                 </ul>
             </nav>
-            <button class="mobile-menu-toggle" aria-label="Open mobile menu" aria-expanded="false" aria-controls="mobile-menu">
-                <span aria-hidden="true">☰</span>
-            </button>
+            <button class="mobile-menu-toggle" aria-label="Open mobile menu" aria-expanded="false" aria-controls="mobile-menu"><span aria-hidden="true">☰</span></button>
         </div>
-
         <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation" aria-hidden="true">
-            <button class="mobile-menu-close" aria-label="Close mobile menu">
-                <span aria-hidden="true">×</span>
-            </button>
+            <button class="mobile-menu-close" aria-label="Close mobile menu"><span aria-hidden="true">×</span></button>
             <div class="mobile-menu-content">
-                <nav>
-                    <ul role="list">
-                        <li><a href="/">Home</a></li>
-                        <li><a href="/denver">Denver</a></li>
-                        <li><a href="/estes-park">Estes Park</a></li>
-                        <li><a href="/boulder">Boulder</a></li>
-                        <li><a href="/colorado-springs">Colorado Springs</a></li>
-                        <li><a href="/vail">Vail</a></li>
-                    </ul>
-                </nav>
+                <nav><ul role="list">
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/denver">Denver</a></li>
+                    <li><a href="/estes-park">Estes Park</a></li>
+                    <li><a href="/boulder">Boulder</a></li>
+                    <li><a href="/colorado-springs">Colorado Springs</a></li>
+                    <li><a href="/vail">Vail</a></li>
+                </ul></nav>
             </div>
         </nav>
     </header>
 
     <main class="site-main" id="main-content" role="main">
-        <!-- Hero Section -->
-        <section class="hero-section" style="padding: 60px 20px;">
-            <div class="hero-container">
-                <h1 class="hero-title">Hotels in Aurora Colorado: 12 Cool &amp; Unusual Stays (Near DIA + Themes 2026)</h1>
-            </div>
-        </section>
-
-        <!-- Content Section -->
-        <section class="content-section">
-            <div class="article-content">
-                <div class="article-text">
-                    <div class="quick-answer">
-<p><strong>What are the best unique hotels in Aurora Colorado?</strong> Top picks: Gaylord Rockies Resort ($200-400, lazy river and alpine theme), Woolley's Classic Suites (500+ sq ft suites with marble tubs), Aloft Denver Airport (ultra-modern sci-fi design, pet paradise), and Crowne Plaza Denver (European Sicilian atmosphere with lagoon pool).</p>
-</div>
-
-<p>Looking for hotels in Aurora CO? These hotels in Aurora Colorado range from alpine resorts with lazy rivers to cool hotels Colorado travelers love. Hotels Aurora Colorado offer unique amenities including European pools, complimentary BBQ grills, and suite-only properties. Aurora Colorado hotels sit minutes from Denver International Airport with free shuttles.</p>
-
-<h2 ><strong>1. Gaylord Rockies Resort & Convention Center</strong></h2>
-
-<details style="background: #f8f9fa; border-left: 4px solid #27ae60; border-radius: 6px; padding: 15px; margin: 15px 0;">
-  
-  <summary style="display: flex; gap: 20px; align-items: center; cursor: pointer; list-style: none;">
-    <span style="color: #666; font-size: 14px; font-weight: 500;">$200-400/night</span>
-    <span style="color: #666; font-size: 14px;">
-      <a href="https://maps.google.com/?q=Gaylord+Rockies+Resort+6700+N+Gaylord+Rockies+Blvd+Aurora+CO" style="color: #666; text-decoration: none;">📍 6700 N Gaylord Rockies Blvd</a>
-    </span>
-    <span style="color: #666; font-size: 14px;">
-      <a href="tel:+17203438000" style="color: #666; text-decoration: none;">📞 (720) 343-8000</a>
-    </span>
-    <span style="color: #27ae60; font-size: 12px; margin-left: auto;">▼</span>
-  </summary>
-  
-  <div style="margin-top: 10px; padding-top: 10px; border-top: 1px solid #e0e0e0;">
-    <p style="margin: 5px 0; font-size: 13px; color: #666;"><strong>🏔️ Theme:</strong> Alpine resort with expansive indoor atrium</p>
-    <p style="margin: 5px 0; font-size: 13px; color: #666;"><strong>🏊 Pool:</strong> Lazy river, outdoor pool complex</p>
-    <p style="margin: 5px 0; font-size: 13px; color: #666;"><strong>💆 Spa:</strong> Relâche Spa & Salon full-service</p>
-    <p style="margin: 5px 0; font-size: 13px; color: #666;"><strong>🚐 Airport:</strong> 15 minutes from DIA, free shuttle</p>
-    <p style="margin: 5px 0; font-size: 13px; color: #666;"><strong>⭐ Unique:</strong> Water features, towering fireplace, trail-like paths in atrium</p>
-  </div>
-  
-  <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px;">
-    <span style="background: #e3f2fd; color: #1565c0; padding: 4px 10px; border-radius: 4px; font-size: 12px;">alpine theme</span>
-    <span style="background: #e8f5e9; color: #2e7d32; padding: 4px 10px; border-radius: 4px; font-size: 12px;">lazy river</span>
-    <span style="background: #e8f5e9; color: #2e7d32; padding: 4px 10px; border-radius: 4px; font-size: 12px;">full spa</span>
-    <span style="background: #f3e5f5; color: #6a1b9a; padding: 4px 10px; border-radius: 4px; font-size: 12px;">family friendly</span>
-    <span style="background: #fff3e0; color: #e65100; padding: 4px 10px; border-radius: 4px; font-size: 12px;">upscale resort</span>
-  </div>
-  
-</details>
-
-<style>
-@media (max-width: 600px) {
-  details summary {
-    flex-direction: column !important;
-    align-items: flex-start !important;
-    gap: 8px !important;
-  }
-  details summary span:last-child {
-    margin-left: 0 !important;
-  }
-}
-</style>
-
-<p>The minute you see this expansive resort, you'll feel as though you've truly arrived in the Rockies. The alpine theme continues into the expansive atrium where guests enjoy sounds of the outdoors.</p>
-
-<p>Water features, a towering fireplace and trail-like paths make guests feel as if the Rockies are suddenly indoors. Spend your days floating the lazy river or indulging in self-pampering at Relâche Spa & Salon.</p>
-
-<figure class="article-image"><img src="/media/uploads/Gaylord-Rockies-Resort-.jpg" alt="" class="wp-image-384"/></figure>
-
-<h2 ><strong>2. Woolley's Classic Suites Denver Airport</strong></h2>
-
-<details style="background: #f8f9fa; border-left: 4px solid #27ae60; border-radius: 6px; padding: 15px; margin: 15px 0;">
-  
-  <summary style="display: flex; gap: 20px; align-items: center; cursor: pointer; list-style: none;">
-    <span style="color: #666; font-size: 14px; font-weight: 500;">$150-250/night</span>
-    <span style="color: #666; font-size: 14px;">
-      <a href="https://maps.google.com/?q=Woolley's+Classic+Suites+Denver+Airport+Aurora+CO" style="color: #666; text-decoration: none;">📍 Near DIA</a>
-    </span>
-    <span style="color: #666; font-size: 14px;">500+ sq ft suites</span>
-    <span style="color: #27ae60; font-size: 12px; margin-left: auto;">▼</span>
-  </summary>
-  
-  <div style="margin-top: 10px; padding-top: 10px; border-top: 1px solid #e0e0e0;">
-    <p style="margin: 5px 0; font-size: 13px; color: #666;"><strong>🏨 Rooms:</strong> Suite-only property (all 500+ sq ft)</p>
-    <p style="margin: 5px 0; font-size: 13px; color: #666;"><strong>🛁 Bath:</strong> Spa-like with walk-in shower and marble tub</p>
-    <p style="margin: 5px 0; font-size: 13px; color: #666;"><strong>🍸 Bar:</strong> Hand-crafted cocktails in open-air atrium</p>
-    <p style="margin: 5px 0; font-size: 13px; color: #666;"><strong>📍 Location:</strong> Close to downtown Denver sightseeing</p>
-    <p style="margin: 5px 0; font-size: 13px; color: #666;"><strong>⭐ Unique:</strong> Full-service luxury with suite-only concept</p>
-  </div>
-  
-  <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px;">
-    <span style="background: #e3f2fd; color: #1565c0; padding: 4px 10px; border-radius: 4px; font-size: 12px;">suite-only hotel</span>
-    <span style="background: #e8f5e9; color: #2e7d32; padding: 4px 10px; border-radius: 4px; font-size: 12px;">marble tubs</span>
-    <span style="background: #e8f5e9; color: #2e7d32; padding: 4px 10px; border-radius: 4px; font-size: 12px;">cocktail bar</span>
-    <span style="background: #fff3e0; color: #e65100; padding: 4px 10px; border-radius: 4px; font-size: 12px;">luxury property</span>
-  </div>
-  
-</details>
-
-<p>The fact that Woolley's is a suite-only, full-service hotel is enough to earn this luxury resort a spot on our list. You'll have plenty of room to spread out and relax with 500 square feet or more.</p>
-
-<p>Indulge in spa-like amenities of your private bath complete with expansive walk-in shower and marble tub. Stop by the bar to enjoy hand-crafted cocktails while enjoying the hotel's open-air atrium.</p>
-
-<div class="instagram-embed-container">
-    <blockquote class="instagram-media" style="width:100%; max-width:100%;" data-instgrm-permalink="https://www.instagram.com/p/DAWJavSs4pf/" data-instgrm-version="14"></blockquote>
-</div>
-
-<h2 ><strong>3. Hyatt Regency Aurora</strong></h2>
-
-<details style="background: #f8f9fa; border-left: 4px solid #27ae60; border-radius: 6px; padding: 15px; margin: 15px 0;">
-  
-  <summary style="display: flex; gap: 20px; align-items: center; cursor: pointer; list-style: none;">
-    <span style="color: #666; font-size: 14px; font-weight: 500;">$120-220/night</span>
-    <span style="color: #666; font-size: 14px;">
-      <a href="https://maps.google.com/?q=Hyatt+Regency+Aurora+Denver+Conference+Center+13200+E+14th+Pl+Aurora+CO" style="color: #666; text-decoration: none;">📍 13200 E 14th Pl</a>
-    </span>
-    <span style="color: #666; font-size: 14px;">
-      <a href="tel:+17203716000" style="color: #666; text-decoration: none;">📞 (720) 371-6000</a>
-    </span>
-    <span style="color: #27ae60; font-size: 12px; margin-left: auto;">▼</span>
-  </summary>
-  
-  <div style="margin-top: 10px; padding-top: 10px; border-top: 1px solid #e0e0e0;">
-    <p style="margin: 5px 0; font-size: 13px; color: #666;"><strong>🏙️ Vibe:</strong> Cool urban design, modern cigar lounge aesthetic</p>
-    <p style="margin: 5px 0; font-size: 13px; color: #666;"><strong>🏊 Pool:</strong> European-style outdoor pool (jewel of the hotel)</p>
-    <p style="margin: 5px 0; font-size: 13px; color: #666;"><strong>💡 Design:</strong> Intimate gathering spaces, low mood lighting</p>
-    <p style="margin: 5px 0; font-size: 13px; color: #666;"><strong>⭐ Feel:</strong> Bougie boutique hotel atmosphere</p>
-  </div>
-  
-  <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px;">
-    <span style="background: #e3f2fd; color: #1565c0; padding: 4px 10px; border-radius: 4px; font-size: 12px;">urban vibe</span>
-    <span style="background: #e3f2fd; color: #1565c0; padding: 4px 10px; border-radius: 4px; font-size: 12px;">european pool</span>
-    <span style="background: #e8f5e9; color: #2e7d32; padding: 4px 10px; border-radius: 4px; font-size: 12px;">modern design</span>
-    <span style="background: #fff3e0; color: #e65100; padding: 4px 10px; border-radius: 4px; font-size: 12px;">boutique feel</span>
-  </div>
-  
-</details>
-
-<p>The cool urban vibe earns the Regency a spot on our list of unique stays. Architecture, layout and interior design make you feel as if you're staying in a modern cigar lounge with intimate gathering spaces.</p>
-
-<p>The jewel of the hotel is the outdoor pool area which will make you feel as if you're on a European vacation at some bougie boutique hotel. Money well spent.</p>
-
-<div class="instagram-embed-container">
-    <blockquote class="instagram-media" style="width:100%; max-width:100%;" data-instgrm-permalink="https://www.instagram.com/p/DQ4tUfjAal1/" data-instgrm-version="14"></blockquote>
-</div>
-
-<h2 ><strong>4. DoubleTree by Hilton Hotel Denver</strong></h2>
-
-<details style="background: #f8f9fa; border-left: 4px solid #27ae60; border-radius: 6px; padding: 15px; margin: 15px 0;">
-  
-  <summary style="display: flex; gap: 20px; align-items: center; cursor: pointer; list-style: none;">
-    <span style="color: #666; font-size: 14px; font-weight: 500;">$100-180/night</span>
-    <span style="color: #666; font-size: 14px;">
-      <a href="https://maps.google.com/?q=DoubleTree+by+Hilton+Denver+Aurora+CO" style="color: #666; text-decoration: none;">📍 Near DIA</a>
-    </span>
-    <span style="color: #666; font-size: 14px;">🍀 Jackdaw Restaurant</span>
-    <span style="color: #27ae60; font-size: 12px; margin-left: auto;">▼</span>
-  </summary>
-  
-  <div style="margin-top: 10px; padding-top: 10px; border-top: 1px solid #e0e0e0;">
-    <p style="margin: 5px 0; font-size: 13px; color: #666;"><strong>🏆 Awards:</strong> TripAdvisor Travelers Choice 2020 (top 10%)</p>
-    <p style="margin: 5px 0; font-size: 13px; color: #666;"><strong>🏛️ Design:</strong> Bright airy atrium, modern architecture</p>
-    <p style="margin: 5px 0; font-size: 13px; color: #666;"><strong>🍴 Restaurant:</strong> Jackdaw - modern Irish-fusion cuisine</p>
-    <p style="margin: 5px 0; font-size: 13px; color: #666;"><strong>🍲 Signature:</strong> Irish Ale & Cheddar Potato Soup</p>
-    <p style="margin: 5px 0; font-size: 13px; color: #666;"><strong>⭐ Vibe:</strong> Funky urban getaway feel</p>
-  </div>
-  
-  <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px;">
-    <span style="background: #e8f5e9; color: #2e7d32; padding: 4px 10px; border-radius: 4px; font-size: 12px;">award winner</span>
-    <span style="background: #e8f5e9; color: #2e7d32; padding: 4px 10px; border-radius: 4px; font-size: 12px;">irish fusion</span>
-    <span style="background: #e3f2fd; color: #1565c0; padding: 4px 10px; border-radius: 4px; font-size: 12px;">modern atrium</span>
-    <span style="background: #fff3e0; color: #e65100; padding: 4px 10px; border-radius: 4px; font-size: 12px;">top rated</span>
-  </div>
-  
-</details>
-
-<p>You'll feel lighter the minute you step into the bright and airy comfort. The unique design of the atrium and modern architecture make you feel as if you're indulging in a funky urban getaway.</p>
-
-<p>This hotel received TripAdvisor's Travelers Choice Award for 2020 and ranks in the top 10% of properties listed. Stop by Jackdaw restaurant which serves modern Irish-fusion cuisine in laid back pub-style atmosphere.</p>
-
-<div class="instagram-embed-container">
-    <blockquote class="instagram-media" style="width:100%; max-width:100%;" data-instgrm-permalink="https://www.instagram.com/p/DRezAjvFmfB/" data-instgrm-version="14"></blockquote>
-</div>
-
-<h2 ><strong>5. Homewood Suites by Hilton</strong></h2>
-
-<details style="background: #f8f9fa; border-left: 4px solid #27ae60; border-radius: 6px; padding: 15px; margin: 15px 0;">
-  
-  <summary style="display: flex; gap: 20px; align-items: center; cursor: pointer; list-style: none;">
-    <span style="color: #666; font-size: 14px; font-weight: 500;">$110-190/night</span>
-    <span style="color: #666; font-size: 14px;">
-      <a href="https://maps.google.com/?q=Homewood+Suites+by+Hilton+Aurora+CO" style="color: #666; text-decoration: none;">📍 Near Aurora</a>
-    </span>
-    <span style="color: #666; font-size: 14px;">🍳 Free breakfast + dinner</span>
-    <span style="color: #27ae60; font-size: 12px; margin-left: auto;">▼</span>
-  </summary>
-  
-  <div style="margin-top: 10px; padding-top: 10px; border-top: 1px solid #e0e0e0;">
-    <p style="margin: 5px 0; font-size: 13px; color: #666;"><strong>🏠 Rooms:</strong> One and two bedroom suites with full kitchens</p>
-    <p style="margin: 5px 0; font-size: 13px; color: #666;"><strong>🍳 Meals:</strong> Free hot breakfast AND light dinner daily</p>
-    <p style="margin: 5px 0; font-size: 13px; color: #666;"><strong>🦆 Nature:</strong> Walking trail around natural pond (geese, turtles, ducks, rabbits)</p>
-    <p style="margin: 5px 0; font-size: 13px; color: #666;"><strong>💰 Value:</strong> Two complimentary meals saves vacation budget</p>
-    <p style="margin: 5px 0; font-size: 13px; color: #666;"><strong>⭐ Unique:</strong> Cook your own meals in private kitchen</p>
-  </div>
-  
-  <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px;">
-    <span style="background: #e8f5e9; color: #2e7d32; padding: 4px 10px; border-radius: 4px; font-size: 12px;">full kitchen</span>
-    <span style="background: #e8f5e9; color: #2e7d32; padding: 4px 10px; border-radius: 4px; font-size: 12px;">free meals</span>
-    <span style="background: #e3f2fd; color: #1565c0; padding: 4px 10px; border-radius: 4px; font-size: 12px;">walking trail</span>
-    <span style="background: #f3e5f5; color: #6a1b9a; padding: 4px 10px; border-radius: 4px; font-size: 12px;">family friendly</span>
-    <span style="background: #fff3e0; color: #e65100; padding: 4px 10px; border-radius: 4px; font-size: 12px;">budget saver</span>
-  </div>
-  
-</details>
-
-<p>If you're looking to balance a relaxing getaway with a homey feel, you'll love Homewood Suites. This hotel offers variety from one bedroom to two bedroom suites. Each room includes your own private kitchen.</p>
-
-<p>A hot breakfast AND light dinner are offered every day at no additional charge. Meal costs can quickly eat up your vacation budget. Two complimentary meals is pretty extraordinary.</p>
-
-<div class="instagram-embed-container">
-    <blockquote class="instagram-media" style="width:100%; max-width:100%;" data-instgrm-permalink="https://www.instagram.com/p/BYHZ6fMn2kj/" data-instgrm-version="14"></blockquote>
-</div>
-
-<div style="background: #fff3cd; padding: 12px; margin: 15px 0; border-left: 4px solid #ffc107;">
-<p style="margin: 0;"><strong>💡 Pro Tip:</strong> A nearby walking trail around a natural pond provides fresh air and opportunity to see geese, turtles, ducks and rabbits. Great for morning walks before breakfast.</p>
-</div>
-
-<h2 ><strong>6. Hilton Garden Inn Denver Airport</strong></h2>
-
-<details style="background: #f8f9fa; border-left: 4px solid #27ae60; border-radius: 6px; padding: 15px; margin: 15px 0;">
-  
-  <summary style="display: flex; gap: 20px; align-items: center; cursor: pointer; list-style: none;">
-    <span style="color: #666; font-size: 14px; font-weight: 500;">$100-170/night</span>
-    <span style="color: #666; font-size: 14px;">
-      <a href="https://maps.google.com/?q=Hilton+Garden+Inn+Denver+Airport+Aurora+CO" style="color: #666; text-decoration: none;">📍 Near DIA</a>
-    </span>
-    <span style="color: #666; font-size: 14px;">🍽️ Room service til 10pm</span>
-    <span style="color: #27ae60; font-size: 12px; margin-left: auto;">▼</span>
-  </summary>
-  
-  <div style="margin-top: 10px; padding-top: 10px; border-top: 1px solid #e0e0e0;">
-    <p style="margin: 5px 0; font-size: 13px; color: #666;"><strong>🏛️ Design:</strong> Minimalist mid-century modern aesthetic</p>
-    <p style="margin: 5px 0; font-size: 13px; color: #666;"><strong>🍴 Dining:</strong> Sanctuary Lounge and Garden Grille</p>
-    <p style="margin: 5px 0; font-size: 13px; color: #666;"><strong>🔥 Patio:</strong> Outdoor covered tables with fire pit</p>
-    <p style="margin: 5px 0; font-size: 13px; color: #666;"><strong>🏊 Indoor:</strong> Pool and hot tub for chilly Colorado evenings</p>
-    <p style="margin: 5px 0; font-size: 13px; color: #666;"><strong>⭐ Vibe:</strong> Bright open feel throughout</p>
-  </div>
-  
-  <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px;">
-    <span style="background: #e3f2fd; color: #1565c0; padding: 4px 10px; border-radius: 4px; font-size: 12px;">mid-century modern</span>
-    <span style="background: #e8f5e9; color: #2e7d32; padding: 4px 10px; border-radius: 4px; font-size: 12px;">fire pit patio</span>
-    <span style="background: #e8f5e9; color: #2e7d32; padding: 4px 10px; border-radius: 4px; font-size: 12px;">indoor pool</span>
-    <span style="background: #fff3e0; color: #e65100; padding: 4px 10px; border-radius: 4px; font-size: 12px;">room service</span>
-  </div>
-  
-</details>
-
-<p>The aesthetics are uniquely lovely with minimalist design that slants toward mid-century modern. The bright open feel of the lobby carries over into the hotel's eatery the Sanctuary Lounge and Garden Grille.</p>
-
-<p>Hotel amenities include a lovely outdoor patio complete with covered tables and fire pit to keep you warm on chilly Colorado evenings. If weather turns cooler enjoy a dip in the indoor pool.</p>
-
-<div class="instagram-embed-container">
-    <blockquote class="instagram-media" style="width:100%; max-width:100%;" data-instgrm-permalink="https://www.instagram.com/p/B6Qa5tej6RT/" data-instgrm-version="14"></blockquote>
-</div>
-
-<h2 ><strong>7. Springhill Suites Denver</strong></h2>
-
-<details style="background: #f8f9fa; border-left: 4px solid #27ae60; border-radius: 6px; padding: 15px; margin: 15px 0;">
-  
-  <summary style="display: flex; gap: 20px; align-items: center; cursor: pointer; list-style: none;">
-    <span style="color: #666; font-size: 14px; font-weight: 500;">$110-180/night</span>
-    <span style="color: #666; font-size: 14px;">
-      <a href="https://maps.google.com/?q=Springhill+Suites+Denver+Airport+Aurora+CO" style="color: #666; text-decoration: none;">📍 Near DIA</a>
-    </span>
-    <span style="color: #666; font-size: 14px;">🏆 Multiple awards</span>
-    <span style="color: #27ae60; font-size: 12px; margin-left: auto;">▼</span>
-  </summary>
-  
-  <div style="margin-top: 10px; padding-top: 10px; border-top: 1px solid #e0e0e0;">
-    <p style="margin: 5px 0; font-size: 13px; color: #666;"><strong>🏆 Awards:</strong> TripAdvisor Green Leader 2017, Certificate of Excellence 2019, AAA Triple Diamond</p>
-    <p style="margin: 5px 0; font-size: 13px; color: #666;"><strong>💻 Network Zone:</strong> Tech-centric meeting hub with power/USB outlets in lobby</p>
-    <p style="margin: 5px 0; font-size: 13px; color: #666;"><strong>♻️ Eco:</strong> Environmentally-friendly practices</p>
-    <p style="margin: 5px 0; font-size: 13px; color: #666;"><strong>⭐ Reviews:</strong> 90% of guests recommend to others</p>
-    <p style="margin: 5px 0; font-size: 13px; color: #666;"><strong>💡 Unique:</strong> Lounge-like tech hub perfect for business travelers</p>
-  </div>
-  
-  <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px;">
-    <span style="background: #e8f5e9; color: #2e7d32; padding: 4px 10px; border-radius: 4px; font-size: 12px;">eco-friendly</span>
-    <span style="background: #e8f5e9; color: #2e7d32; padding: 4px 10px; border-radius: 4px; font-size: 12px;">tech hub</span>
-    <span style="background: #fff3e0; color: #e65100; padding: 4px 10px; border-radius: 4px; font-size: 12px;">award winning</span>
-    <span style="background: #e3f2fd; color: #1565c0; padding: 4px 10px; border-radius: 4px; font-size: 12px;">business friendly</span>
-  </div>
-  
-</details>
-
-<p>Springhill is unique for several reasons. They've received multiple awards including TripAdvisor's Green Leader award in 2017 for engaging in environmentally-friendly practices. They also received TripAdvisor's certificate of excellence in 2019 and Triple Diamond designation from AAA.</p>
-
-<p>Nearly 90% of guests state they would recommend the hotel to others. You'll likely appreciate the network zone particularly if in town for business. The hotel offers a tech-centric meeting hub in the lobby.</p>
-
-<div class="instagram-embed-container">
-    <blockquote class="instagram-media" style="width:100%; max-width:100%;" data-instgrm-permalink="https://www.instagram.com/p/a7Sw-LAEid/" data-instgrm-version="14"></blockquote>
-</div>
-
-<h2 ><strong>8. TownePlace Suites at Gateway Park</strong></h2>
-
-<details style="background: #f8f9fa; border-left: 4px solid #27ae60; border-radius: 6px; padding: 15px; margin: 15px 0;">
-  
-  <summary style="display: flex; gap: 20px; align-items: center; cursor: pointer; list-style: none;">
-    <span style="color: #666; font-size: 14px; font-weight: 500;">$100-160/night</span>
-    <span style="color: #666; font-size: 14px;">
-      <a href="https://maps.google.com/?q=TownePlace+Suites+Gateway+Park+Aurora+CO" style="color: #666; text-decoration: none;">📍 Gateway Park</a>
-    </span>
-    <span style="color: #666; font-size: 14px;">🔥 Free BBQ grills</span>
-    <span style="color: #27ae60; font-size: 12px; margin-left: auto;">▼</span>
-  </summary>
-  
-  <div style="margin-top: 10px; padding-top: 10px; border-top: 1px solid #e0e0e0;">
-    <p style="margin: 5px 0; font-size: 13px; color: #666;"><strong>🏠 Rooms:</strong> All suites with full kitchens</p>
-    <p style="margin: 5px 0; font-size: 13px; color: #666;"><strong>🏛️ Design:</strong> Bright contemporary (IKEA-style aesthetic)</p>
-    <p style="margin: 5px 0; font-size: 13px; color: #666;"><strong>🔥 Patio:</strong> Outdoor area with fireplace and complimentary BBQ grills</p>
-    <p style="margin: 5px 0; font-size: 13px; color: #666;"><strong>🏊 Amenities:</strong> Business center, pool, breakfast area, onsite laundry</p>
-    <p style="margin: 5px 0; font-size: 13px; color: #666;"><strong>⭐ Unique:</strong> Cook dinner for family on free grills in fresh air</p>
-  </div>
-  
-  <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px;">
-    <span style="background: #e8f5e9; color: #2e7d32; padding: 4px 10px; border-radius: 4px; font-size: 12px;">full kitchen</span>
-    <span style="background: #e8f5e9; color: #2e7d32; padding: 4px 10px; border-radius: 4px; font-size: 12px;">free grills</span>
-    <span style="background: #e3f2fd; color: #1565c0; padding: 4px 10px; border-radius: 4px; font-size: 12px;">contemporary design</span>
-    <span style="background: #f3e5f5; color: #6a1b9a; padding: 4px 10px; border-radius: 4px; font-size: 12px;">family friendly</span>
-  </div>
-  
-</details>
-
-<p>Charming is the word that comes to mind. This hotel is well-appointed with every room boasting the space of a suite and its own kitchen. The design is bright and clean leaning slightly toward contemporary.</p>
-
-<p>You'll find all standard amenities including business center, pool, breakfast area and onsite-laundry. The star attraction is the outdoor patio area complete with fireplace and complimentary grills you may use to cook dinner.</p>
-
-<div class="instagram-embed-container">
-    <blockquote class="instagram-media" style="width:100%; max-width:100%;" data-instgrm-permalink="https://www.instagram.com/p/Cz4x7fCvltd/" data-instgrm-version="14"></blockquote>
-</div>
-
-<h2 ><strong>9. Hampton Inn Suites at Denver Airport</strong></h2>
-
-<details style="background: #f8f9fa; border-left: 4px solid #27ae60; border-radius: 6px; padding: 15px; margin: 15px 0;">
-  
-  <summary style="display: flex; gap: 20px; align-items: center; cursor: pointer; list-style: none;">
-    <span style="color: #666; font-size: 14px; font-weight: 500;">$100/night avg</span>
-    <span style="color: #666; font-size: 14px;">
-      <a href="https://maps.google.com/?q=Hampton+Inn+Suites+Denver+Airport+Aurora+CO" style="color: #666; text-decoration: none;">📍 Near DIA</a>
-    </span>
-    <span style="color: #666; font-size: 14px;">👨‍👩‍👧‍👦 Family favorite</span>
-    <span style="color: #27ae60; font-size: 12px; margin-left: auto;">▼</span>
-  </summary>
-  
-  <div style="margin-top: 10px; padding-top: 10px; border-top: 1px solid #e0e0e0;">
-    <p style="margin: 5px 0; font-size: 13px; color: #666;"><strong>👨‍👩‍👧‍👦 Reviews:</strong> 80% of reviewers are families (excellent TrustYou score)</p>
-    <p style="margin: 5px 0; font-size: 13px; color: #666;"><strong>💰 Price:</strong> Rooms average $100/night (economical)</p>
-    <p style="margin: 5px 0; font-size: 13px; color: #666;"><strong>🏊 Amenities:</strong> Indoor pool, hot tub, fitness center</p>
-    <p style="margin: 5px 0; font-size: 13px; color: #666;"><strong>🧺 Services:</strong> Dry cleaning, laundry services</p>
-    <p style="margin: 5px 0; font-size: 13px; color: #666;"><strong>🎟️ Help:</strong> Front desk books local event tickets and tours</p>
-  </div>
-  
-  <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px;">
-    <span style="background: #f3e5f5; color: #6a1b9a; padding: 4px 10px; border-radius: 4px; font-size: 12px;">family friendly</span>
-    <span style="background: #e8f5e9; color: #2e7d32; padding: 4px 10px; border-radius: 4px; font-size: 12px;">budget friendly</span>
-    <span style="background: #e8f5e9; color: #2e7d32; padding: 4px 10px; border-radius: 4px; font-size: 12px;">indoor pool</span>
-    <span style="background: #fff3e0; color: #e65100; padding: 4px 10px; border-radius: 4px; font-size: 12px;">excellent service</span>
-  </div>
-  
-</details>
-
-<p>There's something to be said for a hotel that caters to families and their comfort. Hampton Inn certainly stands out for their family-friendly reputation. According to analysis by TrustYou the hotel earns excellent scores from guests.</p>
-
-<p>The Hampton is also unique for the level of service provided at an economical price. Rooms average $100/night—pretty reasonable considering access to indoor pool, hot tub, fitness center and dry cleaning services.</p>
-
-<div class="instagram-embed-container">
-    <blockquote class="instagram-media" style="width:100%; max-width:100%;" data-instgrm-permalink="https://www.instagram.com/p/BZL3-L3AXYd/" data-instgrm-version="14"></blockquote>
-</div>
-
-<h2 ><strong>10. Aloft Denver Airport</strong></h2>
-
-<details style="background: #f8f9fa; border-left: 4px solid #27ae60; border-radius: 6px; padding: 15px; margin: 15px 0;">
-  
-  <summary style="display: flex; gap: 20px; align-items: center; cursor: pointer; list-style: none;">
-    <span style="color: #666; font-size: 14px; font-weight: 500;">$110-180/night</span>
-    <span style="color: #666; font-size: 14px;">
-      <a href="https://maps.google.com/?q=Aloft+Denver+Airport+16470+E+40th+Circle+Aurora+CO" style="color: #666; text-decoration: none;">📍 16470 E 40th Circle</a>
-    </span>
-    <span style="color: #666; font-size: 14px;">🐕 Pets welcome</span>
-    <span style="color: #27ae60; font-size: 12px; margin-left: auto;">▼</span>
-  </summary>
-  
-  <div style="margin-top: 10px; padding-top: 10px; border-top: 1px solid #e0e0e0;">
-    <p style="margin: 5px 0; font-size: 13px; color: #666;"><strong>🏛️ Design:</strong> Ultra-modern sci-fi aesthetic (visually stunning)</p>
-    <p style="margin: 5px 0; font-size: 13px; color: #666;"><strong>🎨 Lobby:</strong> Bright colors and clean lines</p>
-    <p style="margin: 5px 0; font-size: 13px; color: #666;"><strong>🐕 Pets:</strong> Welcomed as family (bed, bowl, treats upon arrival)</p>
-    <p style="margin: 5px 0; font-size: 13px; color: #666;"><strong>⭐ Vibe:</strong> Trendy jetsetter atmosphere</p>
-    <p style="margin: 5px 0; font-size: 13px; color: #666;"><strong>💡 Unique:</strong> Hotel like none other in Aurora aesthetically</p>
-  </div>
-  
-  <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px;">
-    <span style="background: #e3f2fd; color: #1565c0; padding: 4px 10px; border-radius: 4px; font-size: 12px;">ultra-modern</span>
-    <span style="background: #f3e5f5; color: #6a1b9a; padding: 4px 10px; border-radius: 4px; font-size: 12px;">pet paradise</span>
-    <span style="background: #e8f5e9; color: #2e7d32; padding: 4px 10px; border-radius: 4px; font-size: 12px;">trendy design</span>
-    <span style="background: #fff3e0; color: #e65100; padding: 4px 10px; border-radius: 4px; font-size: 12px;">unique aesthetic</span>
-  </div>
-  
-</details>
-
-<p>This hotel is so modern so aesthetically pleasing that it looks as if it belongs on the set of a sci-fi film. Visually Aloft is a hotel like none other in Aurora.</p>
-
-<p>You will feel trendy the minute you step in the lobby. Bright colors and clean lines draw you in and make you want to stay. If you're travelling with pets Aloft's welcoming pet policy may put you over the edge.</p>
-
-<div class="instagram-embed-container">
-    <blockquote class="instagram-media" style="width:100%; max-width:100%;" data-instgrm-permalink="https://www.instagram.com/p/CnsV3PXuvlD/" data-instgrm-version="14"></blockquote>
-</div>
-
-<div style="background: #fff3cd; padding: 12px; margin: 15px 0; border-left: 4px solid #ffc107;">
-<p style="margin: 0;"><strong>💡 Pro Tip:</strong> Pets receive their own bed, bowl and special puppy treat upon arrival. Aloft makes pets part of the family, not just tolerated on leashes.</p>
-</div>
-
-<h2 ><strong>11. Crowne Plaza Denver</strong></h2>
-
-<details style="background: #f8f9fa; border-left: 4px solid #27ae60; border-radius: 6px; padding: 15px; margin: 15px 0;">
-  
-  <summary style="display: flex; gap: 20px; align-items: center; cursor: pointer; list-style: none;">
-    <span style="color: #666; font-size: 14px; font-weight: 500;">$120-200/night</span>
-    <span style="color: #666; font-size: 14px;">
-      <a href="https://maps.google.com/?q=Crowne+Plaza+Denver+Airport+Convention+Center+15500+E+40th+Ave+Aurora+CO" style="color: #666; text-decoration: none;">📍 15500 E 40th Ave</a>
-    </span>
-    <span style="color: #666; font-size: 14px;">🍝 Terrace Restaurant</span>
-    <span style="color: #27ae60; font-size: 12px; margin-left: auto;">▼</span>
-  </summary>
-  
-  <div style="margin-top: 10px; padding-top: 10px; border-top: 1px solid #e0e0e0;">
-    <p style="margin: 5px 0; font-size: 13px; color: #666;"><strong>🇮🇹 Vibe:</strong> Old-world Sicilian feel with warm lighting</p>
-    <p style="margin: 5px 0; font-size: 13px; color: #666;"><strong>🏛️ Design:</strong> Expansive atrium ceilings create al fresco illusion</p>
-    <p style="margin: 5px 0; font-size: 13px; color: #666;"><strong>🍴 Dining:</strong> Terrace restaurant and Atrium lounge bar</p>
-    <p style="margin: 5px 0; font-size: 13px; color: #666;"><strong>🏊 Pool:</strong> Indoor with live plants creating lagoon feel</p>
-    <p style="margin: 5px 0; font-size: 13px; color: #666;"><strong>⭐ Feel:</strong> European getaway atmosphere</p>
-  </div>
-  
-  <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px;">
-    <span style="background: #e3f2fd; color: #1565c0; padding: 4px 10px; border-radius: 4px; font-size: 12px;">european vibe</span>
-    <span style="background: #e3f2fd; color: #1565c0; padding: 4px 10px; border-radius: 4px; font-size: 12px;">lagoon pool</span>
-    <span style="background: #e8f5e9; color: #2e7d32; padding: 4px 10px; border-radius: 4px; font-size: 12px;">signature cocktails</span>
-    <span style="background: #fff3e0; color: #e65100; padding: 4px 10px; border-radius: 4px; font-size: 12px;">old-world charm</span>
-  </div>
-  
-</details>
-
-<p>Walking into the Crowne Plaza feels like stepping into a hotel in Sicily. Warm lighting and expansive atrium ceilings create the illusion that lobby guests are lounging al fresco along some charming cobblestone street.</p>
-
-<p>The intimate feeling carries over into the hotel's restaurant Terrace and the lounge bar Atrium. As you enjoy signature cocktails and small or large plate offerings you're sure to fill your belly and recharge.</p>
-
-<div class="instagram-embed-container">
-    <blockquote class="instagram-media" style="width:100%; max-width:100%;" data-instgrm-permalink="https://www.instagram.com/p/DH8l6YbOXTk/" data-instgrm-version="14"></blockquote>
-</div>
-
-<h2 ><strong>12. Residence Inn Denver Airport</strong></h2>
-
-<details style="background: #f8f9fa; border-left: 4px solid #27ae60; border-radius: 6px; padding: 15px; margin: 15px 0;">
-  
-  <summary style="display: flex; gap: 20px; align-items: center; cursor: pointer; list-style: none;">
-    <span style="color: #666; font-size: 14px; font-weight: 500;">$120-190/night</span>
-    <span style="color: #666; font-size: 14px;">
-      <a href="https://maps.google.com/?q=Residence+Inn+Denver+Airport+16481+E+40th+Ave+Aurora+CO" style="color: #666; text-decoration: none;">📍 16481 E 40th Ave</a>
-    </span>
-    <span style="color: #666; font-size: 14px;">🎉 Social mixers</span>
-    <span style="color: #27ae60; font-size: 12px; margin-left: auto;">▼</span>
-  </summary>
-  
-  <div style="margin-top: 10px; padding-top: 10px; border-top: 1px solid #e0e0e0;">
-    <p style="margin: 5px 0; font-size: 13px; color: #666;"><strong>🏠 Rooms:</strong> All spacious suites</p>
-    <p style="margin: 5px 0; font-size: 13px; color: #666;"><strong>🏀 Sport Court:</strong> Unique feature for basketball during stay</p>
-    <p style="margin: 5px 0; font-size: 13px; color: #666;"><strong>🏃 Run Local:</strong> Pre-mapped jogging routes in the area</p>
-    <p style="margin: 5px 0; font-size: 13px; color: #666;"><strong>🎉 Mixers:</strong> Mon-Wed evening socials with drinks, appetizers, food trucks</p>
-    <p style="margin: 5px 0; font-size: 13px; color: #666;"><strong>⭐ Unique:</strong> Social butterfly's paradise with networking events</p>
-  </div>
-  
-  <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px;">
-    <span style="background: #e8f5e9; color: #2e7d32; padding: 4px 10px; border-radius: 4px; font-size: 12px;">sport court</span>
-    <span style="background: #e8f5e9; color: #2e7d32; padding: 4px 10px; border-radius: 4px; font-size: 12px;">social events</span>
-    <span style="background: #e8f5e9; color: #2e7d32; padding: 4px 10px; border-radius: 4px; font-size: 12px;">running routes</span>
-    <span style="background: #e3f2fd; color: #1565c0; padding: 4px 10px; border-radius: 4px; font-size: 12px;">networking friendly</span>
-    <span style="background: #f3e5f5; color: #6a1b9a; padding: 4px 10px; border-radius: 4px; font-size: 12px;">suite only</span>
-  </div>
-  
-</details>
-
-<p>This hotel is well appointed seamlessly blending style with functionality. The intentionality of the design carries into the guest rooms all of which are spacious suites. You'll enjoy amenities such as meeting rooms complimentary breakfasts and outdoor fire pit lounge area.</p>
-
-<p>The sport court is a unique feature allowing guests to enjoy a game of hoops during their stay. If you're a runner you'll love the hotel's "Run Like a Local" program which offers pre-mapped jogging routes.</p>
-
-<div class="instagram-embed-container">
-    <blockquote class="instagram-media" style="width:100%; max-width:100%;" data-instgrm-permalink="https://www.instagram.com/p/BlHShp5jXWq/" data-instgrm-version="14"></blockquote>
-</div>
-
-<div style="background: #fff3cd; padding: 12px; margin: 15px 0; border-left: 4px solid #ffc107;">
-<p style="margin: 0;"><strong>💡 Pro Tip:</strong> Residence Inn hosts social mixers every Monday-Wednesday. Guests socialize in evenings while enjoying drinks, light appetizers and offerings from local food trucks. Great for networking.</p>
-</div>
-
-<div class="faq-section">
-<h3>Frequently Asked Questions</h3>
-<div class="faq-item">
-<h4>What are the coolest hotels in Aurora Colorado?</h4>
-<p>The coolest hotels include Gaylord Rockies Resort with its alpine theme and lazy river, Woolley's Classic Suites (suite-only property), Aloft Denver Airport with ultra-modern sci-fi design, and Crowne Plaza Denver with European Sicilian atmosphere.</p>
-</div>
-<div class="faq-item">
-<h4>Which Aurora hotels are best for families?</h4>
-<p>Hampton Inn Suites (80% family guests), Homewood Suites (free breakfast and dinner plus kitchens), TownePlace Suites (free BBQ grills), and Gaylord Rockies Resort (lazy river and pools) are top family-friendly choices.</p>
-</div>
-<div class="faq-item">
-<h4>Are there pet-friendly hotels in Aurora CO?</h4>
-<p>Aloft Denver Airport offers the best pet experience with beds, bowls, and treats for pets upon arrival. Pets are welcomed as part of the family, not just tolerated.</p>
-</div>
-<div class="faq-item">
-<h4>Which Aurora hotels have free breakfast and dinner?</h4>
-<p>Homewood Suites by Hilton offers both free hot breakfast AND light dinner daily—extraordinary value that saves significant vacation budget on meal costs.</p>
-</div>
-<div class="faq-item">
-<h4>What unusual amenities do Aurora hotels offer?</h4>
-<p>TownePlace Suites has free BBQ grills, Residence Inn has a sport court and social mixers, Springhill Suites has a tech hub with power outlets, and Crowne Plaza has a lagoon-style indoor pool.</p>
-</div>
-<div class="faq-item">
-<h4>How far are Aurora hotels from Denver Airport?</h4>
-<p>Most Aurora hotels sit 5-15 minutes from Denver International Airport (DIA) with free shuttle service. Gaylord Rockies Resort is approximately 15 minutes away.</p>
-</div>
-</div>
-
-<h2 ><strong>Practical Information: Hotels in Aurora CO</strong></h2>
-
-<p><strong>Location:</strong> Aurora sits immediately east of Denver adjacent to Denver International Airport. Most hotels offer free airport shuttles running every 20-30 minutes. Downtown Denver is 20-30 minutes west via I-70 or I-225.</p>
-
-<p><strong>Pricing:</strong> Budget hotels average $100-120/night. Mid-range properties run $120-180/night. Upscale resorts like Gaylord Rockies cost $200-400/night. Prices spike during conventions and peak ski season December-February.</p>
-
-<p><strong>Best Times:</strong> Book 2-3 months ahead for summer (June-August) and winter ski season (December-February). Shoulder seasons (April-May, September-October) offer better rates and availability. Avoid major convention dates when hotels sell out.</p>
-
-<p><strong>Transportation:</strong> Most hotels provide free airport shuttles. Rent a car if exploring Denver attractions or mountain towns. Uber and Lyft operate throughout Aurora. RTD light rail connects to downtown Denver.</p>
-
-<p><strong>Dining:</strong> Hotels with free meals (Homewood Suites breakfast and dinner) or kitchens (TownePlace Suites, Woolley's) save significant money. Aurora has diverse restaurant options along East Colfax Avenue and Havana Street.</p>
-
-<div style="background: #fff3cd; padding: 12px; margin: 15px 0; border-left: 4px solid #ffc107;">
-<p style="margin: 0;"><strong>💡 Pro Tip:</strong> Stay in Aurora instead of downtown Denver and save 30-40% on hotel costs. You're 20 minutes from downtown, 10 minutes from airport, and close to excellent Asian and Ethiopian restaurants along Havana Street.</p>
-</div>
-
-<div class="related-articles">
-<h3>Related Articles</h3>
-<ul>
-<li><a href="/aurora/things-to-do/">Things to Do in Aurora Colorado</a></li>
-<li><a href="/denver/unique-hotels/">Unique Hotels in Denver</a></li>
-<li><a href="/denver/where-to-stay/">Where to Stay in Denver</a></li>
-<li><a href="/denver/airport-to-union-station/">Denver Airport to Union Station</a></li>
-<li><a href="/denver/rideshare-vs-taxi/">Rideshare vs Taxi in Denver</a></li>
-</ul>
-</div>
+        <!-- Hero -->
+        <section class="ah-hero">
+            <div class="ah-hero-inner">
+                <span class="ah-badge">
+                    <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                    Near Denver Airport
+                </span>
+                <h1>12 Unique Hotels in Aurora CO</h1>
+                <p class="ah-hero-subtitle">Alpine resorts, sci-fi design, lagoon pools & free BBQ grills—near DIA</p>
+                <div class="ah-hero-stats">
+                    <div>
+                        <span class="ah-stat-value">$100–$400</span>
+                        <span class="ah-stat-label">Price Range</span>
+                    </div>
+                    <div>
+                        <span class="ah-stat-value">12</span>
+                        <span class="ah-stat-label">Hotels</span>
+                    </div>
+                    <div>
+                        <span class="ah-stat-value">5–15 min</span>
+                        <span class="ah-stat-label">From DIA</span>
+                    </div>
                 </div>
             </div>
         </section>
+
+        <!-- Quick Compare -->
+        <section class="ah-compare">
+            <div class="ah-compare-inner">
+                <h2 class="ah-compare-title">Quick Compare</h2>
+                <div class="ah-compare-cards">
+                    <a href="#gaylord" class="ah-compare-card">
+                        <div class="ah-compare-name">Gaylord Rockies</div>
+                        <div class="ah-compare-price">$200–400</div>
+                        <div class="ah-compare-vibe">Lazy river resort</div>
+                    </a>
+                    <a href="#woolleys" class="ah-compare-card">
+                        <div class="ah-compare-name">Woolley's</div>
+                        <div class="ah-compare-price">$150–250</div>
+                        <div class="ah-compare-vibe">Suite-only luxury</div>
+                    </a>
+                    <a href="#hyatt" class="ah-compare-card">
+                        <div class="ah-compare-name">Hyatt Regency</div>
+                        <div class="ah-compare-price">$120–220</div>
+                        <div class="ah-compare-vibe">European pool</div>
+                    </a>
+                    <a href="#doubletree" class="ah-compare-card">
+                        <div class="ah-compare-name">DoubleTree</div>
+                        <div class="ah-compare-price">$100–180</div>
+                        <div class="ah-compare-vibe">Irish fusion</div>
+                    </a>
+                    <a href="#homewood" class="ah-compare-card">
+                        <div class="ah-compare-name">Homewood</div>
+                        <div class="ah-compare-price">$110–190</div>
+                        <div class="ah-compare-vibe">Free dinner</div>
+                    </a>
+                    <a href="#hilton-garden" class="ah-compare-card">
+                        <div class="ah-compare-name">Hilton Garden</div>
+                        <div class="ah-compare-price">$100–170</div>
+                        <div class="ah-compare-vibe">Fire pit patio</div>
+                    </a>
+                    <a href="#springhill" class="ah-compare-card">
+                        <div class="ah-compare-name">Springhill</div>
+                        <div class="ah-compare-price">$110–180</div>
+                        <div class="ah-compare-vibe">Eco tech hub</div>
+                    </a>
+                    <a href="#towneplace" class="ah-compare-card">
+                        <div class="ah-compare-name">TownePlace</div>
+                        <div class="ah-compare-price">$100–160</div>
+                        <div class="ah-compare-vibe">Free BBQ grills</div>
+                    </a>
+                    <a href="#hampton" class="ah-compare-card">
+                        <div class="ah-compare-name">Hampton Inn</div>
+                        <div class="ah-compare-price">~$100</div>
+                        <div class="ah-compare-vibe">Family favorite</div>
+                    </a>
+                    <a href="#aloft" class="ah-compare-card">
+                        <div class="ah-compare-name">Aloft</div>
+                        <div class="ah-compare-price">$110–180</div>
+                        <div class="ah-compare-vibe">Sci-fi design</div>
+                    </a>
+                    <a href="#crowne" class="ah-compare-card">
+                        <div class="ah-compare-name">Crowne Plaza</div>
+                        <div class="ah-compare-price">$120–200</div>
+                        <div class="ah-compare-vibe">Sicilian lagoon</div>
+                    </a>
+                    <a href="#residence" class="ah-compare-card">
+                        <div class="ah-compare-name">Residence Inn</div>
+                        <div class="ah-compare-price">$120–190</div>
+                        <div class="ah-compare-vibe">Sport court</div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Content -->
+        <div class="ah-content">
+
+            <!-- LUXURY RESORTS -->
+            <div class="ah-section-header">
+                <h2>Luxury Resorts</h2>
+                <p>Full-service experiences with premium amenities</p>
+            </div>
+
+            <!-- Hotel 1: Gaylord Rockies -->
+            <article class="ah-hotel-card" id="gaylord">
+                <div class="ah-hotel-header">
+                    <div class="ah-hotel-top">
+                        <h3 class="ah-hotel-name">Gaylord Rockies Resort</h3>
+                        <div class="ah-hotel-price">
+                            <div class="ah-price-value">$200–400</div>
+                            <div class="ah-price-label">per night</div>
+                        </div>
+                    </div>
+                    <div class="ah-hotel-tags">
+                        <span class="ah-tag vibe">Alpine Resort</span>
+                        <span class="ah-tag location">15 min from DIA</span>
+                        <span class="ah-tag best">Best Overall</span>
+                    </div>
+                </div>
+
+                <div class="ah-actions">
+                    <a href="tel:+17203438000" class="ah-action">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                        Call
+                    </a>
+                    <a href="https://maps.google.com/?q=Gaylord+Rockies+Resort+6700+N+Gaylord+Rockies+Blvd+Aurora+CO" class="ah-action" target="_blank" rel="noopener">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                        Directions
+                    </a>
+                    <a href="https://www.marriott.com/hotels/travel/dengr-gaylord-rockies-resort-and-convention-center/" class="ah-action" target="_blank" rel="noopener">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                        Book
+                    </a>
+                </div>
+
+                <div class="ah-details">
+                    <p class="ah-description">The minute you see this expansive resort, you'll feel as though you've arrived in the Rockies. The alpine theme continues into the expansive atrium where water features, a towering fireplace and trail-like paths make guests feel as if the Rockies are suddenly indoors.</p>
+
+                    <div class="ah-highlights">
+                        <div class="ah-highlight">
+                            <span class="ah-highlight-icon">🏊</span>
+                            <div>
+                                <span class="ah-highlight-label">Pool</span>
+                                <span class="ah-highlight-text">Lazy river + outdoor complex</span>
+                            </div>
+                        </div>
+                        <div class="ah-highlight">
+                            <span class="ah-highlight-icon">💆</span>
+                            <div>
+                                <span class="ah-highlight-label">Spa</span>
+                                <span class="ah-highlight-text">Relâche full-service</span>
+                            </div>
+                        </div>
+                        <div class="ah-highlight">
+                            <span class="ah-highlight-icon">🏔️</span>
+                            <div>
+                                <span class="ah-highlight-label">Theme</span>
+                                <span class="ah-highlight-text">Indoor alpine atrium</span>
+                            </div>
+                        </div>
+                        <div class="ah-highlight">
+                            <span class="ah-highlight-icon">🚐</span>
+                            <div>
+                                <span class="ah-highlight-label">Airport</span>
+                                <span class="ah-highlight-text">Free shuttle</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <figure class="ah-image">
+                        <img src="/media/uploads/Gaylord-Rockies-Resort-.jpg" alt="Gaylord Rockies Resort alpine atrium">
+                    </figure>
+
+                    <div class="ah-tip">
+                        <div class="ah-tip-label">Why It's Special</div>
+                        <p class="ah-tip-text">Spend your days floating the lazy river or indulging at Relâche Spa & Salon. This is the most resort-like experience near Denver Airport—worth the premium price for families or special occasions.</p>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Hotel 2: Woolley's -->
+            <article class="ah-hotel-card" id="woolleys">
+                <div class="ah-hotel-header">
+                    <div class="ah-hotel-top">
+                        <h3 class="ah-hotel-name">Woolley's Classic Suites</h3>
+                        <div class="ah-hotel-price">
+                            <div class="ah-price-value">$150–250</div>
+                            <div class="ah-price-label">per night</div>
+                        </div>
+                    </div>
+                    <div class="ah-hotel-tags">
+                        <span class="ah-tag vibe">Suite-Only Luxury</span>
+                        <span class="ah-tag location">Near DIA</span>
+                        <span class="ah-tag best">Best Suites</span>
+                    </div>
+                </div>
+
+                <div class="ah-actions">
+                    <a href="tel:+13033731983" class="ah-action">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                        Call
+                    </a>
+                    <a href="https://maps.google.com/?q=Woolley's+Classic+Suites+Denver+Airport+Aurora+CO" class="ah-action" target="_blank" rel="noopener">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                        Directions
+                    </a>
+                    <a href="https://www.woolleysclassicsuites.com" class="ah-action" target="_blank" rel="noopener">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                        Book
+                    </a>
+                </div>
+
+                <div class="ah-details">
+                    <p class="ah-description">A suite-only, full-service hotel with 500+ square feet per room. Indulge in spa-like amenities of your private bath complete with expansive walk-in shower and marble tub. Stop by the bar for hand-crafted cocktails while enjoying the hotel's open-air atrium.</p>
+
+                    <div class="ah-highlights">
+                        <div class="ah-highlight">
+                            <span class="ah-highlight-icon">🏨</span>
+                            <div>
+                                <span class="ah-highlight-label">Rooms</span>
+                                <span class="ah-highlight-text">All 500+ sq ft suites</span>
+                            </div>
+                        </div>
+                        <div class="ah-highlight">
+                            <span class="ah-highlight-icon">🛁</span>
+                            <div>
+                                <span class="ah-highlight-label">Bath</span>
+                                <span class="ah-highlight-text">Walk-in shower + marble tub</span>
+                            </div>
+                        </div>
+                        <div class="ah-highlight">
+                            <span class="ah-highlight-icon">🍸</span>
+                            <div>
+                                <span class="ah-highlight-label">Bar</span>
+                                <span class="ah-highlight-text">Hand-crafted cocktails</span>
+                            </div>
+                        </div>
+                        <div class="ah-highlight">
+                            <span class="ah-highlight-icon">🌿</span>
+                            <div>
+                                <span class="ah-highlight-label">Design</span>
+                                <span class="ah-highlight-text">Open-air atrium</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="ah-instagram">
+                        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DAWJavSs4pf/" data-instgrm-version="14"></blockquote>
+                    </div>
+
+                    <div class="ah-tip gold">
+                        <div class="ah-tip-label">Suite Life</div>
+                        <p class="ah-tip-text">Every room is a suite—no cramped standard rooms here. You'll have plenty of room to spread out and relax, making this ideal for longer stays or when you need space to work.</p>
+                    </div>
+                </div>
+            </article>
+
+            <!-- BOUTIQUE/DESIGN HOTELS -->
+            <div class="ah-section-header">
+                <h2>Boutique & Design Hotels</h2>
+                <p>Unique aesthetics and memorable experiences</p>
+            </div>
+
+            <!-- Hotel 3: Hyatt Regency -->
+            <article class="ah-hotel-card" id="hyatt">
+                <div class="ah-hotel-header">
+                    <div class="ah-hotel-top">
+                        <h3 class="ah-hotel-name">Hyatt Regency Aurora</h3>
+                        <div class="ah-hotel-price">
+                            <div class="ah-price-value">$120–220</div>
+                            <div class="ah-price-label">per night</div>
+                        </div>
+                    </div>
+                    <div class="ah-hotel-tags">
+                        <span class="ah-tag vibe">Urban Boutique</span>
+                        <span class="ah-tag location">Conference Center</span>
+                        <span class="ah-tag best">Best Pool</span>
+                    </div>
+                </div>
+
+                <div class="ah-actions">
+                    <a href="tel:+17203716000" class="ah-action">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                        Call
+                    </a>
+                    <a href="https://maps.google.com/?q=Hyatt+Regency+Aurora+Denver+Conference+Center+13200+E+14th+Pl+Aurora+CO" class="ah-action" target="_blank" rel="noopener">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                        Directions
+                    </a>
+                    <a href="https://www.hyatt.com/en-US/hotel/colorado/hyatt-regency-aurora-denver-conference-center/denra" class="ah-action" target="_blank" rel="noopener">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                        Book
+                    </a>
+                </div>
+
+                <div class="ah-details">
+                    <p class="ah-description">The cool urban vibe makes you feel like staying in a modern cigar lounge with intimate gathering spaces and low mood lighting. The jewel of the hotel is the European-style outdoor pool that makes you feel like you're on a European vacation at some bougie boutique hotel.</p>
+
+                    <div class="ah-highlights">
+                        <div class="ah-highlight">
+                            <span class="ah-highlight-icon">🏊</span>
+                            <div>
+                                <span class="ah-highlight-label">Pool</span>
+                                <span class="ah-highlight-text">European-style outdoor</span>
+                            </div>
+                        </div>
+                        <div class="ah-highlight">
+                            <span class="ah-highlight-icon">🏙️</span>
+                            <div>
+                                <span class="ah-highlight-label">Vibe</span>
+                                <span class="ah-highlight-text">Modern cigar lounge</span>
+                            </div>
+                        </div>
+                        <div class="ah-highlight">
+                            <span class="ah-highlight-icon">💡</span>
+                            <div>
+                                <span class="ah-highlight-label">Design</span>
+                                <span class="ah-highlight-text">Intimate mood lighting</span>
+                            </div>
+                        </div>
+                        <div class="ah-highlight">
+                            <span class="ah-highlight-icon">✨</span>
+                            <div>
+                                <span class="ah-highlight-label">Feel</span>
+                                <span class="ah-highlight-text">Boutique hotel vibes</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="ah-instagram">
+                        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DQ4tUfjAal1/" data-instgrm-version="14"></blockquote>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Hotel 10: Aloft -->
+            <article class="ah-hotel-card" id="aloft">
+                <div class="ah-hotel-header">
+                    <div class="ah-hotel-top">
+                        <h3 class="ah-hotel-name">Aloft Denver Airport</h3>
+                        <div class="ah-hotel-price">
+                            <div class="ah-price-value">$110–180</div>
+                            <div class="ah-price-label">per night</div>
+                        </div>
+                    </div>
+                    <div class="ah-hotel-tags">
+                        <span class="ah-tag vibe">Ultra-Modern Sci-Fi</span>
+                        <span class="ah-tag location">Near DIA</span>
+                        <span class="ah-tag best">Best for Pets</span>
+                    </div>
+                </div>
+
+                <div class="ah-actions">
+                    <a href="tel:+13033710300" class="ah-action">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                        Call
+                    </a>
+                    <a href="https://maps.google.com/?q=Aloft+Denver+Airport+16470+E+40th+Circle+Aurora+CO" class="ah-action" target="_blank" rel="noopener">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                        Directions
+                    </a>
+                    <a href="https://www.marriott.com/hotels/travel/denal-aloft-denver-airport/" class="ah-action" target="_blank" rel="noopener">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                        Book
+                    </a>
+                </div>
+
+                <div class="ah-details">
+                    <p class="ah-description">So modern and aesthetically pleasing it looks like a sci-fi film set. Visually, Aloft is a hotel like none other in Aurora. Bright colors and clean lines draw you in and make you want to stay. If traveling with pets, Aloft's welcoming policy may put you over the edge.</p>
+
+                    <div class="ah-highlights">
+                        <div class="ah-highlight">
+                            <span class="ah-highlight-icon">🎨</span>
+                            <div>
+                                <span class="ah-highlight-label">Design</span>
+                                <span class="ah-highlight-text">Sci-fi modern aesthetic</span>
+                            </div>
+                        </div>
+                        <div class="ah-highlight">
+                            <span class="ah-highlight-icon">🐕</span>
+                            <div>
+                                <span class="ah-highlight-label">Pets</span>
+                                <span class="ah-highlight-text">Bed, bowl, treats included</span>
+                            </div>
+                        </div>
+                        <div class="ah-highlight">
+                            <span class="ah-highlight-icon">✨</span>
+                            <div>
+                                <span class="ah-highlight-label">Vibe</span>
+                                <span class="ah-highlight-text">Trendy jetsetter</span>
+                            </div>
+                        </div>
+                        <div class="ah-highlight">
+                            <span class="ah-highlight-icon">🎯</span>
+                            <div>
+                                <span class="ah-highlight-label">Lobby</span>
+                                <span class="ah-highlight-text">Bright colors, clean lines</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="ah-instagram">
+                        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/CnsV3PXuvlD/" data-instgrm-version="14"></blockquote>
+                    </div>
+
+                    <div class="ah-tip">
+                        <div class="ah-tip-label">Pet Paradise</div>
+                        <p class="ah-tip-text">Pets receive their own bed, bowl and special puppy treat upon arrival. Aloft makes pets part of the family, not just tolerated on leashes.</p>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Hotel 11: Crowne Plaza -->
+            <article class="ah-hotel-card" id="crowne">
+                <div class="ah-hotel-header">
+                    <div class="ah-hotel-top">
+                        <h3 class="ah-hotel-name">Crowne Plaza Denver</h3>
+                        <div class="ah-hotel-price">
+                            <div class="ah-price-value">$120–200</div>
+                            <div class="ah-price-label">per night</div>
+                        </div>
+                    </div>
+                    <div class="ah-hotel-tags">
+                        <span class="ah-tag vibe">European Sicilian</span>
+                        <span class="ah-tag location">Near DIA</span>
+                        <span class="ah-tag best">Best Ambiance</span>
+                    </div>
+                </div>
+
+                <div class="ah-actions">
+                    <a href="tel:+13033710300" class="ah-action">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                        Call
+                    </a>
+                    <a href="https://maps.google.com/?q=Crowne+Plaza+Denver+Airport+Convention+Center+15500+E+40th+Ave+Aurora+CO" class="ah-action" target="_blank" rel="noopener">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                        Directions
+                    </a>
+                    <a href="https://www.ihg.com/crowneplaza/hotels/us/en/aurora/denar/hoteldetail" class="ah-action" target="_blank" rel="noopener">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                        Book
+                    </a>
+                </div>
+
+                <div class="ah-details">
+                    <p class="ah-description">Walking in feels like stepping into a hotel in Sicily. Warm lighting and expansive atrium ceilings create the illusion that guests are lounging al fresco along a charming cobblestone street. The indoor pool with live plants creates a lagoon feel.</p>
+
+                    <div class="ah-highlights">
+                        <div class="ah-highlight">
+                            <span class="ah-highlight-icon">🇮🇹</span>
+                            <div>
+                                <span class="ah-highlight-label">Vibe</span>
+                                <span class="ah-highlight-text">Old-world Sicilian</span>
+                            </div>
+                        </div>
+                        <div class="ah-highlight">
+                            <span class="ah-highlight-icon">🏊</span>
+                            <div>
+                                <span class="ah-highlight-label">Pool</span>
+                                <span class="ah-highlight-text">Indoor lagoon style</span>
+                            </div>
+                        </div>
+                        <div class="ah-highlight">
+                            <span class="ah-highlight-icon">🍝</span>
+                            <div>
+                                <span class="ah-highlight-label">Dining</span>
+                                <span class="ah-highlight-text">Terrace + Atrium lounge</span>
+                            </div>
+                        </div>
+                        <div class="ah-highlight">
+                            <span class="ah-highlight-icon">✨</span>
+                            <div>
+                                <span class="ah-highlight-label">Feel</span>
+                                <span class="ah-highlight-text">European getaway</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="ah-instagram">
+                        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DH8l6YbOXTk/" data-instgrm-version="14"></blockquote>
+                    </div>
+                </div>
+            </article>
+
+            <!-- EXTENDED STAY -->
+            <div class="ah-section-header">
+                <h2>Extended Stay & Value</h2>
+                <p>Full kitchens, free meals, and smart amenities</p>
+            </div>
+
+            <!-- Hotel 5: Homewood -->
+            <article class="ah-hotel-card" id="homewood">
+                <div class="ah-hotel-header">
+                    <div class="ah-hotel-top">
+                        <h3 class="ah-hotel-name">Homewood Suites by Hilton</h3>
+                        <div class="ah-hotel-price">
+                            <div class="ah-price-value">$110–190</div>
+                            <div class="ah-price-label">per night</div>
+                        </div>
+                    </div>
+                    <div class="ah-hotel-tags">
+                        <span class="ah-tag vibe">Home Away From Home</span>
+                        <span class="ah-tag location">Near Aurora</span>
+                        <span class="ah-tag best">Best Free Meals</span>
+                    </div>
+                </div>
+
+                <div class="ah-actions">
+                    <a href="tel:+13033738500" class="ah-action">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                        Call
+                    </a>
+                    <a href="https://maps.google.com/?q=Homewood+Suites+by+Hilton+Aurora+CO" class="ah-action" target="_blank" rel="noopener">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                        Directions
+                    </a>
+                    <a href="https://www.hilton.com/en/homewood-suites/" class="ah-action" target="_blank" rel="noopener">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                        Book
+                    </a>
+                </div>
+
+                <div class="ah-details">
+                    <p class="ah-description">A hot breakfast AND light dinner are offered every day at no additional charge. Meal costs can quickly eat up your vacation budget—two complimentary meals is extraordinary value. Each room includes a private kitchen and 1-2 bedrooms.</p>
+
+                    <div class="ah-highlights">
+                        <div class="ah-highlight">
+                            <span class="ah-highlight-icon">🍳</span>
+                            <div>
+                                <span class="ah-highlight-label">Free Meals</span>
+                                <span class="ah-highlight-text">Breakfast + dinner daily</span>
+                            </div>
+                        </div>
+                        <div class="ah-highlight">
+                            <span class="ah-highlight-icon">🍳</span>
+                            <div>
+                                <span class="ah-highlight-label">Kitchen</span>
+                                <span class="ah-highlight-text">Full private kitchen</span>
+                            </div>
+                        </div>
+                        <div class="ah-highlight">
+                            <span class="ah-highlight-icon">🦆</span>
+                            <div>
+                                <span class="ah-highlight-label">Nature</span>
+                                <span class="ah-highlight-text">Pond walking trail</span>
+                            </div>
+                        </div>
+                        <div class="ah-highlight">
+                            <span class="ah-highlight-icon">🏠</span>
+                            <div>
+                                <span class="ah-highlight-label">Rooms</span>
+                                <span class="ah-highlight-text">1-2 bedroom suites</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="ah-instagram">
+                        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/BYHZ6fMn2kj/" data-instgrm-version="14"></blockquote>
+                    </div>
+
+                    <div class="ah-tip gold">
+                        <div class="ah-tip-label">Morning Walks</div>
+                        <p class="ah-tip-text">A nearby walking trail around a natural pond lets you see geese, turtles, ducks and rabbits. Great for morning walks before the free hot breakfast.</p>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Hotel 8: TownePlace -->
+            <article class="ah-hotel-card" id="towneplace">
+                <div class="ah-hotel-header">
+                    <div class="ah-hotel-top">
+                        <h3 class="ah-hotel-name">TownePlace Suites at Gateway Park</h3>
+                        <div class="ah-hotel-price">
+                            <div class="ah-price-value">$100–160</div>
+                            <div class="ah-price-label">per night</div>
+                        </div>
+                    </div>
+                    <div class="ah-hotel-tags">
+                        <span class="ah-tag vibe">Contemporary Suites</span>
+                        <span class="ah-tag location">Gateway Park</span>
+                        <span class="ah-tag best">Best BBQ Grills</span>
+                    </div>
+                </div>
+
+                <div class="ah-actions">
+                    <a href="tel:+13033738500" class="ah-action">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                        Call
+                    </a>
+                    <a href="https://maps.google.com/?q=TownePlace+Suites+Gateway+Park+Aurora+CO" class="ah-action" target="_blank" rel="noopener">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                        Directions
+                    </a>
+                    <a href="https://www.marriott.com/hotels/travel/dengt-towneplace-suites-denver-airport-at-gateway-park/" class="ah-action" target="_blank" rel="noopener">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                        Book
+                    </a>
+                </div>
+
+                <div class="ah-details">
+                    <p class="ah-description">Charming and well-appointed with every room boasting suite space and its own kitchen. The design is bright and clean with IKEA-style contemporary aesthetic. The star attraction is the outdoor patio area complete with fireplace and complimentary grills.</p>
+
+                    <div class="ah-highlights">
+                        <div class="ah-highlight">
+                            <span class="ah-highlight-icon">🔥</span>
+                            <div>
+                                <span class="ah-highlight-label">Patio</span>
+                                <span class="ah-highlight-text">Free BBQ grills + fireplace</span>
+                            </div>
+                        </div>
+                        <div class="ah-highlight">
+                            <span class="ah-highlight-icon">🍳</span>
+                            <div>
+                                <span class="ah-highlight-label">Kitchen</span>
+                                <span class="ah-highlight-text">Full kitchen in every suite</span>
+                            </div>
+                        </div>
+                        <div class="ah-highlight">
+                            <span class="ah-highlight-icon">🏊</span>
+                            <div>
+                                <span class="ah-highlight-label">Amenities</span>
+                                <span class="ah-highlight-text">Pool, laundry, breakfast</span>
+                            </div>
+                        </div>
+                        <div class="ah-highlight">
+                            <span class="ah-highlight-icon">🎨</span>
+                            <div>
+                                <span class="ah-highlight-label">Design</span>
+                                <span class="ah-highlight-text">Bright contemporary</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="ah-instagram">
+                        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/Cz4x7fCvltd/" data-instgrm-version="14"></blockquote>
+                    </div>
+
+                    <div class="ah-tip">
+                        <div class="ah-tip-label">Family Cookout</div>
+                        <p class="ah-tip-text">Cook dinner for your family on the free grills in fresh Colorado air. Great for families who want hotel convenience with home-cooked meals.</p>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Hotel 12: Residence Inn -->
+            <article class="ah-hotel-card" id="residence">
+                <div class="ah-hotel-header">
+                    <div class="ah-hotel-top">
+                        <h3 class="ah-hotel-name">Residence Inn Denver Airport</h3>
+                        <div class="ah-hotel-price">
+                            <div class="ah-price-value">$120–190</div>
+                            <div class="ah-price-label">per night</div>
+                        </div>
+                    </div>
+                    <div class="ah-hotel-tags">
+                        <span class="ah-tag vibe">Social & Active</span>
+                        <span class="ah-tag location">Near DIA</span>
+                        <span class="ah-tag best">Best for Networking</span>
+                    </div>
+                </div>
+
+                <div class="ah-actions">
+                    <a href="tel:+13033750100" class="ah-action">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                        Call
+                    </a>
+                    <a href="https://maps.google.com/?q=Residence+Inn+Denver+Airport+16481+E+40th+Ave+Aurora+CO" class="ah-action" target="_blank" rel="noopener">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                        Directions
+                    </a>
+                    <a href="https://www.marriott.com/hotels/travel/denri-residence-inn-denver-airport/" class="ah-action" target="_blank" rel="noopener">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                        Book
+                    </a>
+                </div>
+
+                <div class="ah-details">
+                    <p class="ah-description">Well-appointed with spacious suites, a sport court for basketball, and "Run Like a Local" pre-mapped jogging routes. What sets it apart: social mixers every Monday-Wednesday evening with drinks, appetizers, and local food trucks.</p>
+
+                    <div class="ah-highlights">
+                        <div class="ah-highlight">
+                            <span class="ah-highlight-icon">🏀</span>
+                            <div>
+                                <span class="ah-highlight-label">Unique</span>
+                                <span class="ah-highlight-text">Sport court for basketball</span>
+                            </div>
+                        </div>
+                        <div class="ah-highlight">
+                            <span class="ah-highlight-icon">🎉</span>
+                            <div>
+                                <span class="ah-highlight-label">Social</span>
+                                <span class="ah-highlight-text">Mon-Wed evening mixers</span>
+                            </div>
+                        </div>
+                        <div class="ah-highlight">
+                            <span class="ah-highlight-icon">🏃</span>
+                            <div>
+                                <span class="ah-highlight-label">Running</span>
+                                <span class="ah-highlight-text">Pre-mapped local routes</span>
+                            </div>
+                        </div>
+                        <div class="ah-highlight">
+                            <span class="ah-highlight-icon">🔥</span>
+                            <div>
+                                <span class="ah-highlight-label">Outdoor</span>
+                                <span class="ah-highlight-text">Fire pit lounge</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="ah-instagram">
+                        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/BlHShp5jXWq/" data-instgrm-version="14"></blockquote>
+                    </div>
+
+                    <div class="ah-tip blue">
+                        <div class="ah-tip-label">Networking</div>
+                        <p class="ah-tip-text">Social mixers feature drinks, light appetizers and offerings from local food trucks. Great for business travelers who want to meet people while away from home.</p>
+                    </div>
+                </div>
+            </article>
+
+            <!-- AIRPORT CONVENIENCE -->
+            <div class="ah-section-header">
+                <h2>Airport Convenience</h2>
+                <p>Award-winning properties with great amenities</p>
+            </div>
+
+            <!-- Hotel 4: DoubleTree -->
+            <article class="ah-hotel-card" id="doubletree">
+                <div class="ah-hotel-header">
+                    <div class="ah-hotel-top">
+                        <h3 class="ah-hotel-name">DoubleTree by Hilton Denver</h3>
+                        <div class="ah-hotel-price">
+                            <div class="ah-price-value">$100–180</div>
+                            <div class="ah-price-label">per night</div>
+                        </div>
+                    </div>
+                    <div class="ah-hotel-tags">
+                        <span class="ah-tag vibe">Urban Funky</span>
+                        <span class="ah-tag location">Near DIA</span>
+                        <span class="ah-tag">Top 10% TripAdvisor</span>
+                    </div>
+                </div>
+
+                <div class="ah-actions">
+                    <a href="tel:+13033710300" class="ah-action">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                        Call
+                    </a>
+                    <a href="https://maps.google.com/?q=DoubleTree+by+Hilton+Denver+Aurora+CO" class="ah-action" target="_blank" rel="noopener">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                        Directions
+                    </a>
+                    <a href="https://www.hilton.com/en/doubletree/" class="ah-action" target="_blank" rel="noopener">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                        Book
+                    </a>
+                </div>
+
+                <div class="ah-details">
+                    <p class="ah-description">Bright and airy comfort with modern atrium architecture that feels like a funky urban getaway. TripAdvisor's Travelers Choice Award winner—top 10% of properties. Jackdaw restaurant serves modern Irish-fusion cuisine with signature Irish Ale & Cheddar Potato Soup.</p>
+
+                    <div class="ah-highlights">
+                        <div class="ah-highlight">
+                            <span class="ah-highlight-icon">🏆</span>
+                            <div>
+                                <span class="ah-highlight-label">Award</span>
+                                <span class="ah-highlight-text">Top 10% TripAdvisor</span>
+                            </div>
+                        </div>
+                        <div class="ah-highlight">
+                            <span class="ah-highlight-icon">🍀</span>
+                            <div>
+                                <span class="ah-highlight-label">Restaurant</span>
+                                <span class="ah-highlight-text">Jackdaw Irish-fusion</span>
+                            </div>
+                        </div>
+                        <div class="ah-highlight">
+                            <span class="ah-highlight-icon">🏛️</span>
+                            <div>
+                                <span class="ah-highlight-label">Design</span>
+                                <span class="ah-highlight-text">Modern bright atrium</span>
+                            </div>
+                        </div>
+                        <div class="ah-highlight">
+                            <span class="ah-highlight-icon">✨</span>
+                            <div>
+                                <span class="ah-highlight-label">Vibe</span>
+                                <span class="ah-highlight-text">Urban funky getaway</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="ah-instagram">
+                        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DRezAjvFmfB/" data-instgrm-version="14"></blockquote>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Hotel 6: Hilton Garden -->
+            <article class="ah-hotel-card" id="hilton-garden">
+                <div class="ah-hotel-header">
+                    <div class="ah-hotel-top">
+                        <h3 class="ah-hotel-name">Hilton Garden Inn Denver Airport</h3>
+                        <div class="ah-hotel-price">
+                            <div class="ah-price-value">$100–170</div>
+                            <div class="ah-price-label">per night</div>
+                        </div>
+                    </div>
+                    <div class="ah-hotel-tags">
+                        <span class="ah-tag vibe">Mid-Century Modern</span>
+                        <span class="ah-tag location">Near DIA</span>
+                    </div>
+                </div>
+
+                <div class="ah-actions">
+                    <a href="tel:+13033710300" class="ah-action">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                        Call
+                    </a>
+                    <a href="https://maps.google.com/?q=Hilton+Garden+Inn+Denver+Airport+Aurora+CO" class="ah-action" target="_blank" rel="noopener">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                        Directions
+                    </a>
+                    <a href="https://www.hilton.com/en/hilton-garden-inn/" class="ah-action" target="_blank" rel="noopener">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                        Book
+                    </a>
+                </div>
+
+                <div class="ah-details">
+                    <p class="ah-description">Minimalist mid-century modern aesthetic with bright open feel throughout. The Sanctuary Lounge and Garden Grille serve great food with room service until 10pm. Outdoor patio with covered tables and fire pit for chilly Colorado evenings.</p>
+
+                    <div class="ah-highlights">
+                        <div class="ah-highlight">
+                            <span class="ah-highlight-icon">🔥</span>
+                            <div>
+                                <span class="ah-highlight-label">Patio</span>
+                                <span class="ah-highlight-text">Covered + fire pit</span>
+                            </div>
+                        </div>
+                        <div class="ah-highlight">
+                            <span class="ah-highlight-icon">🍽️</span>
+                            <div>
+                                <span class="ah-highlight-label">Room Service</span>
+                                <span class="ah-highlight-text">Until 10pm</span>
+                            </div>
+                        </div>
+                        <div class="ah-highlight">
+                            <span class="ah-highlight-icon">🏊</span>
+                            <div>
+                                <span class="ah-highlight-label">Pool</span>
+                                <span class="ah-highlight-text">Indoor + hot tub</span>
+                            </div>
+                        </div>
+                        <div class="ah-highlight">
+                            <span class="ah-highlight-icon">🎨</span>
+                            <div>
+                                <span class="ah-highlight-label">Design</span>
+                                <span class="ah-highlight-text">Mid-century minimalist</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="ah-instagram">
+                        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/B6Qa5tej6RT/" data-instgrm-version="14"></blockquote>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Hotel 7: Springhill -->
+            <article class="ah-hotel-card" id="springhill">
+                <div class="ah-hotel-header">
+                    <div class="ah-hotel-top">
+                        <h3 class="ah-hotel-name">Springhill Suites Denver</h3>
+                        <div class="ah-hotel-price">
+                            <div class="ah-price-value">$110–180</div>
+                            <div class="ah-price-label">per night</div>
+                        </div>
+                    </div>
+                    <div class="ah-hotel-tags">
+                        <span class="ah-tag vibe">Tech Hub</span>
+                        <span class="ah-tag location">Near DIA</span>
+                        <span class="ah-tag">AAA Triple Diamond</span>
+                        <span class="ah-tag best">Best for Business</span>
+                    </div>
+                </div>
+
+                <div class="ah-actions">
+                    <a href="tel:+13033710300" class="ah-action">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                        Call
+                    </a>
+                    <a href="https://maps.google.com/?q=Springhill+Suites+Denver+Airport+Aurora+CO" class="ah-action" target="_blank" rel="noopener">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                        Directions
+                    </a>
+                    <a href="https://www.marriott.com/hotels/travel/densh-springhill-suites-denver-airport/" class="ah-action" target="_blank" rel="noopener">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                        Book
+                    </a>
+                </div>
+
+                <div class="ah-details">
+                    <p class="ah-description">Multiple awards including TripAdvisor's Green Leader for eco-friendly practices, Certificate of Excellence, and AAA Triple Diamond. 90% of guests recommend to others. Tech-centric meeting hub in lobby with power and USB outlets everywhere.</p>
+
+                    <div class="ah-highlights">
+                        <div class="ah-highlight">
+                            <span class="ah-highlight-icon">🏆</span>
+                            <div>
+                                <span class="ah-highlight-label">Awards</span>
+                                <span class="ah-highlight-text">Green Leader + AAA</span>
+                            </div>
+                        </div>
+                        <div class="ah-highlight">
+                            <span class="ah-highlight-icon">💻</span>
+                            <div>
+                                <span class="ah-highlight-label">Tech Hub</span>
+                                <span class="ah-highlight-text">Power/USB outlets</span>
+                            </div>
+                        </div>
+                        <div class="ah-highlight">
+                            <span class="ah-highlight-icon">♻️</span>
+                            <div>
+                                <span class="ah-highlight-label">Eco</span>
+                                <span class="ah-highlight-text">Eco-friendly practices</span>
+                            </div>
+                        </div>
+                        <div class="ah-highlight">
+                            <span class="ah-highlight-icon">⭐</span>
+                            <div>
+                                <span class="ah-highlight-label">Rating</span>
+                                <span class="ah-highlight-text">90% recommend</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="ah-instagram">
+                        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/a7Sw-LAEid/" data-instgrm-version="14"></blockquote>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Hotel 9: Hampton -->
+            <article class="ah-hotel-card" id="hampton">
+                <div class="ah-hotel-header">
+                    <div class="ah-hotel-top">
+                        <h3 class="ah-hotel-name">Hampton Inn Suites Denver Airport</h3>
+                        <div class="ah-hotel-price">
+                            <div class="ah-price-value">~$100</div>
+                            <div class="ah-price-label">per night</div>
+                        </div>
+                    </div>
+                    <div class="ah-hotel-tags">
+                        <span class="ah-tag vibe">Family Favorite</span>
+                        <span class="ah-tag location">Near DIA</span>
+                        <span class="ah-tag best">Best for Families</span>
+                    </div>
+                </div>
+
+                <div class="ah-actions">
+                    <a href="tel:+13033710300" class="ah-action">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                        Call
+                    </a>
+                    <a href="https://maps.google.com/?q=Hampton+Inn+Suites+Denver+Airport+Aurora+CO" class="ah-action" target="_blank" rel="noopener">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                        Directions
+                    </a>
+                    <a href="https://www.hilton.com/en/hampton/" class="ah-action" target="_blank" rel="noopener">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                        Book
+                    </a>
+                </div>
+
+                <div class="ah-details">
+                    <p class="ah-description">80% of reviewers are families with excellent TrustYou scores. Great service at an economical price—rooms average $100/night. Indoor pool, hot tub, fitness center, and dry cleaning services. Front desk books local event tickets and tours.</p>
+
+                    <div class="ah-highlights">
+                        <div class="ah-highlight">
+                            <span class="ah-highlight-icon">👨‍👩‍👧‍👦</span>
+                            <div>
+                                <span class="ah-highlight-label">Reviews</span>
+                                <span class="ah-highlight-text">80% are families</span>
+                            </div>
+                        </div>
+                        <div class="ah-highlight">
+                            <span class="ah-highlight-icon">💰</span>
+                            <div>
+                                <span class="ah-highlight-label">Price</span>
+                                <span class="ah-highlight-text">~$100/night avg</span>
+                            </div>
+                        </div>
+                        <div class="ah-highlight">
+                            <span class="ah-highlight-icon">🏊</span>
+                            <div>
+                                <span class="ah-highlight-label">Amenities</span>
+                                <span class="ah-highlight-text">Pool, hot tub, fitness</span>
+                            </div>
+                        </div>
+                        <div class="ah-highlight">
+                            <span class="ah-highlight-icon">🎟️</span>
+                            <div>
+                                <span class="ah-highlight-label">Service</span>
+                                <span class="ah-highlight-text">Books tours & tickets</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="ah-instagram">
+                        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/BZL3-L3AXYd/" data-instgrm-version="14"></blockquote>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Comparison Table -->
+            <section class="ah-table-section" id="comparison">
+                <h2>At a Glance</h2>
+                <table class="ah-table">
+                    <thead>
+                        <tr>
+                            <th>Hotel</th>
+                            <th>Vibe</th>
+                            <th>Best For</th>
+                            <th>Price</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td><span class="ah-table-name">Gaylord Rockies</span></td><td>Alpine resort</td><td>Families, luxury</td><td>$200–400</td></tr>
+                        <tr><td><span class="ah-table-name">Woolley's</span></td><td>Suite luxury</td><td>Space, marble tubs</td><td>$150–250</td></tr>
+                        <tr><td><span class="ah-table-name">Hyatt Regency</span></td><td>Urban boutique</td><td>European pool</td><td>$120–220</td></tr>
+                        <tr><td><span class="ah-table-name">Aloft</span></td><td>Sci-fi modern</td><td>Pets, design</td><td>$110–180</td></tr>
+                        <tr><td><span class="ah-table-name">Crowne Plaza</span></td><td>Sicilian charm</td><td>Ambiance</td><td>$120–200</td></tr>
+                        <tr><td><span class="ah-table-name">Homewood</span></td><td>Home comfort</td><td>Free meals</td><td>$110–190</td></tr>
+                        <tr><td><span class="ah-table-name">TownePlace</span></td><td>Contemporary</td><td>BBQ grills</td><td>$100–160</td></tr>
+                        <tr><td><span class="ah-table-name">Residence Inn</span></td><td>Social & active</td><td>Networking</td><td>$120–190</td></tr>
+                        <tr><td><span class="ah-table-name">DoubleTree</span></td><td>Urban funky</td><td>Irish fusion</td><td>$100–180</td></tr>
+                        <tr><td><span class="ah-table-name">Hilton Garden</span></td><td>Mid-century</td><td>Fire pit patio</td><td>$100–170</td></tr>
+                        <tr><td><span class="ah-table-name">Springhill</span></td><td>Tech hub</td><td>Business</td><td>$110–180</td></tr>
+                        <tr><td><span class="ah-table-name">Hampton Inn</span></td><td>Family favorite</td><td>Budget families</td><td>~$100</td></tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- FAQ -->
+            <section class="ah-faq">
+                <h2>Frequently Asked Questions</h2>
+                <div class="ah-faq-item">
+                    <h3 class="ah-faq-q">Which Aurora hotel has the best pool?</h3>
+                    <p class="ah-faq-a">Gaylord Rockies has an extensive water complex with lazy river. For a European-style outdoor pool experience, Hyatt Regency is the top pick. Crowne Plaza offers a unique indoor lagoon-style pool with live plants.</p>
+                </div>
+                <div class="ah-faq-item">
+                    <h3 class="ah-faq-q">Which hotels offer free airport shuttles?</h3>
+                    <p class="ah-faq-a">Most hotels near DIA offer complimentary airport shuttles. Gaylord Rockies, Aloft, Hampton Inn, and the Marriott properties all include free shuttle service to Denver International Airport.</p>
+                </div>
+                <div class="ah-faq-item">
+                    <h3 class="ah-faq-q">What's the best hotel for families near Aurora?</h3>
+                    <p class="ah-faq-a">Gaylord Rockies is ideal for families with its lazy river and resort amenities. For budget-conscious families, Hampton Inn has excellent TrustYou scores with 80% family reviewers, or Homewood Suites with free breakfast AND dinner daily.</p>
+                </div>
+                <div class="ah-faq-item">
+                    <h3 class="ah-faq-q">Which hotel is most pet-friendly?</h3>
+                    <p class="ah-faq-a">Aloft Denver Airport goes above and beyond for pets—they receive their own bed, bowl, and special treats upon arrival. The modern design and welcoming policy make it the top choice for traveling with furry friends.</p>
+                </div>
+                <div class="ah-faq-item">
+                    <h3 class="ah-faq-q">Best hotel for business travelers?</h3>
+                    <p class="ah-faq-a">Springhill Suites has a tech-centric meeting hub with power and USB outlets throughout. For networking, Residence Inn hosts social mixers Monday-Wednesday evenings with drinks, appetizers, and local food trucks.</p>
+                </div>
+            </section>
+
+            <!-- Related Articles -->
+            <section class="ah-related">
+                <h2>Related Aurora Guides</h2>
+                <ul>
+                    <li><a href="/denver/unique-hotels/">Unique Hotels in Denver</a></li>
+                    <li><a href="/denver/romantic-fireplace-hotels/">Romantic Fireplace Hotels in Denver</a></li>
+                    <li><a href="/denver/">Things to Do in Denver</a></li>
+                </ul>
+            </section>
+
+        </div>
+
+        <!-- Sticky Footer -->
+        <div class="ah-sticky-footer">
+            <div class="ah-sticky-inner">
+                <a href="#comparison" class="ah-sticky-btn secondary">Compare All</a>
+                <a href="#gaylord" class="ah-sticky-btn primary">
+                    <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    Top Pick: Gaylord
+                </a>
+            </div>
+        </div>
     </main>
 
     <footer class="site-footer" role="contentinfo">
-        <div class="footer-container">
-            <div class="footer-content">
-                <div class="footer-section">
-                    <h3>Denver Sam</h3>
-                    <p>Your local guide to Colorado. Helping travelers discover the best of the Centennial State.</p>
-                </div>
-
-                <div class="footer-section">
-                    <h3>Popular Cities</h3>
-                    <ul role="list">
-                        <li><a href="/denver">Denver</a></li>
-                        <li><a href="/estes-park">Estes Park</a></li>
-                        <li><a href="/boulder">Boulder</a></li>
-                        <li><a href="/colorado-springs">Colorado Springs</a></li>
-                        <li><a href="/vail">Vail</a></li>
-                    </ul>
-                </div>
-
-            </div>
-
-            <div class="footer-bottom">
-                <p><a href="/terms-of-service" style="color: inherit; text-decoration: underline;">Terms of Service</a> | <a href="/privacy-policy" style="color: inherit; text-decoration: underline;">Privacy Policy</a></p>
-                <p>&copy; 2026 Denver Sam.</p>
-            </div>
+        <div class="footer-content">
+            <p>&copy; 2026 Denver Sam. All rights reserved.</p>
+            <nav class="footer-nav" aria-label="Footer navigation">
+                <a href="/">Home</a>
+                <a href="/about">About</a>
+                <a href="/contact">Contact</a>
+            </nav>
         </div>
     </footer>
 
-    <script async src="//www.instagram.com/embed.js"></script>
     <script src="/script.js"></script>
+    <script async src="//www.instagram.com/embed.js"></script>
 </body>
 </html>
