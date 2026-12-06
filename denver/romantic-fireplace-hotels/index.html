@@ -3,14 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="description" content="Looking for a Denver hotel with an actual fireplace in the room? Not the fake electric kind that hums and glows orange—a real fireplace where you can watch actu...">
+    <meta name="description" content="5 Denver hotels with real in-room fireplaces (not electric fakes). Wood-burning at Brown Palace, gas at Oxford, Jacquard, Crawford & ART. Prices, tips & booking advice.">
     <link rel="canonical" href="https://denversam.com/denver/romantic-fireplace-hotels/">
     <link rel="icon" type="image/svg+xml" href="/favicon.svg">
     <link rel="icon" type="image/x-icon" href="/favicon.ico">
-    <title>5 Romantic Denver Hotels with Fireplaces You Won&#x27;t Want to Miss | Denver Sam</title>
+    <title>Denver Hotels with In-Room Fireplaces (2026) | Denver Sam</title>
 
-    <!-- Google Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-LLL4VPHMHH"></script>
     <script>
         window.dataLayer = window.dataLayer || [];
@@ -23,16 +21,484 @@
     <link rel="stylesheet" href="/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://www.instagram.com">
+    <link rel="dns-prefetch" href="https://www.instagram.com">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        /* Fireplace Hotels Page Styles */
+        .fh-hero {
+            background: linear-gradient(135deg, #1e3a5f 0%, #0f172a 100%);
+            color: white;
+            padding: 40px 20px 32px;
+        }
+        .fh-hero-inner {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .fh-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: rgba(234, 88, 12, 0.2);
+            border: 1px solid rgba(234, 88, 12, 0.4);
+            color: #fdba74;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+        .fh-hero h1 {
+            font-size: 1.75rem;
+            font-weight: 700;
+            line-height: 1.3;
+            margin: 0 0 8px 0;
+        }
+        .fh-hero-subtitle {
+            font-size: 0.95rem;
+            opacity: 0.85;
+            margin: 0;
+        }
+        .fh-hero-stats {
+            display: flex;
+            gap: 24px;
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255,255,255,0.15);
+        }
+        .fh-stat-value {
+            font-size: 1.25rem;
+            font-weight: 700;
+            display: block;
+        }
+        .fh-stat-label {
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            opacity: 0.7;
+        }
+
+        /* Quick Compare Strip */
+        .fh-compare {
+            background: white;
+            border-bottom: 1px solid #e5e7eb;
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+        }
+        .fh-compare-inner {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 16px 20px;
+        }
+        .fh-compare-title {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: #6b7280;
+            margin: 0 0 12px 0;
+            font-weight: 600;
+        }
+        .fh-compare-cards {
+            display: flex;
+            gap: 12px;
+            overflow-x: auto;
+            padding-bottom: 8px;
+            scroll-snap-type: x mandatory;
+        }
+        .fh-compare-card {
+            flex: 0 0 155px;
+            scroll-snap-align: start;
+            background: #f9fafb;
+            border-radius: 12px;
+            padding: 12px;
+            text-decoration: none;
+            color: inherit;
+            border: 2px solid transparent;
+            transition: all 0.2s;
+        }
+        .fh-compare-card:hover {
+            border-color: #0369a1;
+            background: #f0f9ff;
+        }
+        .fh-compare-name {
+            font-weight: 600;
+            font-size: 0.85rem;
+            margin-bottom: 4px;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        .fh-compare-price {
+            font-size: 0.8rem;
+            color: #059669;
+            font-weight: 600;
+        }
+        .fh-compare-meta {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-top: 8px;
+            font-size: 0.7rem;
+            color: #6b7280;
+        }
+        .fh-fire-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 3px;
+            background: #fff7ed;
+            color: #ea580c;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-size: 0.65rem;
+            font-weight: 600;
+        }
+
+        /* Hotel Cards */
+        .fh-content {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .fh-hotel-card {
+            background: white;
+            border-radius: 16px;
+            margin-bottom: 20px;
+            overflow: hidden;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+        }
+        .fh-hotel-header {
+            padding: 16px;
+            border-bottom: 1px solid #e5e7eb;
+        }
+        .fh-hotel-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 10px;
+        }
+        .fh-hotel-name {
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: #1f2937;
+            margin: 0;
+        }
+        .fh-hotel-price {
+            text-align: right;
+        }
+        .fh-price-value {
+            font-size: 1rem;
+            font-weight: 700;
+            color: #059669;
+        }
+        .fh-price-label {
+            font-size: 0.65rem;
+            color: #6b7280;
+        }
+        .fh-hotel-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+        .fh-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            font-size: 0.7rem;
+            padding: 4px 8px;
+            border-radius: 6px;
+            background: #f3f4f6;
+            color: #6b7280;
+        }
+        .fh-tag.fire {
+            background: #fff7ed;
+            color: #ea580c;
+            font-weight: 600;
+        }
+        .fh-tag.location {
+            background: #f0fdf4;
+            color: #166534;
+        }
+
+        /* Quick Actions */
+        .fh-actions {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1px;
+            background: #e5e7eb;
+        }
+        .fh-action {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 12px 8px;
+            background: white;
+            text-decoration: none;
+            color: #0369a1;
+            font-size: 0.75rem;
+            font-weight: 500;
+            gap: 4px;
+            transition: background 0.2s;
+        }
+        .fh-action:hover {
+            background: #f0f9ff;
+        }
+        .fh-action svg {
+            width: 20px;
+            height: 20px;
+        }
+
+        /* Hotel Details */
+        .fh-details {
+            padding: 20px;
+            border-top: 1px solid #e5e7eb;
+        }
+        .fh-description {
+            font-size: 0.95rem;
+            color: #374151;
+            margin: 0 0 20px 0;
+            line-height: 1.7;
+        }
+        .fh-highlights {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+        .fh-highlight {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            font-size: 0.8rem;
+            padding: 10px;
+            background: #f9fafb;
+            border-radius: 8px;
+        }
+        .fh-highlight-icon {
+            font-size: 1.1rem;
+            line-height: 1;
+        }
+        .fh-highlight-label {
+            display: block;
+            font-size: 0.65rem;
+            color: #6b7280;
+            text-transform: uppercase;
+            letter-spacing: 0.3px;
+            font-weight: 600;
+        }
+        .fh-highlight-text {
+            color: #1f2937;
+        }
+
+        /* Pro Tip */
+        .fh-tip {
+            background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+            border-radius: 10px;
+            padding: 14px;
+            margin: 20px 0;
+        }
+        .fh-tip-label {
+            font-size: 0.65rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: #92400e;
+            margin-bottom: 4px;
+        }
+        .fh-tip-text {
+            font-size: 0.85rem;
+            color: #78350f;
+            margin: 0;
+        }
+        .fh-tip.blue {
+            background: linear-gradient(135deg, #dbeafe 0%, #bfdbfe 100%);
+        }
+        .fh-tip.blue .fh-tip-label { color: #1e40af; }
+        .fh-tip.blue .fh-tip-text { color: #1e3a8a; }
+
+        /* Instagram Container */
+        .fh-instagram {
+            margin: 20px 0;
+            border-radius: 12px;
+            overflow: hidden;
+        }
+        .fh-instagram .instagram-media {
+            margin: 0 !important;
+            width: 100% !important;
+            max-width: 100% !important;
+        }
+
+        /* Comparison Table Section */
+        .fh-table-section {
+            background: white;
+            border-radius: 16px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+        .fh-table-section h2 {
+            font-size: 1.1rem;
+            margin: 0 0 16px 0;
+        }
+        .fh-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.8rem;
+        }
+        .fh-table th {
+            text-align: left;
+            padding: 10px 8px;
+            background: #f9fafb;
+            font-weight: 600;
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 0.3px;
+            color: #6b7280;
+        }
+        .fh-table td {
+            padding: 12px 8px;
+            border-bottom: 1px solid #e5e7eb;
+            vertical-align: top;
+        }
+        .fh-table tr:last-child td {
+            border-bottom: none;
+        }
+        .fh-table-name {
+            font-weight: 600;
+            color: #0369a1;
+        }
+
+        /* FAQ Section */
+        .fh-faq {
+            background: white;
+            border-radius: 16px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+        .fh-faq h2 {
+            font-size: 1.1rem;
+            margin: 0 0 16px 0;
+        }
+        .fh-faq-item {
+            border-bottom: 1px solid #e5e7eb;
+            padding: 14px 0;
+        }
+        .fh-faq-item:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+        .fh-faq-item:first-of-type {
+            padding-top: 0;
+        }
+        .fh-faq-q {
+            font-weight: 600;
+            font-size: 0.9rem;
+            margin: 0 0 6px 0;
+            color: #1f2937;
+        }
+        .fh-faq-a {
+            font-size: 0.85rem;
+            color: #6b7280;
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        /* Related Articles */
+        .fh-related {
+            background: white;
+            border-radius: 16px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+        .fh-related h2 {
+            font-size: 1.1rem;
+            margin: 0 0 12px 0;
+        }
+        .fh-related ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        .fh-related li {
+            padding: 8px 0;
+            border-bottom: 1px solid #f3f4f6;
+        }
+        .fh-related li:last-child {
+            border-bottom: none;
+        }
+        .fh-related a {
+            color: #0369a1;
+            text-decoration: none;
+            font-size: 0.9rem;
+        }
+        .fh-related a:hover {
+            text-decoration: underline;
+        }
+
+        /* Sticky Footer */
+        .fh-sticky-footer {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: white;
+            border-top: 1px solid #e5e7eb;
+            padding: 12px 16px;
+            z-index: 100;
+            box-shadow: 0 -4px 12px rgba(0,0,0,0.08);
+        }
+        .fh-sticky-inner {
+            max-width: 800px;
+            margin: 0 auto;
+            display: flex;
+            gap: 12px;
+        }
+        .fh-sticky-btn {
+            flex: 1;
+            padding: 14px 16px;
+            border-radius: 10px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            text-align: center;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            transition: transform 0.1s;
+        }
+        .fh-sticky-btn:active {
+            transform: scale(0.98);
+        }
+        .fh-sticky-btn.primary {
+            background: #0369a1;
+            color: white;
+        }
+        .fh-sticky-btn.secondary {
+            background: #f3f4f6;
+            color: #1f2937;
+            border: 1px solid #e5e7eb;
+        }
+
+        /* Responsive */
+        @media (min-width: 640px) {
+            .fh-hero h1 { font-size: 2.25rem; }
+            .fh-highlights { grid-template-columns: repeat(4, 1fr); }
+            .fh-compare-card { flex: 0 0 170px; }
+        }
+
+        /* Add padding for sticky footer */
+        body {
+            padding-bottom: 80px;
+        }
+    </style>
 </head>
 <body>
     <a class="skip-link visually-hidden" href="#main-content">Skip to main content</a>
 
     <header class="site-header" role="banner">
         <div class="header-container">
-            <a href="/" class="site-logo" aria-label="Denver Sam - Home">
-                DENVER SAM
-            </a>
+            <a href="/" class="site-logo" aria-label="Denver Sam - Home">DENVER SAM</a>
             <nav class="main-nav" aria-label="Main navigation">
                 <ul>
                     <li><a href="/denver">Denver</a></li>
@@ -41,242 +507,619 @@
                     <li><a href="/cities">All Cities</a></li>
                 </ul>
             </nav>
-            <button class="mobile-menu-toggle" aria-label="Open mobile menu" aria-expanded="false" aria-controls="mobile-menu">
-                <span aria-hidden="true">☰</span>
-            </button>
+            <button class="mobile-menu-toggle" aria-label="Open mobile menu" aria-expanded="false" aria-controls="mobile-menu"><span aria-hidden="true">☰</span></button>
         </div>
-
         <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation" aria-hidden="true">
-            <button class="mobile-menu-close" aria-label="Close mobile menu">
-                <span aria-hidden="true">×</span>
-            </button>
+            <button class="mobile-menu-close" aria-label="Close mobile menu"><span aria-hidden="true">×</span></button>
             <div class="mobile-menu-content">
-                <nav>
-                    <ul role="list">
-                        <li><a href="/">Home</a></li>
-                        <li><a href="/denver">Denver</a></li>
-                        <li><a href="/estes-park">Estes Park</a></li>
-                        <li><a href="/boulder">Boulder</a></li>
-                        <li><a href="/colorado-springs">Colorado Springs</a></li>
-                        <li><a href="/vail">Vail</a></li>
-                    </ul>
-                </nav>
+                <nav><ul role="list">
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/denver">Denver</a></li>
+                    <li><a href="/estes-park">Estes Park</a></li>
+                    <li><a href="/boulder">Boulder</a></li>
+                    <li><a href="/colorado-springs">Colorado Springs</a></li>
+                    <li><a href="/vail">Vail</a></li>
+                </ul></nav>
             </div>
         </nav>
     </header>
 
     <main class="site-main" id="main-content" role="main">
-        <!-- Hero Section -->
-        <section class="hero-section" style="padding: 60px 20px;">
-            <div class="hero-container">
-                <h1 class="hero-title">5 Romantic Denver Hotels with Fireplaces You Won&#x27;t Want to Miss</h1>
-            </div>
-        </section>
-
-        <!-- Content Section -->
-        <section class="content-section">
-            <div class="article-content">
-                <div class="article-text">
-<div class="quick-answer">
-<p><strong>Looking for a Denver hotel with an actual fireplace?</strong> These five hotels deliver real flames and romantic vibes: Brown Palace ($300-600+) for special occasions, Oxford Hotel ($200-400+) near Union Station, The Jacquard ($250-500+) for modern luxury, Crawford Hotel ($250-450+) for a unique train station experience, and ART Hotel ($180-350+) in the arts district.</p>
-</div>
-
-<h2 id="brown-palace">The Brown Palace Hotel and Spa</h2>
-
-<p style="font-size: 0.9rem; color: #6b7280;"><a href="https://maps.google.com/?q=321+17th+St,+Denver,+CO+80202" target="_blank" rel="noopener">321 17th St, Denver</a> · <a href="tel:+13032973111">(303) 297-3111</a></p>
-
-<p>The Brown Palace has been Denver's fancy hotel since 1892. It's where presidents stay, where locals take out-of-town guests for fancy drinks, and where you go for old-school luxury. The fireplace suites are actual suites with sitting areas, historic details, and that feeling of being somewhere important.</p>
-
-<p>The building features an eight-story atrium with stained glass ceiling. The fireplaces are wood-burning (real flames, requires management). Book 2-3 weeks ahead for weekends—premium luxury at premium prices, worth it for special occasions.</p>
-
-<div class="instagram-embed-container">
-    <blockquote class="instagram-media" style="width:100%; max-width:100%;" data-instgrm-permalink="https://www.instagram.com/p/DCcrCrCuWqd/" data-instgrm-version="14"></blockquote>
-</div>
-
-<ul>
-<li>Best for: Special occasions, anniversary trips, impressing someone</li>
-<li>Skip if: You're on a budget or prefer modern over historic</li>
-<li>Booking tip: Fireplace suites are limited—book at least 2-3 weeks ahead for weekends</li>
-<li>Parking reality: $55/night valet is your only option, factor this into your budget</li>
-<li>Restaurant: Ellyngton's for breakfast/brunch, Ship Tavern for drinks</li>
-</ul>
-
-<div class="ds-highlight-box">
-<p><strong>Real Talk:</strong> The Brown Palace is expensive and they know it. Service is excellent but you're paying premium prices for everything—parking, room service, drinks. It's worth it for special occasions but probably overkill for a casual weekend.</p>
-</div>
-<style>
-.ds-highlight-box { padding: 12px 16px; border-radius: 6px; border: 1px solid #e0e0e0; font-size: 0.95rem; background: #fff3cd; margin: 20px 0; }
-</style>
-
-<h2 id="oxford-hotel">The Oxford Hotel</h2>
-
-<p style="font-size: 0.9rem; color: #6b7280;"><a href="https://maps.google.com/?q=1600+17th+St,+Denver,+CO+80202" target="_blank" rel="noopener">1600 17th St, Denver</a> · <a href="tel:+13036285400">(303) 628-5400</a></p>
-
-<p>The Oxford is right across from Union Station—built in 1891 with historic boutique hotel vibes but more intimate than the Brown Palace. The fireplace rooms are cozier with gas fireplaces—easy on/off, no wood management.</p>
-
-<p>Union Station location means walking to restaurants, bars, and light rail to the airport. The Cruise Room bar is an Art Deco landmark. Slightly lower prices than Brown Palace while keeping historic character.</p>
-
-<div class="instagram-embed-container">
-    <blockquote class="instagram-media" style="width:100%; max-width:100%;" data-instgrm-permalink="https://www.instagram.com/p/CeJ3Oc3s11L/" data-instgrm-version="14"></blockquote>
-</div>
-
-<ul>
-<li>Best for: Couples who want downtown access, historic charm without pretension</li>
-<li>Skip if: You need lots of room space or prefer ultra-modern hotels</li>
-<li>Booking tip: Ask for upper floors for less street noise from Union Station</li>
-<li>Parking hack: Union Station parking garage is $25/day—cheaper than valet</li>
-<li>Restaurant: Cruise Room for pre-dinner drinks, then walk to nearby restaurants</li>
-</ul>
-
-<div class="ds-highlight-box">
-<p><strong>Location Advantage:</strong> Being next to Union Station means easy light rail access to/from the airport. Skip rental car costs entirely if you're just doing a city weekend. Walk or Uber everywhere else.</p>
-</div>
-<style>
-.ds-highlight-box { padding: 12px 16px; border-radius: 6px; border: 1px solid #e0e0e0; font-size: 0.95rem; background: #f0f9ff; margin: 20px 0; }
-</style>
-
-<h2 id="jacquard">The Jacquard, Autograph Collection</h2>
-
-<p style="font-size: 0.9rem; color: #6b7280;"><a href="https://maps.google.com/?q=1590+Wynkoop+St,+Denver,+CO+80202" target="_blank" rel="noopener">1590 Wynkoop St, Denver</a> · <a href="tel:+17203408888">(720) 340-8888</a></p>
-
-<p>The Jacquard opened in 2018—modern design, larger rooms, better amenities than historic hotels. The fireplace suites have gas fireplaces with floor-to-ceiling windows and mountain views on south/west facing rooms.</p>
-
-<p>Location is LoDo near Union Station. Walking distance to Coors Field and downtown restaurants. The rooftop bar (Departure) has great cocktails and views. Marriott Bonvoy points accepted.</p>
-
-<div class="instagram-embed-container">
-    <blockquote class="instagram-media" style="width:100%; max-width:100%;" data-instgrm-permalink="https://www.instagram.com/p/C_5yl1NJu0U/" data-instgrm-version="14"></blockquote>
-</div>
-
-<ul>
-<li>Best for: People who want modern luxury, rooftop access, larger rooms</li>
-<li>Skip if: You prefer historic character or small boutique hotels</li>
-<li>Booking tip: Request mountain-view rooms when booking (south/west facing)</li>
-<li>Parking: Self-park is available and saves $10/night vs valet</li>
-<li>Restaurant: Departure rooftop for drinks/dinner, tons of options within walking distance</li>
-</ul>
-
-<div class="ds-highlight-box">
-<p><strong>Marriott Bonvoy:</strong> This is part of Marriott's Autograph Collection. If you have status or points, this is the fireplace hotel where they'll actually matter. The others are independent or different chains.</p>
-</div>
-<style>
-.ds-highlight-box { padding: 12px 16px; border-radius: 6px; border: 1px solid #e0e0e0; font-size: 0.95rem; background: #f0f9ff; margin: 20px 0; }
-</style>
-
-<h2 id="crawford-hotel">The Crawford Hotel</h2>
-
-<p style="font-size: 0.9rem; color: #6b7280;"><a href="https://maps.google.com/?q=1701+Wynkoop+St,+Denver,+CO+80202" target="_blank" rel="noopener">1701 Wynkoop St, Denver</a> · <a href="tel:+17204603700">(720) 460-3700</a></p>
-
-<p>The Crawford is literally inside Union Station—hotel rooms built into the historic train station building. Each room is uniquely designed. Some have train platform views, others overlook the main hall.</p>
-
-<p>Fireplace rooms vary significantly—ask specific questions about room layout when booking. Walk downstairs for restaurants, shops, and light rail to the airport. You'll hear train announcements occasionally.</p>
-
-<div class="instagram-embed-container">
-    <blockquote class="instagram-media" style="width:100%; max-width:100%;" data-instgrm-permalink="https://www.instagram.com/p/DNEEoAiSoo4/" data-instgrm-version="14"></blockquote>
-</div>
-
-<ul>
-<li>Best for: Unique experiences, car-free weekends, train/architecture enthusiasts</li>
-<li>Skip if: You want a traditional hotel feel or absolute quiet</li>
-<li>Booking tip: Request specific room details when booking—they vary significantly</li>
-<li>Parking: Use Union Station garage ($25/day) instead of hotel valet</li>
-<li>Restaurant: Walk downstairs to Union Station restaurants, all are solid options</li>
-</ul>
-
-<div class="ds-highlight-box">
-<p><strong>Noise Factor:</strong> Some rooms are quieter than others. If you're a light sleeper, specifically request a room away from the main hall and train platforms. The hotel knows which rooms are quieter.</p>
-</div>
-<style>
-.ds-highlight-box { padding: 12px 16px; border-radius: 6px; border: 1px solid #e0e0e0; font-size: 0.95rem; background: #fff3cd; margin: 20px 0; }
-</style>
-
-<h2 id="art-hotel">The ART Hotel</h2>
-
-<p style="font-size: 0.9rem; color: #6b7280;"><a href="https://maps.google.com/?q=1201+Broadway,+Denver,+CO+80203" target="_blank" rel="noopener">1201 Broadway, Denver</a> · <a href="tel:+13035728000">(303) 572-8000</a></p>
-
-<p>The ART Hotel is in the Golden Triangle arts district—walking distance to Denver Art Museum and galleries. The hotel leans into art themes with rotating installations and rooms that feel like lofts.</p>
-
-<p>The fireplace rooms are modern and artistic. The rooftop bar (FIRE) has mountain views and fire pits. Slightly lower prices than downtown hotels, less touristy vibe.</p>
-
-<div class="instagram-embed-container">
-    <blockquote class="instagram-media" style="width:100%; max-width:100%;" data-instgrm-permalink="https://www.instagram.com/p/DEsvVPWzm8o/" data-instgrm-version="14"></blockquote>
-</div>
-
-<ul>
-<li>Best for: Art/museum lovers, people who want slightly lower prices, unique vibe</li>
-<li>Skip if: You want to be in the center of downtown action</li>
-<li>Booking tip: Rooftop rooms have better city/mountain views</li>
-<li>Parking: Self-park is available and cheaper than most downtown hotels</li>
-<li>Restaurant: FIRE rooftop for drinks, walk to nearby Broadway restaurants</li>
-</ul>
-
-<div class="ds-highlight-box">
-<p><strong>Museum District Access:</strong> You're walking distance to Denver Art Museum, History Colorado Center, and Clyfford Still Museum. Good for culture-focused weekends where you actually want to do stuff during the day.</p>
-</div>
-<style>
-.ds-highlight-box { padding: 12px 16px; border-radius: 6px; border: 1px solid #e0e0e0; font-size: 0.95rem; background: #f0f9ff; margin: 20px 0; }
-</style>
-
-<h2 id="comparison">Quick Picks</h2>
-
-<ul>
-<li><strong>Best splurge:</strong> Brown Palace—historic luxury, wood-burning fireplaces</li>
-<li><strong>Best value:</strong> Oxford Hotel—character, location, price balance</li>
-<li><strong>Best modern:</strong> Jacquard—largest rooms, Marriott points</li>
-<li><strong>Most unique:</strong> Crawford—train station experience</li>
-<li><strong>Best for art lovers:</strong> ART Hotel—museum district location</li>
-</ul>
-
-<h2 id="practical-tips">Booking Tips</h2>
-
-<p>Book 2-4 weeks ahead for weekends, especially October-February. Parking runs $35-55/night—consider car-free stays at Oxford, Jacquard, or Crawford near Union Station. Ask specific questions about room layout since fireplace rooms vary significantly.</p>
-
-<div class="faq-section">
-<h3>Frequently Asked Questions</h3>
-
-<div class="faq-item">
-<h4>Which Denver hotel has a real wood-burning fireplace?</h4>
-<p>The Brown Palace has wood-burning fireplaces in suites—the only hotel on this list with real wood fires. All others use gas fireplaces, which are easier to operate but lack the crackling ambiance.</p>
-</div>
-
-<div class="faq-item">
-<h4>What's the cheapest hotel with a fireplace in Denver?</h4>
-<p>The ART Hotel starts around $180/night for fireplace rooms. Oxford Hotel and Crawford can drop to $200 on weekdays. Brown Palace and Jacquard rarely go below $250.</p>
-</div>
-
-<div class="faq-item">
-<h4>Do all rooms have fireplaces at these hotels?</h4>
-<p>No. Fireplace rooms are limited at every hotel—you must specifically request and book them. Standard rooms don't include fireplaces. Book 2-4 weeks ahead for weekends.</p>
-</div>
-
-<div class="faq-item">
-<h4>Which fireplace hotel is best for a proposal?</h4>
-<p>Brown Palace for classic romance with afternoon tea and historic significance. The Jacquard rooftop offers mountain views. Crawford's unique train station setting creates memorable moments.</p>
-</div>
-
-<div class="faq-item">
-<h4>Can I skip the rental car at these hotels?</h4>
-<p>Oxford Hotel, Crawford, and Jacquard are all near Union Station with light rail to the airport. These work best for car-free weekends. ART Hotel requires Uber/Lyft for most destinations.</p>
-</div>
-
-<div class="faq-item">
-<h4>When is the best time to book fireplace rooms?</h4>
-<p>October through February is peak season with higher rates. Book 2-4 weeks ahead for weekends. Summer rates are lower but you probably won't use the fireplace much.</p>
-</div>
-</div>
-
-<div class="related-articles">
-<h3>Related Articles</h3>
-<ul>
-<li><a href="/denver/unique-hotels/">Unique Hotels in Denver: 9 Coolest Places to Stay</a></li>
-<li><a href="/denver/where-to-stay/">Where to Stay in Denver: Complete Neighborhood Guide</a></li>
-<li><a href="/denver/union-station/">Union Station Denver: Complete Visitor Guide</a></li>
-<li><a href="/denver/downtown/">Downtown Denver: What to See and Do</a></li>
-</ul>
-</div>
+        <!-- Hero -->
+        <section class="fh-hero">
+            <div class="fh-hero-inner">
+                <span class="fh-badge">
+                    <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2c-5.33 4-8 8-8 12a8 8 0 1016 0c0-4-2.67-8-8-12z"/></svg>
+                    Real Fireplaces
+                </span>
+                <h1>Denver Hotels with In-Room Fireplaces</h1>
+                <p class="fh-hero-subtitle">5 romantic hotels with actual flames, not electric fakes</p>
+                <div class="fh-hero-stats">
+                    <div>
+                        <span class="fh-stat-value">$180–$600</span>
+                        <span class="fh-stat-label">Price Range</span>
+                    </div>
+                    <div>
+                        <span class="fh-stat-value">5</span>
+                        <span class="fh-stat-label">Hotels</span>
+                    </div>
+                    <div>
+                        <span class="fh-stat-value">Dec 2026</span>
+                        <span class="fh-stat-label">Updated</span>
+                    </div>
                 </div>
             </div>
         </section>
+
+        <!-- Quick Compare -->
+        <section class="fh-compare">
+            <div class="fh-compare-inner">
+                <h2 class="fh-compare-title">Quick Compare</h2>
+                <div class="fh-compare-cards">
+                    <a href="#brown-palace" class="fh-compare-card">
+                        <div class="fh-compare-name">Brown Palace</div>
+                        <div class="fh-compare-price">$300–600+</div>
+                        <div class="fh-compare-meta">
+                            <span class="fh-fire-tag">Wood</span>
+                            Downtown
+                        </div>
+                    </a>
+                    <a href="#oxford-hotel" class="fh-compare-card">
+                        <div class="fh-compare-name">Oxford Hotel</div>
+                        <div class="fh-compare-price">$200–400+</div>
+                        <div class="fh-compare-meta">
+                            <span class="fh-fire-tag">Gas</span>
+                            Union Station
+                        </div>
+                    </a>
+                    <a href="#jacquard" class="fh-compare-card">
+                        <div class="fh-compare-name">The Jacquard</div>
+                        <div class="fh-compare-price">$250–500+</div>
+                        <div class="fh-compare-meta">
+                            <span class="fh-fire-tag">Gas</span>
+                            LoDo
+                        </div>
+                    </a>
+                    <a href="#crawford-hotel" class="fh-compare-card">
+                        <div class="fh-compare-name">Crawford Hotel</div>
+                        <div class="fh-compare-price">$250–450+</div>
+                        <div class="fh-compare-meta">
+                            <span class="fh-fire-tag">Gas</span>
+                            Union Station
+                        </div>
+                    </a>
+                    <a href="#art-hotel" class="fh-compare-card">
+                        <div class="fh-compare-name">ART Hotel</div>
+                        <div class="fh-compare-price">$180–350+</div>
+                        <div class="fh-compare-meta">
+                            <span class="fh-fire-tag">Gas</span>
+                            Arts District
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Content -->
+        <div class="fh-content">
+
+            <!-- Hotel 1: Brown Palace -->
+            <article class="fh-hotel-card" id="brown-palace">
+                <div class="fh-hotel-header">
+                    <div class="fh-hotel-top">
+                        <h2 class="fh-hotel-name">The Brown Palace Hotel</h2>
+                        <div class="fh-hotel-price">
+                            <div class="fh-price-value">$300–600+</div>
+                            <div class="fh-price-label">per night</div>
+                        </div>
+                    </div>
+                    <div class="fh-hotel-tags">
+                        <span class="fh-tag fire">
+                            <svg width="12" height="12" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2c-5.33 4-8 8-8 12a8 8 0 1016 0c0-4-2.67-8-8-12z"/></svg>
+                            Wood-Burning
+                        </span>
+                        <span class="fh-tag location">Downtown</span>
+                        <span class="fh-tag">Since 1892</span>
+                        <span class="fh-tag">Historic</span>
+                    </div>
+                </div>
+
+                <div class="fh-actions">
+                    <a href="tel:+13032973111" class="fh-action">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                        Call
+                    </a>
+                    <a href="https://maps.google.com/?q=321+17th+St,+Denver,+CO+80202" class="fh-action" target="_blank" rel="noopener">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                        Directions
+                    </a>
+                    <a href="https://www.brownpalace.com" class="fh-action" target="_blank" rel="noopener">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                        Book
+                    </a>
+                </div>
+
+                <div class="fh-details">
+                    <p class="fh-description">Denver's fancy hotel since 1892. Where presidents stay, where locals take out-of-town guests for fancy drinks. The fireplace suites have sitting areas, historic details, and that feeling of being somewhere important. Eight-story atrium with stained glass ceiling. Wood-burning fireplaces require management but deliver real crackling flames.</p>
+
+                    <div class="fh-highlights">
+                        <div class="fh-highlight">
+                            <span class="fh-highlight-icon">🅿️</span>
+                            <div>
+                                <span class="fh-highlight-label">Parking</span>
+                                <span class="fh-highlight-text">$55/night valet only</span>
+                            </div>
+                        </div>
+                        <div class="fh-highlight">
+                            <span class="fh-highlight-icon">🍽️</span>
+                            <div>
+                                <span class="fh-highlight-label">Dining</span>
+                                <span class="fh-highlight-text">Ellyngton's, Ship Tavern</span>
+                            </div>
+                        </div>
+                        <div class="fh-highlight">
+                            <span class="fh-highlight-icon">📅</span>
+                            <div>
+                                <span class="fh-highlight-label">Book Ahead</span>
+                                <span class="fh-highlight-text">2-3 weeks for weekends</span>
+                            </div>
+                        </div>
+                        <div class="fh-highlight">
+                            <span class="fh-highlight-icon">✨</span>
+                            <div>
+                                <span class="fh-highlight-label">Best For</span>
+                                <span class="fh-highlight-text">Special occasions</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="fh-instagram">
+                        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DCcrCrCuWqd/" data-instgrm-version="14"></blockquote>
+                    </div>
+
+                    <div class="fh-tip">
+                        <div class="fh-tip-label">Local Tip</div>
+                        <p class="fh-tip-text">The Brown Palace is expensive and they know it. Worth it for special occasions but probably overkill for a casual weekend. Factor in $55 valet parking.</p>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Hotel 2: Oxford Hotel -->
+            <article class="fh-hotel-card" id="oxford-hotel">
+                <div class="fh-hotel-header">
+                    <div class="fh-hotel-top">
+                        <h2 class="fh-hotel-name">The Oxford Hotel</h2>
+                        <div class="fh-hotel-price">
+                            <div class="fh-price-value">$200–400+</div>
+                            <div class="fh-price-label">per night</div>
+                        </div>
+                    </div>
+                    <div class="fh-hotel-tags">
+                        <span class="fh-tag fire">
+                            <svg width="12" height="12" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2c-5.33 4-8 8-8 12a8 8 0 1016 0c0-4-2.67-8-8-12z"/></svg>
+                            Gas Fireplace
+                        </span>
+                        <span class="fh-tag location">Union Station</span>
+                        <span class="fh-tag">Since 1891</span>
+                    </div>
+                </div>
+
+                <div class="fh-actions">
+                    <a href="tel:+13036285400" class="fh-action">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                        Call
+                    </a>
+                    <a href="https://maps.google.com/?q=1600+17th+St,+Denver,+CO+80202" class="fh-action" target="_blank" rel="noopener">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                        Directions
+                    </a>
+                    <a href="https://www.theoxfordhotel.com" class="fh-action" target="_blank" rel="noopener">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                        Book
+                    </a>
+                </div>
+
+                <div class="fh-details">
+                    <p class="fh-description">Right across from Union Station—built in 1891 with historic boutique hotel vibes but more intimate than the Brown Palace. The fireplace rooms are cozier with gas fireplaces—easy on/off, no wood management. Union Station location means walking to restaurants, bars, and light rail to the airport. The Cruise Room bar is an Art Deco landmark.</p>
+
+                    <div class="fh-highlights">
+                        <div class="fh-highlight">
+                            <span class="fh-highlight-icon">🅿️</span>
+                            <div>
+                                <span class="fh-highlight-label">Parking Hack</span>
+                                <span class="fh-highlight-text">Union Station $25/day</span>
+                            </div>
+                        </div>
+                        <div class="fh-highlight">
+                            <span class="fh-highlight-icon">🍸</span>
+                            <div>
+                                <span class="fh-highlight-label">Must Visit</span>
+                                <span class="fh-highlight-text">Cruise Room (Art Deco)</span>
+                            </div>
+                        </div>
+                        <div class="fh-highlight">
+                            <span class="fh-highlight-icon">🚆</span>
+                            <div>
+                                <span class="fh-highlight-label">Airport</span>
+                                <span class="fh-highlight-text">A-Line direct access</span>
+                            </div>
+                        </div>
+                        <div class="fh-highlight">
+                            <span class="fh-highlight-icon">✨</span>
+                            <div>
+                                <span class="fh-highlight-label">Best For</span>
+                                <span class="fh-highlight-text">Downtown access</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="fh-instagram">
+                        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/CeJ3Oc3s11L/" data-instgrm-version="14"></blockquote>
+                    </div>
+
+                    <div class="fh-tip blue">
+                        <div class="fh-tip-label">Skip the Car</div>
+                        <p class="fh-tip-text">Being next to Union Station means easy light rail to/from the airport. Skip rental car costs entirely for a city weekend. Walk or Uber everywhere else.</p>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Hotel 3: The Jacquard -->
+            <article class="fh-hotel-card" id="jacquard">
+                <div class="fh-hotel-header">
+                    <div class="fh-hotel-top">
+                        <h2 class="fh-hotel-name">The Jacquard, Autograph Collection</h2>
+                        <div class="fh-hotel-price">
+                            <div class="fh-price-value">$250–500+</div>
+                            <div class="fh-price-label">per night</div>
+                        </div>
+                    </div>
+                    <div class="fh-hotel-tags">
+                        <span class="fh-tag fire">
+                            <svg width="12" height="12" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2c-5.33 4-8 8-8 12a8 8 0 1016 0c0-4-2.67-8-8-12z"/></svg>
+                            Gas Fireplace
+                        </span>
+                        <span class="fh-tag location">LoDo</span>
+                        <span class="fh-tag">Modern Luxury</span>
+                        <span class="fh-tag">Marriott Bonvoy</span>
+                    </div>
+                </div>
+
+                <div class="fh-actions">
+                    <a href="tel:+17203408888" class="fh-action">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                        Call
+                    </a>
+                    <a href="https://maps.google.com/?q=1590+Wynkoop+St,+Denver,+CO+80202" class="fh-action" target="_blank" rel="noopener">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                        Directions
+                    </a>
+                    <a href="https://www.marriott.com/hotels/travel/denjq-the-jacquard-autograph-collection/" class="fh-action" target="_blank" rel="noopener">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                        Book
+                    </a>
+                </div>
+
+                <div class="fh-details">
+                    <p class="fh-description">Opened in 2018—modern design, larger rooms, better amenities than historic hotels. The fireplace suites have gas fireplaces with floor-to-ceiling windows and mountain views on south/west facing rooms. Location is LoDo near Union Station. Walking distance to Coors Field and downtown restaurants. The rooftop bar (Departure) has great cocktails and views.</p>
+
+                    <div class="fh-highlights">
+                        <div class="fh-highlight">
+                            <span class="fh-highlight-icon">🅿️</span>
+                            <div>
+                                <span class="fh-highlight-label">Parking</span>
+                                <span class="fh-highlight-text">Self-park saves $10/night</span>
+                            </div>
+                        </div>
+                        <div class="fh-highlight">
+                            <span class="fh-highlight-icon">🍸</span>
+                            <div>
+                                <span class="fh-highlight-label">Rooftop</span>
+                                <span class="fh-highlight-text">Departure bar + views</span>
+                            </div>
+                        </div>
+                        <div class="fh-highlight">
+                            <span class="fh-highlight-icon">🏔️</span>
+                            <div>
+                                <span class="fh-highlight-label">Views</span>
+                                <span class="fh-highlight-text">Request S/W facing</span>
+                            </div>
+                        </div>
+                        <div class="fh-highlight">
+                            <span class="fh-highlight-icon">✨</span>
+                            <div>
+                                <span class="fh-highlight-label">Best For</span>
+                                <span class="fh-highlight-text">Modern luxury, points</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="fh-instagram">
+                        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/C_5yl1NJu0U/" data-instgrm-version="14"></blockquote>
+                    </div>
+
+                    <div class="fh-tip blue">
+                        <div class="fh-tip-label">Marriott Bonvoy</div>
+                        <p class="fh-tip-text">This is part of Marriott's Autograph Collection. If you have status or points, this is the fireplace hotel where they'll actually matter. The others are independent or different chains.</p>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Hotel 4: Crawford Hotel -->
+            <article class="fh-hotel-card" id="crawford-hotel">
+                <div class="fh-hotel-header">
+                    <div class="fh-hotel-top">
+                        <h2 class="fh-hotel-name">The Crawford Hotel</h2>
+                        <div class="fh-hotel-price">
+                            <div class="fh-price-value">$250–450+</div>
+                            <div class="fh-price-label">per night</div>
+                        </div>
+                    </div>
+                    <div class="fh-hotel-tags">
+                        <span class="fh-tag fire">
+                            <svg width="12" height="12" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2c-5.33 4-8 8-8 12a8 8 0 1016 0c0-4-2.67-8-8-12z"/></svg>
+                            Gas Fireplace
+                        </span>
+                        <span class="fh-tag location">Inside Union Station</span>
+                        <span class="fh-tag">Unique</span>
+                    </div>
+                </div>
+
+                <div class="fh-actions">
+                    <a href="tel:+17204603700" class="fh-action">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                        Call
+                    </a>
+                    <a href="https://maps.google.com/?q=1701+Wynkoop+St,+Denver,+CO+80202" class="fh-action" target="_blank" rel="noopener">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                        Directions
+                    </a>
+                    <a href="https://www.thecrawfordhotel.com" class="fh-action" target="_blank" rel="noopener">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                        Book
+                    </a>
+                </div>
+
+                <div class="fh-details">
+                    <p class="fh-description">Literally inside Union Station—hotel rooms built into the historic train station building. Each room is uniquely designed. Some have train platform views, others overlook the main hall. Fireplace rooms vary significantly—ask specific questions about room layout when booking. Walk downstairs for restaurants, shops, and light rail to the airport.</p>
+
+                    <div class="fh-highlights">
+                        <div class="fh-highlight">
+                            <span class="fh-highlight-icon">🅿️</span>
+                            <div>
+                                <span class="fh-highlight-label">Parking</span>
+                                <span class="fh-highlight-text">Union Station $25/day</span>
+                            </div>
+                        </div>
+                        <div class="fh-highlight">
+                            <span class="fh-highlight-icon">🚆</span>
+                            <div>
+                                <span class="fh-highlight-label">Location</span>
+                                <span class="fh-highlight-text">Inside the station</span>
+                            </div>
+                        </div>
+                        <div class="fh-highlight">
+                            <span class="fh-highlight-icon">🔔</span>
+                            <div>
+                                <span class="fh-highlight-label">Note</span>
+                                <span class="fh-highlight-text">Rooms vary a lot</span>
+                            </div>
+                        </div>
+                        <div class="fh-highlight">
+                            <span class="fh-highlight-icon">✨</span>
+                            <div>
+                                <span class="fh-highlight-label">Best For</span>
+                                <span class="fh-highlight-text">Unique experience</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="fh-instagram">
+                        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DNEEoAiSoo4/" data-instgrm-version="14"></blockquote>
+                    </div>
+
+                    <div class="fh-tip">
+                        <div class="fh-tip-label">Noise Factor</div>
+                        <p class="fh-tip-text">Some rooms are quieter than others. If you're a light sleeper, specifically request a room away from the main hall and train platforms. The hotel knows which rooms are quieter.</p>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Hotel 5: ART Hotel -->
+            <article class="fh-hotel-card" id="art-hotel">
+                <div class="fh-hotel-header">
+                    <div class="fh-hotel-top">
+                        <h2 class="fh-hotel-name">The ART Hotel</h2>
+                        <div class="fh-hotel-price">
+                            <div class="fh-price-value">$180–350+</div>
+                            <div class="fh-price-label">per night</div>
+                        </div>
+                    </div>
+                    <div class="fh-hotel-tags">
+                        <span class="fh-tag fire">
+                            <svg width="12" height="12" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2c-5.33 4-8 8-8 12a8 8 0 1016 0c0-4-2.67-8-8-12z"/></svg>
+                            Gas Fireplace
+                        </span>
+                        <span class="fh-tag location">Arts District</span>
+                        <span class="fh-tag">Best Value</span>
+                    </div>
+                </div>
+
+                <div class="fh-actions">
+                    <a href="tel:+13035728000" class="fh-action">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                        Call
+                    </a>
+                    <a href="https://maps.google.com/?q=1201+Broadway,+Denver,+CO+80203" class="fh-action" target="_blank" rel="noopener">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                        Directions
+                    </a>
+                    <a href="https://www.thearthotel.com" class="fh-action" target="_blank" rel="noopener">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                        Book
+                    </a>
+                </div>
+
+                <div class="fh-details">
+                    <p class="fh-description">In the Golden Triangle arts district—walking distance to Denver Art Museum and galleries. The hotel leans into art themes with rotating installations and rooms that feel like lofts. The fireplace rooms are modern and artistic. The rooftop bar (FIRE) has mountain views and fire pits. Slightly lower prices than downtown hotels, less touristy vibe.</p>
+
+                    <div class="fh-highlights">
+                        <div class="fh-highlight">
+                            <span class="fh-highlight-icon">🅿️</span>
+                            <div>
+                                <span class="fh-highlight-label">Parking</span>
+                                <span class="fh-highlight-text">Self-park available</span>
+                            </div>
+                        </div>
+                        <div class="fh-highlight">
+                            <span class="fh-highlight-icon">🎨</span>
+                            <div>
+                                <span class="fh-highlight-label">Near</span>
+                                <span class="fh-highlight-text">Denver Art Museum</span>
+                            </div>
+                        </div>
+                        <div class="fh-highlight">
+                            <span class="fh-highlight-icon">🔥</span>
+                            <div>
+                                <span class="fh-highlight-label">Rooftop</span>
+                                <span class="fh-highlight-text">FIRE bar + fire pits</span>
+                            </div>
+                        </div>
+                        <div class="fh-highlight">
+                            <span class="fh-highlight-icon">✨</span>
+                            <div>
+                                <span class="fh-highlight-label">Best For</span>
+                                <span class="fh-highlight-text">Art lovers, value</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="fh-instagram">
+                        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DEsvVPWzm8o/" data-instgrm-version="14"></blockquote>
+                    </div>
+
+                    <div class="fh-tip blue">
+                        <div class="fh-tip-label">Museum District</div>
+                        <p class="fh-tip-text">Walking distance to Denver Art Museum, History Colorado Center, and Clyfford Still Museum. Good for culture-focused weekends where you actually want to do stuff during the day.</p>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Comparison Table -->
+            <section class="fh-table-section" id="comparison">
+                <h2>At a Glance</h2>
+                <table class="fh-table">
+                    <thead>
+                        <tr>
+                            <th>Hotel</th>
+                            <th>Price</th>
+                            <th>Fireplace</th>
+                            <th>Parking</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><span class="fh-table-name">Brown Palace</span></td>
+                            <td>$300–600+</td>
+                            <td>Wood</td>
+                            <td>$55 valet</td>
+                        </tr>
+                        <tr>
+                            <td><span class="fh-table-name">Oxford Hotel</span></td>
+                            <td>$200–400+</td>
+                            <td>Gas</td>
+                            <td>$25 garage</td>
+                        </tr>
+                        <tr>
+                            <td><span class="fh-table-name">The Jacquard</span></td>
+                            <td>$250–500+</td>
+                            <td>Gas</td>
+                            <td>Self-park</td>
+                        </tr>
+                        <tr>
+                            <td><span class="fh-table-name">Crawford Hotel</span></td>
+                            <td>$250–450+</td>
+                            <td>Gas</td>
+                            <td>$25 garage</td>
+                        </tr>
+                        <tr>
+                            <td><span class="fh-table-name">ART Hotel</span></td>
+                            <td>$180–350+</td>
+                            <td>Gas</td>
+                            <td>Self-park</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- Quick Picks -->
+            <section class="fh-table-section">
+                <h2>Quick Picks</h2>
+                <ul style="list-style: none; padding: 0; margin: 0;">
+                    <li style="padding: 8px 0; border-bottom: 1px solid #f3f4f6;"><strong>Best splurge:</strong> Brown Palace—historic luxury, wood-burning fireplaces</li>
+                    <li style="padding: 8px 0; border-bottom: 1px solid #f3f4f6;"><strong>Best value:</strong> ART Hotel—museum district, lowest prices</li>
+                    <li style="padding: 8px 0; border-bottom: 1px solid #f3f4f6;"><strong>Best modern:</strong> Jacquard—largest rooms, Marriott points</li>
+                    <li style="padding: 8px 0; border-bottom: 1px solid #f3f4f6;"><strong>Most unique:</strong> Crawford—literally inside Union Station</li>
+                    <li style="padding: 8px 0;"><strong>Best location:</strong> Oxford Hotel—Union Station access, historic charm</li>
+                </ul>
+            </section>
+
+            <!-- FAQ -->
+            <section class="fh-faq">
+                <h2>Frequently Asked Questions</h2>
+                <div class="fh-faq-item">
+                    <h3 class="fh-faq-q">Which Denver hotel has a real wood-burning fireplace?</h3>
+                    <p class="fh-faq-a">The Brown Palace has wood-burning fireplaces in suites—the only hotel on this list with real wood fires. All others use gas fireplaces, which are easier to operate but lack the crackling ambiance.</p>
+                </div>
+                <div class="fh-faq-item">
+                    <h3 class="fh-faq-q">What's the cheapest hotel with a fireplace in Denver?</h3>
+                    <p class="fh-faq-a">The ART Hotel starts around $180/night for fireplace rooms. Oxford Hotel and Crawford can drop to $200 on weekdays. Brown Palace and Jacquard rarely go below $250.</p>
+                </div>
+                <div class="fh-faq-item">
+                    <h3 class="fh-faq-q">Do all rooms have fireplaces at these hotels?</h3>
+                    <p class="fh-faq-a">No. Fireplace rooms are limited at every hotel—you must specifically request and book them. Standard rooms don't include fireplaces. Book 2-4 weeks ahead for weekends.</p>
+                </div>
+                <div class="fh-faq-item">
+                    <h3 class="fh-faq-q">Which fireplace hotel is best for a proposal?</h3>
+                    <p class="fh-faq-a">Brown Palace for classic romance with afternoon tea and historic significance. The Jacquard rooftop offers mountain views. Crawford's unique train station setting creates memorable moments.</p>
+                </div>
+                <div class="fh-faq-item">
+                    <h3 class="fh-faq-q">Can I skip the rental car at these hotels?</h3>
+                    <p class="fh-faq-a">Oxford Hotel, Crawford, and Jacquard are all near Union Station with light rail to the airport. These work best for car-free weekends. ART Hotel requires Uber/Lyft for most destinations.</p>
+                </div>
+                <div class="fh-faq-item">
+                    <h3 class="fh-faq-q">When is the best time to book fireplace rooms?</h3>
+                    <p class="fh-faq-a">October through February is peak season with higher rates. Book 2-4 weeks ahead for weekends. Summer rates are lower but you probably won't use the fireplace much.</p>
+                </div>
+            </section>
+
+            <!-- Related Articles -->
+            <section class="fh-related">
+                <h2>Related Articles</h2>
+                <ul>
+                    <li><a href="/denver/unique-hotels/">Unique Hotels in Denver: 9 Coolest Places to Stay</a></li>
+                    <li><a href="/denver/where-to-stay/">Where to Stay in Denver: Complete Neighborhood Guide</a></li>
+                    <li><a href="/denver/union-station/">Union Station Denver: Complete Visitor Guide</a></li>
+                    <li><a href="/denver/downtown/">Downtown Denver: What to See and Do</a></li>
+                </ul>
+            </section>
+
+        </div>
     </main>
+
+    <!-- Sticky Footer -->
+    <div class="fh-sticky-footer">
+        <div class="fh-sticky-inner">
+            <a href="#comparison" class="fh-sticky-btn secondary">
+                <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/></svg>
+                Compare
+            </a>
+            <a href="tel:+13032973111" class="fh-sticky-btn primary">
+                <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                Call Top Pick
+            </a>
+        </div>
+    </div>
 
     <footer class="site-footer" role="contentinfo">
         <div class="footer-container">
@@ -313,5 +1156,17 @@
 
     <script async src="//www.instagram.com/embed.js"></script>
     <script src="/script.js"></script>
+    <script>
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+    </script>
 </body>
 </html>
