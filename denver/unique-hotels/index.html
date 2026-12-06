@@ -3,14 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="description" content="Denver has chain hotels on every corner. But the city&#x27;s real charm shows in its one-of-a-kind stays. A hotel built inside a train station. A mansion turned host...">
+    <meta name="description" content="9 unique Denver hotels: train station rooms at Crawford, 1892 luxury at Brown Palace, art gallery vibes at The Art, mansion hostel at Ember. Prices from $45-500.">
     <link rel="canonical" href="https://denversam.com/denver/unique-hotels/">
     <link rel="icon" type="image/svg+xml" href="/favicon.svg">
     <link rel="icon" type="image/x-icon" href="/favicon.ico">
     <title>Unique Hotels in Denver: 9 Coolest Places to Stay (2026) | Denver Sam</title>
 
-    <!-- Google Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-LLL4VPHMHH"></script>
     <script>
         window.dataLayer = window.dataLayer || [];
@@ -23,16 +21,505 @@
     <link rel="stylesheet" href="/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://www.instagram.com">
+    <link rel="dns-prefetch" href="https://www.instagram.com">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        /* Unique Hotels Page Styles */
+        .uh-hero {
+            background: linear-gradient(135deg, #4c1d95 0%, #1e1b4b 100%);
+            color: white;
+            padding: 40px 20px 32px;
+        }
+        .uh-hero-inner {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        .uh-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: rgba(167, 139, 250, 0.2);
+            border: 1px solid rgba(167, 139, 250, 0.4);
+            color: #c4b5fd;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+        .uh-hero h1 {
+            font-size: 1.75rem;
+            font-weight: 700;
+            line-height: 1.3;
+            margin: 0 0 8px 0;
+        }
+        .uh-hero-subtitle {
+            font-size: 0.95rem;
+            opacity: 0.85;
+            margin: 0;
+        }
+        .uh-hero-stats {
+            display: flex;
+            gap: 24px;
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255,255,255,0.15);
+            flex-wrap: wrap;
+        }
+        .uh-stat-value {
+            font-size: 1.25rem;
+            font-weight: 700;
+            display: block;
+        }
+        .uh-stat-label {
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            opacity: 0.7;
+        }
+
+        /* Quick Compare Strip */
+        .uh-compare {
+            background: white;
+            border-bottom: 1px solid #e5e7eb;
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+        }
+        .uh-compare-inner {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 16px 20px;
+        }
+        .uh-compare-title {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: #6b7280;
+            margin: 0 0 12px 0;
+            font-weight: 600;
+        }
+        .uh-compare-cards {
+            display: flex;
+            gap: 10px;
+            overflow-x: auto;
+            padding-bottom: 8px;
+            scroll-snap-type: x mandatory;
+        }
+        .uh-compare-card {
+            flex: 0 0 140px;
+            scroll-snap-align: start;
+            background: #f9fafb;
+            border-radius: 10px;
+            padding: 10px;
+            text-decoration: none;
+            color: inherit;
+            border: 2px solid transparent;
+            transition: all 0.2s;
+        }
+        .uh-compare-card:hover {
+            border-color: #7c3aed;
+            background: #faf5ff;
+        }
+        .uh-compare-name {
+            font-weight: 600;
+            font-size: 0.8rem;
+            margin-bottom: 2px;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        .uh-compare-price {
+            font-size: 0.75rem;
+            color: #059669;
+            font-weight: 600;
+        }
+        .uh-compare-vibe {
+            font-size: 0.65rem;
+            color: #6b7280;
+            margin-top: 4px;
+        }
+
+        /* Section Headers */
+        .uh-section-header {
+            background: linear-gradient(135deg, #f3f4f6 0%, #e5e7eb 100%);
+            padding: 16px 20px;
+            margin: 0 -20px 20px;
+            border-radius: 12px;
+        }
+        .uh-section-header h2 {
+            font-size: 1.1rem;
+            margin: 0;
+            color: #1f2937;
+        }
+        .uh-section-header p {
+            font-size: 0.85rem;
+            color: #6b7280;
+            margin: 4px 0 0;
+        }
+
+        /* Hotel Cards */
+        .uh-content {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .uh-hotel-card {
+            background: white;
+            border-radius: 16px;
+            margin-bottom: 20px;
+            overflow: hidden;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+        }
+        .uh-hotel-header {
+            padding: 16px;
+            border-bottom: 1px solid #e5e7eb;
+        }
+        .uh-hotel-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 10px;
+        }
+        .uh-hotel-name {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: #1f2937;
+            margin: 0;
+        }
+        .uh-hotel-price {
+            text-align: right;
+        }
+        .uh-price-value {
+            font-size: 0.95rem;
+            font-weight: 700;
+            color: #059669;
+        }
+        .uh-price-label {
+            font-size: 0.65rem;
+            color: #6b7280;
+        }
+        .uh-hotel-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+        .uh-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            font-size: 0.7rem;
+            padding: 4px 8px;
+            border-radius: 6px;
+            background: #f3f4f6;
+            color: #6b7280;
+        }
+        .uh-tag.vibe {
+            background: #faf5ff;
+            color: #7c3aed;
+            font-weight: 600;
+        }
+        .uh-tag.location {
+            background: #f0fdf4;
+            color: #166534;
+        }
+        .uh-tag.best {
+            background: #fef3c7;
+            color: #92400e;
+        }
+
+        /* Quick Actions */
+        .uh-actions {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1px;
+            background: #e5e7eb;
+        }
+        .uh-action {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 12px 8px;
+            background: white;
+            text-decoration: none;
+            color: #7c3aed;
+            font-size: 0.75rem;
+            font-weight: 500;
+            gap: 4px;
+            transition: background 0.2s;
+        }
+        .uh-action:hover {
+            background: #faf5ff;
+        }
+        .uh-action svg {
+            width: 20px;
+            height: 20px;
+        }
+
+        /* Hotel Details */
+        .uh-details {
+            padding: 20px;
+            border-top: 1px solid #e5e7eb;
+        }
+        .uh-description {
+            font-size: 0.95rem;
+            color: #374151;
+            margin: 0 0 20px 0;
+            line-height: 1.7;
+        }
+        .uh-highlights {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+        .uh-highlight {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            font-size: 0.8rem;
+            padding: 10px;
+            background: #f9fafb;
+            border-radius: 8px;
+        }
+        .uh-highlight-icon {
+            font-size: 1.1rem;
+            line-height: 1;
+        }
+        .uh-highlight-label {
+            display: block;
+            font-size: 0.65rem;
+            color: #6b7280;
+            text-transform: uppercase;
+            letter-spacing: 0.3px;
+            font-weight: 600;
+        }
+        .uh-highlight-text {
+            color: #1f2937;
+        }
+
+        /* Pro Tip */
+        .uh-tip {
+            background: linear-gradient(135deg, #ede9fe 0%, #ddd6fe 100%);
+            border-radius: 10px;
+            padding: 14px;
+            margin: 20px 0;
+        }
+        .uh-tip-label {
+            font-size: 0.65rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: #5b21b6;
+            margin-bottom: 4px;
+        }
+        .uh-tip-text {
+            font-size: 0.85rem;
+            color: #4c1d95;
+            margin: 0;
+        }
+        .uh-tip.gold {
+            background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+        }
+        .uh-tip.gold .uh-tip-label { color: #92400e; }
+        .uh-tip.gold .uh-tip-text { color: #78350f; }
+        .uh-tip.blue {
+            background: linear-gradient(135deg, #dbeafe 0%, #bfdbfe 100%);
+        }
+        .uh-tip.blue .uh-tip-label { color: #1e40af; }
+        .uh-tip.blue .uh-tip-text { color: #1e3a8a; }
+        .uh-tip.green {
+            background: linear-gradient(135deg, #d1fae5 0%, #a7f3d0 100%);
+        }
+        .uh-tip.green .uh-tip-label { color: #047857; }
+        .uh-tip.green .uh-tip-text { color: #065f46; }
+
+        /* Instagram Container */
+        .uh-instagram {
+            margin: 20px 0;
+            border-radius: 12px;
+            overflow: hidden;
+        }
+        .uh-instagram .instagram-media {
+            margin: 0 !important;
+            width: 100% !important;
+            max-width: 100% !important;
+        }
+
+        /* Comparison Table Section */
+        .uh-table-section {
+            background: white;
+            border-radius: 16px;
+            padding: 20px;
+            margin-bottom: 20px;
+            overflow-x: auto;
+        }
+        .uh-table-section h2 {
+            font-size: 1.1rem;
+            margin: 0 0 16px 0;
+        }
+        .uh-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.75rem;
+            min-width: 500px;
+        }
+        .uh-table th {
+            text-align: left;
+            padding: 10px 8px;
+            background: #f9fafb;
+            font-weight: 600;
+            font-size: 0.65rem;
+            text-transform: uppercase;
+            letter-spacing: 0.3px;
+            color: #6b7280;
+        }
+        .uh-table td {
+            padding: 10px 8px;
+            border-bottom: 1px solid #e5e7eb;
+            vertical-align: top;
+        }
+        .uh-table tr:last-child td {
+            border-bottom: none;
+        }
+        .uh-table-name {
+            font-weight: 600;
+            color: #7c3aed;
+        }
+
+        /* FAQ Section */
+        .uh-faq {
+            background: white;
+            border-radius: 16px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+        .uh-faq h2 {
+            font-size: 1.1rem;
+            margin: 0 0 16px 0;
+        }
+        .uh-faq-item {
+            border-bottom: 1px solid #e5e7eb;
+            padding: 14px 0;
+        }
+        .uh-faq-item:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+        .uh-faq-item:first-of-type {
+            padding-top: 0;
+        }
+        .uh-faq-q {
+            font-weight: 600;
+            font-size: 0.9rem;
+            margin: 0 0 6px 0;
+            color: #1f2937;
+        }
+        .uh-faq-a {
+            font-size: 0.85rem;
+            color: #6b7280;
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        /* Related Articles */
+        .uh-related {
+            background: white;
+            border-radius: 16px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+        .uh-related h2 {
+            font-size: 1.1rem;
+            margin: 0 0 12px 0;
+        }
+        .uh-related ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        .uh-related li {
+            padding: 8px 0;
+            border-bottom: 1px solid #f3f4f6;
+        }
+        .uh-related li:last-child {
+            border-bottom: none;
+        }
+        .uh-related a {
+            color: #7c3aed;
+            text-decoration: none;
+            font-size: 0.9rem;
+        }
+        .uh-related a:hover {
+            text-decoration: underline;
+        }
+
+        /* Sticky Footer */
+        .uh-sticky-footer {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: white;
+            border-top: 1px solid #e5e7eb;
+            padding: 12px 16px;
+            z-index: 100;
+            box-shadow: 0 -4px 12px rgba(0,0,0,0.08);
+        }
+        .uh-sticky-inner {
+            max-width: 900px;
+            margin: 0 auto;
+            display: flex;
+            gap: 12px;
+        }
+        .uh-sticky-btn {
+            flex: 1;
+            padding: 14px 16px;
+            border-radius: 10px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            text-align: center;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            transition: transform 0.1s;
+        }
+        .uh-sticky-btn:active {
+            transform: scale(0.98);
+        }
+        .uh-sticky-btn.primary {
+            background: #7c3aed;
+            color: white;
+        }
+        .uh-sticky-btn.secondary {
+            background: #f3f4f6;
+            color: #1f2937;
+            border: 1px solid #e5e7eb;
+        }
+
+        /* Responsive */
+        @media (min-width: 640px) {
+            .uh-hero h1 { font-size: 2.25rem; }
+            .uh-highlights { grid-template-columns: repeat(4, 1fr); }
+            .uh-compare-card { flex: 0 0 150px; }
+        }
+
+        /* Add padding for sticky footer */
+        body {
+            padding-bottom: 80px;
+        }
+    </style>
 </head>
 <body>
     <a class="skip-link visually-hidden" href="#main-content">Skip to main content</a>
 
     <header class="site-header" role="banner">
         <div class="header-container">
-            <a href="/" class="site-logo" aria-label="Denver Sam - Home">
-                DENVER SAM
-            </a>
+            <a href="/" class="site-logo" aria-label="Denver Sam - Home">DENVER SAM</a>
             <nav class="main-nav" aria-label="Main navigation">
                 <ul>
                     <li><a href="/denver">Denver</a></li>
@@ -41,383 +528,976 @@
                     <li><a href="/cities">All Cities</a></li>
                 </ul>
             </nav>
-            <button class="mobile-menu-toggle" aria-label="Open mobile menu" aria-expanded="false" aria-controls="mobile-menu">
-                <span aria-hidden="true">☰</span>
-            </button>
+            <button class="mobile-menu-toggle" aria-label="Open mobile menu" aria-expanded="false" aria-controls="mobile-menu"><span aria-hidden="true">☰</span></button>
         </div>
-
         <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation" aria-hidden="true">
-            <button class="mobile-menu-close" aria-label="Close mobile menu">
-                <span aria-hidden="true">×</span>
-            </button>
+            <button class="mobile-menu-close" aria-label="Close mobile menu"><span aria-hidden="true">×</span></button>
             <div class="mobile-menu-content">
-                <nav>
-                    <ul role="list">
-                        <li><a href="/">Home</a></li>
-                        <li><a href="/denver">Denver</a></li>
-                        <li><a href="/estes-park">Estes Park</a></li>
-                        <li><a href="/boulder">Boulder</a></li>
-                        <li><a href="/colorado-springs">Colorado Springs</a></li>
-                        <li><a href="/vail">Vail</a></li>
-                    </ul>
-                </nav>
+                <nav><ul role="list">
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/denver">Denver</a></li>
+                    <li><a href="/estes-park">Estes Park</a></li>
+                    <li><a href="/boulder">Boulder</a></li>
+                    <li><a href="/colorado-springs">Colorado Springs</a></li>
+                    <li><a href="/vail">Vail</a></li>
+                </ul></nav>
             </div>
         </nav>
     </header>
 
     <main class="site-main" id="main-content" role="main">
-        <!-- Hero Section -->
-        <section class="hero-section" style="padding: 60px 20px;">
-            <div class="hero-container">
-                <h1 class="hero-title">Unique Hotels in Denver: 9 Coolest Places to Stay (2026)</h1>
-            </div>
-        </section>
-
-        <!-- Content Section -->
-        <section class="content-section">
-            <div class="article-content">
-                <div class="article-text">
-                    <div class="quick-answer">
-<p><strong>What are the most unique hotels in Denver?</strong> Top picks: The Crawford Hotel (inside Union Station, $250-400), Brown Palace Hotel (1892 historic landmark, $300-500), The Art Hotel (living gallery, $200-350), and Ember Hostel (9,000 sq ft mansion, $45-120 budget).</p>
-</div>
-
-<p><strong>Denver has chain hotels on every corner. But the city's real charm shows in its one-of-a-kind stays. A hotel built inside a train station. A mansion turned hostel. Historic banks made into luxury rooms. These aren't just places to sleep—they're part of the trip.</strong></p>
-
-<p>This guide covers Denver's most unusual hotels at every price point. Some cost $400 a night. One costs $45. All of them give you something a Marriott can't.</p>
-
-<h2 >Quick Guide: Best Unique Hotels in Denver</h2>
-
-<figure class="wp-block-table"><table><thead><tr><th>Hotel</th><th>Vibe</th><th>Best For</th><th>Price</th></tr></thead><tbody><tr><td><a href="https://www.google.com/maps/place/The+Crawford+Hotel/@39.7531,-105.0002,17z/" target="_blank">The Crawford</a></td><td>Train station charm</td><td><span style="background-color:#e8f5e9;padding:2px 8px;border-radius:4px;">History</span></td><td>$250-400</td></tr><tr><td><a href="https://www.google.com/maps/place/Brown+Palace+Hotel/@39.7434,-104.9875,17z/" target="_blank">Brown Palace</a></td><td>Old-world luxury</td><td><span style="background-color:#fff3e0;padding:2px 8px;border-radius:4px;">Special Events</span></td><td>$300-500</td></tr><tr><td><a href="https://www.google.com/maps/place/The+Art+Hotel/@39.7365,-104.9893,17z/" target="_blank">The Art Hotel</a></td><td>Modern art gallery</td><td><span style="background-color:#f3e5f5;padding:2px 8px;border-radius:4px;">Art & Culture</span></td><td>$200-350</td></tr><tr><td><a href="https://www.google.com/maps/place/Hotel+Teatro/@39.7437,-104.9963,17z/" target="_blank">Hotel Teatro</a></td><td>Classy boutique</td><td><span style="background-color:#f3e5f5;padding:2px 8px;border-radius:4px;">Arts District</span></td><td>$200-350</td></tr><tr><td><a href="https://www.google.com/maps/place/Kimpton+Hotel+Monaco+Denver/@39.7469,-104.9925,17z/" target="_blank">Kimpton Monaco</a></td><td>Colorful and fun</td><td><span style="background-color:#e3f2fd;padding:2px 8px;border-radius:4px;">Nightlife</span></td><td>$200-300</td></tr><tr><td><a href="https://www.google.com/maps/place/Renaissance+Denver+Downtown/@39.7478,-104.9927,17z/" target="_blank">Renaissance</a></td><td>Grand bank building</td><td><span style="background-color:#e8f5e9;padding:2px 8px;border-radius:4px;">Architecture</span></td><td>$180-280</td></tr><tr><td><a href="https://www.google.com/maps/place/Magnolia+Hotel+Denver/@39.7468,-104.9903,17z/" target="_blank">Magnolia</a></td><td>Cozy historic</td><td><span style="background-color:#fce4ec;padding:2px 8px;border-radius:4px;">Couples</span></td><td>$180-280</td></tr><tr><td><a href="https://www.google.com/maps/place/The+Warwick+Denver/@39.7457,-104.9795,17z/" target="_blank">The Warwick</a></td><td>Modern rooftop pool</td><td><span style="background-color:#e0f2f1;padding:2px 8px;border-radius:4px;">Local Vibe</span></td><td>$170-250</td></tr><tr><td><a href="https://www.google.com/maps/place/Ember+Hostel/@39.7332,-104.9795,17z/" target="_blank">Ember Hostel</a></td><td>Mansion hostel</td><td><span style="background-color:#fff8e1;padding:2px 8px;border-radius:4px;">Budget</span></td><td>$45-120</td></tr></tbody></table></figure>
-
-<h2 >Historic Hotels</h2>
-
-<h3 >The Crawford Hotel at Union Station</h3>
-
-<p><strong>Where:</strong> <a href="https://www.google.com/maps/place/The+Crawford+Hotel/@39.7531,-105.0002,17z/" target="_blank">1701 Wynkoop St (Union Station)</a><br><strong>Price:</strong> $250-400/night<br><strong>Best for:</strong> <span style="background-color:#e8f5e9;padding:2px 8px;border-radius:4px;">History fans, train lovers, easy transit</span></p>
-
-<p>The Crawford sits above Denver's old Union Station. Locals call the station "Denver's Living Room." It dates back to 1881. The hotel captures the golden age of train travel without feeling old or stuffy. You walk through the grand hall where travelers have passed for over 140 years. Then you take the elevator to rooms styled around train history.</p>
-
-<p>Room styles tell different stories. Classic rooms offer basic hotel comfort. Loft rooms have exposed brick and wood beams. Pullman rooms channel 1920s sleeper car style. These feel like scenes from old movies. Each type costs more as you go up in style.</p>
-
-<p><strong>What makes it special:</strong></p>
-
-<ul class="wp-block-list">
-<li>Union Station's shops and restaurants are your lobby</li>
-
-<li>Tattered Cover bookstore is downstairs</li>
-
-<li>A-Line train gets you to the airport in 37 minutes</li>
-
-<li>Ultreia serves great Spanish small plates</li>
-
-<li>Terminal Bar makes excellent cocktails</li>
-</ul>
-
-<p>The location alone adds value. You can walk to LoDo, Coors Field, and Dairy Block. The train to DIA runs right below you. But the real draw is staying inside a working station where travelers create constant energy around you.</p>
-
-<div class="instagram-embed-container">
-    <blockquote class="instagram-media" style="width:100%; max-width:100%;" data-instgrm-permalink="https://www.instagram.com/p/DQX1EHRiRy4/" data-instgrm-version="14"></blockquote>
-</div>
-
-<h3 >Brown Palace Hotel and Spa</h3>
-
-<p><strong>Where:</strong> <a href="https://www.google.com/maps/place/Brown+Palace+Hotel/@39.7434,-104.9875,17z/" target="_blank">321 17th St (Downtown)</a><br><strong>Price:</strong> $300-500/night<br><strong>Best for:</strong> <span style="background-color:#fff3e0;padding:2px 8px;border-radius:4px;">Special trips, classic luxury, history buffs</span></p>
-
-<p>The Brown Palace has hosted big names since 1892. Every president since Teddy Roosevelt has visited. The Beatles stayed here in 1964. Eisenhower used it as his Western White House. The guest book reads like a history textbook.</p>
-
-<p>The building itself is the star. An eight-story atrium rises through the center. A stained glass ceiling fills the lobby with natural light. The shape is a triangle—Denver's only triangle building. This creates odd room shapes that add charm. Original iron railings and onyx walls remain from 1892.</p>
-
-<p><strong>Special touches:</strong></p>
-
-<ul class="wp-block-list">
-<li>Afternoon tea service (book ahead, dress nice)</li>
-
-<li>Sunday brunch with champagne in the atrium</li>
-
-<li>Live jazz in the Ship Tavern</li>
-
-<li>Full spa with historic feel</li>
-
-<li>Palace Arms fine dining</li>
-</ul>
-
-<p>The Brown Palace costs more than most Denver hotels. It's also the only place where you sleep in rooms where world leaders have slept. For big events, birthdays, or proposals, the extra cost delivers real meaning.</p>
-
-<figure class="article-image"><img src="/media/uploads/Brown-Palace-Hotel.jpg" alt="" class="wp-image-415"/></figure>
-
-<h2 >Art Hotels</h2>
-
-<h3 >The Art Hotel</h3>
-
-<p><strong>Where:</strong> <a href="https://www.google.com/maps/place/The+Art+Hotel/@39.7365,-104.9893,17z/" target="_blank">1201 Broadway (Golden Triangle)</a><br><strong>Price:</strong> $200-350/night<br><strong>Best for:</strong> <span style="background-color:#f3e5f5;padding:2px 8px;border-radius:4px;">Art fans, museum trips, modern design</span></p>
-
-<p>The Art Hotel works like a museum you sleep in. The art starts before you enter. The ceiling at the entrance has 22,000 LED lights that pulse and shift. Inside, art fills every floor. This isn't random lobby stuff—it's a real collection that changes over time.</p>
-
-<p>Condé Nast ranked The Art among the 25 best hotels in the world. The praise comes from their focus on design at every level. Guest rooms have original art on walls. The rooftop spot Fire takes its name from a quote about artists. Even the hallways feel planned rather than basic.</p>
-
-<p><strong>What to expect:</strong></p>
-
-<ul class="wp-block-list">
-<li>Art on every floor (take stairs to see it all)</li>
-
-<li>Steps from Denver Art Museum</li>
-
-<li>Fire rooftop bar with city views</li>
-
-<li>Modern rooms with real artwork</li>
-
-<li>Staff can guide you through the pieces</li>
-</ul>
-
-<p>The Golden Triangle location puts you next to Denver's best museums. The Art makes sense for culture trips. Or for anyone who wants their hotel to feel like part of the art world.</p>
-
-<div class="instagram-embed-container">
-    <blockquote class="instagram-media" style="width:100%; max-width:100%;" data-instgrm-permalink="https://www.instagram.com/p/DQ994rqj92C/" data-instgrm-version="14"></blockquote>
-</div>
-
-<h3 >Renaissance Denver Downtown</h3>
-
-<p><strong>Where:</strong> <a href="https://www.google.com/maps/place/Renaissance+Denver+Downtown/@39.7478,-104.9927,17z/" target="_blank">918 17th St (Downtown)</a><br><strong>Price:</strong> $180-280/night<br><strong>Best for:</strong> <span style="background-color:#e8f5e9;padding:2px 8px;border-radius:4px;">Building fans, mural lovers, Larimer Square</span></p>
-
-<p>The Denver Post once called the lobby "the most pretty room in Denver." The claim holds up. The building was Colorado National Bank until 1958. The grand banking hall style remains. High ceilings, fancy details, and 16 wall murals by western artist Allen Tupper True create a space worth seeing even if you don't stay.</p>
-
-<p>The True murals alone deserve attention. Painted in the 1930s, they show Colorado's history across huge wall panels. Most hotels hang cheap prints. The Renaissance has real art made for this exact space.</p>
-
-<p><strong>Cool features:</strong></p>
-
-<ul class="wp-block-list">
-<li>16 original 1930s murals on the walls</li>
-
-<li>Three old bank vaults for private dinners</li>
-
-<li>Range restaurant with local menu</li>
-
-<li>One block from Larimer Square</li>
-
-<li>Original 1920s details still intact</li>
-</ul>
-
-<p>The vault dinners are truly odd. For groups, you can rent an actual bank vault for your meal. Steel doors, safety boxes on the walls—eating there feels like a movie scene.</p>
-
-<div class="instagram-embed-container">
-    <blockquote class="instagram-media" style="width:100%; max-width:100%;" data-instgrm-permalink="https://www.instagram.com/p/DRu1a1Uk_Jx/" data-instgrm-version="14"></blockquote>
-</div>
-
-<h2 >Boutique Hotels</h2>
-
-<h3 >Hotel Teatro</h3>
-
-<p><strong>Where:</strong> <a href="https://www.google.com/maps/place/Hotel+Teatro/@39.7437,-104.9963,17z/" target="_blank">1100 14th St (Theater District)</a><br><strong>Price:</strong> $200-350/night<br><strong>Best for:</strong> <span style="background-color:#f3e5f5;padding:2px 8px;border-radius:4px;">Show nights, fine dining, classy vibe</span></p>
-
-<p>Hotel Teatro sits in the old Tramway Building, a Denver landmark. The hotel calls itself Denver's first boutique stay, and it's true. Before Teatro opened in 1998, Denver had mostly chains. Teatro proved the market for nicer small hotels.</p>
-
-<p>The design mixes old building bones with modern comfort. High ceilings with original trim set the tone. Rich leather chairs and warm lights make it feel like a fancy living room. It's upscale without being stiff. You can wear jeans and feel fine.</p>
-
-<p><strong>Why it stands out:</strong></p>
-
-<ul class="wp-block-list">
-<li>The Nickel serves meals that change by season</li>
-
-<li>They roast their own coffee and age their own spirits</li>
-
-<li>Steps from Denver Center for the Arts</li>
-
-<li>Landmark building with old charm kept</li>
-
-<li>Classy but truly relaxed feel</li>
-</ul>
-
-<p>The location works great for theater nights. See a show, walk across the street, have dinner at The Nickel. No driving, no stress.</p>
-
-<div class="instagram-embed-container">
-    <blockquote class="instagram-media" style="width:100%; max-width:100%;" data-instgrm-permalink="https://www.instagram.com/p/DPPBtcjD3aA/" data-instgrm-version="14"></blockquote>
-</div>
-
-<h3 >Kimpton Hotel Monaco Denver</h3>
-
-<p><strong>Where:</strong> <a href="https://www.google.com/maps/place/Kimpton+Hotel+Monaco+Denver/@39.7469,-104.9925,17z/" target="_blank">1717 Champa St (Downtown)</a><br><strong>Price:</strong> $200-300/night<br><strong>Best for:</strong> <span style="background-color:#e3f2fd;padding:2px 8px;border-radius:4px;">LoDo bars, free wine, bold design</span></p>
-
-<p>Hotel Monaco mixes luxury with fun better than most hotels try. U.S. News calls it one of Denver's best. But the vibe feels playful, not fancy. Bright colors, bold patterns, and fun furniture give rooms real style. This is the opposite of boring hotel beige.</p>
-
-<p>Kimpton adds nice touches. Free morning coffee is normal now. Free evening wine is not. From 5-6pm daily, guests gather for free wine. It's a good way to meet people and shift from day mode to night mode.</p>
-
-<p><strong>Kimpton perks:</strong></p>
-
-<ul class="wp-block-list">
-<li>Free wine hour 5-6pm daily</li>
-
-<li>Pets welcome with no fees or size limits</li>
-
-<li>Walk to LoDo bars and spots</li>
-
-<li>Panzano serves solid Italian food</li>
-
-<li>Colorful rooms with real style</li>
-</ul>
-
-<p>LoDo location puts you in Denver's nightlife center. Baseball at Coors Field, comedy clubs, live music, late-night food—all within walking range.</p>
-
-<div class="instagram-embed-container">
-    <blockquote class="instagram-media" style="width:100%; max-width:100%;" data-instgrm-permalink="https://www.instagram.com/p/DGiyszrNqUE/" data-instgrm-version="14"></blockquote>
-</div>
-
-<h3 >Magnolia Hotel Denver</h3>
-
-<p><strong>Where:</strong> <a href="https://www.google.com/maps/place/Magnolia+Hotel+Denver/@39.7468,-104.9903,17z/" target="_blank">818 17th St (Downtown)</a><br><strong>Price:</strong> $180-280/night<br><strong>Best for:</strong> <span style="background-color:#fce4ec;padding:2px 8px;border-radius:4px;">Couples, cookie fans, old building charm</span></p>
-
-<p>The Magnolia fills the 1911 First National Bank building. The old details show—high ceilings, brick work, and a clock on the corner that recalls when 17th Street was Denver's "Wall Street." Inside, smart updates mix with kept history.</p>
-
-<p>Two things set Magnolia apart. First: big soaking tubs in many rooms. After long days of walking, a real bath helps. Second: warm cookies and milk from 8-10pm every night. It sounds silly until you try it. Fresh cookies really do make the stay better.</p>
-
-<p><strong>Nice touches:</strong></p>
-
-<ul class="wp-block-list">
-<li>Warm cookies and milk 8-10pm nightly</li>
-
-<li>Deep soaking tubs in some rooms</li>
-
-<li>Harry's has great Brussels sprouts</li>
-
-<li>1911 landmark building</li>
-
-<li>Central downtown spot</li>
-</ul>
-
-<p>Harry's restaurant beats most hotel food. The sprouts with bacon have fans. Bar seating works for solo diners. It's worth eating there even if you stay somewhere else.</p>
-
-<div class="instagram-embed-container">
-    <blockquote class="instagram-media" style="width:100%; max-width:100%;" data-instgrm-permalink="https://www.instagram.com/p/DJpqe-CNu8g/" data-instgrm-version="14"></blockquote>
-</div>
-
-<h3 >The Warwick Denver</h3>
-
-<p><strong>Where:</strong> <a href="https://www.google.com/maps/place/The+Warwick+Denver/@39.7457,-104.9795,17z/" target="_blank">1776 Grant St (Uptown)</a><br><strong>Price:</strong> $170-250/night<br><strong>Best for:</strong> <span style="background-color:#e0f2f1;padding:2px 8px;border-radius:4px;">Uptown exploring, rooftop pool, local feel</span></p>
-
-<p>The Warwick is the only hotel in Uptown. This means you get a different Denver than the usual downtown tourist zones. You'll walk to dinner at places where locals eat. You'll shop at stores without tourist prices. You'll see the city beyond its marketed spots.</p>
-
-<p>The hotel is bright and modern. Many rooms have floor-to-ceiling windows and private patios. The heated rooftop pool offers a real perk—sunset views over the mountains while you swim. Gattara serves better Italian than most hotel spots try.</p>
-
-<p><strong>What works here:</strong></p>
-
-<ul class="wp-block-list">
-<li>Only hotel in walkable Uptown</li>
-
-<li>Heated rooftop pool with mountain views</li>
-
-<li>Big windows and private patios</li>
-
-<li>Gattara has great charred octopus</li>
-
-<li>Local dining and shops nearby</li>
-</ul>
-
-<p>Uptown sits 15 minutes by foot or quick ride from downtown. You trade central location for a quieter area with its own vibe. For repeat visitors wanting something new, the Warwick fits.</p>
-
-<div class="instagram-embed-container">
-    <blockquote class="instagram-media" style="width:100%; max-width:100%;" data-instgrm-permalink="https://www.instagram.com/p/DPjy7gfic7u/" data-instgrm-version="14"></blockquote>
-</div>
-
-<h2 >Budget Option</h2>
-
-<h3 >Ember Hostel</h3>
-
-<p><strong>Where:</strong> <a href="https://www.google.com/maps/place/Ember+Hostel/@39.7332,-104.9795,17z/" target="_blank">857 Grant St (Capitol Hill)</a><br><strong>Price:</strong> $45-55/bunk, $120/private room<br><strong>Best for:</strong> <span style="background-color:#fff8e1;padding:2px 8px;border-radius:4px;">Budget trips, social travelers, hostel skeptics</span></p>
-
-<p>Ember won "Best Hostel in the USA" and you'll see why. This isn't a grimy backpacker spot with bad beds. It's a 9,000 square foot mansion turned boutique hostel. The common areas rival mid-range hotels: leather couches, wood accents, a yard with fire pit, real lounge spaces.</p>
-
-<p>Sleeping is hostel-style—bunk beds with shared bathrooms. But the beds are padded with nice bedding. The bathrooms have rainfall showers. The vibe lands between summer camp and boutique hotel. It draws people who want to meet others without giving up comfort.</p>
-
-<p><strong>What you get for $45-55:</strong></p>
-
-<ul class="wp-block-list">
-<li>Comfy bunk in a mansion</li>
-
-<li>Nice bedding and rainfall showers</li>
-
-<li>Lounges, yard, and fire pit</li>
-
-<li>Walking range to State Capitol and Art Museum</li>
-
-<li>Social vibe with other travelers</li>
-
-<li>Private room at $120 if bunks aren't for you</li>
-</ul>
-
-<p>Capitol Hill puts you near big sites while staying in a real hood. At $45 a night, a week costs less than two nights downtown. For solo trips, the social aspect adds value beyond cheap beds.</p>
-
-<div class="instagram-embed-container">
-    <blockquote class="instagram-media" style="width:100%; max-width:100%;" data-instgrm-permalink="https://www.instagram.com/p/C6SXATBs2Q_/" data-instgrm-version="14"></blockquote>
-</div>
-
-<h2 >How to Pick the Right Hotel</h2>
-
-<p><strong>For special events:</strong> Brown Palace offers the most meaning. Tea service, brunch, and historic weight create real moments. The Crawford works for history lovers who want something more modern.</p>
-
-<p><strong>For art and culture:</strong> The Art Hotel sits in the museum district and works as a gallery itself. Renaissance adds murals and building history. Both link to Denver's arts world.</p>
-
-<p><strong>For nightlife:</strong> Kimpton Monaco and Hotel Teatro put you near LoDo and downtown spots. Monaco's free wine and bright rooms are more playful. Teatro's theater vibe suits other tastes.</p>
-
-<p><strong>For local feel:</strong> The Warwick in Uptown gives access to local food spots. Ember Hostel in Capitol Hill offers budget-friendly local living with a social side.</p>
-
-<p><strong>For transit ease:</strong> The Crawford at Union Station wins. Train to airport, buses all over, central spot—you don't need a car at all.</p>
-
-<div class="faq-section">
-<h3>Frequently Asked Questions</h3>
-<div class="faq-item">
-<h4>What is the most unique hotel in Denver?</h4>
-<p>The Crawford at Union Station is most unique for its setting—inside a working 1881 train station. The Art Hotel is most unique for design with its 22,000 LED lights and art on every floor. Brown Palace is most unique for history, having hosted every president since Teddy Roosevelt.</p>
-</div>
-<div class="faq-item">
-<h4>What is the oldest hotel in Denver?</h4>
-<p>The Brown Palace opened in 1892 and has run ever since. The eight-story atrium and stained glass ceiling are still there from day one. It's one of the few grand old hotels still running as planned.</p>
-</div>
-<div class="faq-item">
-<h4>Are there cheap unique hotels in Denver?</h4>
-<p>Ember Hostel has bunks for $45-55 per night in a mansion that won "Best Hostel in the USA." Private rooms cost $120. For real hotels, The Warwick and Magnolia drop to $150-180 during slow times.</p>
-</div>
-<div class="faq-item">
-<h4>What hotel has the best food in Denver?</h4>
-<p>Hotel Teatro's The Nickel gets strong praise for its changing menu and house coffee. The Crawford has Union Station's many spots, like Ultreia for tapas. Brown Palace has Palace Arms for fine dining. Harry's at Magnolia beats most hotel food.</p>
-</div>
-<div class="faq-item">
-<h4>Which Denver hotel has the best views?</h4>
-<p>The Art Hotel's Fire rooftop has city and mountain views. The Warwick's rooftop pool shows sunset over the peaks. For room views, high floors at the Crawford look over Union Station's grand hall.</p>
-</div>
-<div class="faq-item">
-<h4>What is the most romantic hotel in Denver?</h4>
-<p>Brown Palace for classic romance with tea and champagne. Magnolia for cozy vibes with tubs and cookies. Crawford's Pullman rooms create intimate train-style spaces. Monaco adds fun with bright design and wine hours.</p>
-</div>
-</div>
-
-<h2 >The Bottom Line</h2>
-
-<p>Denver's unique hotels offer more than chain spots can match. Sleeping in a train station, eating in a bank vault, or staying in a mansion hostel makes memories. The extra cost for boutique stays runs $50-150 more per night—worth it for special trips.</p>
-
-<p>For first visits wanting uniqueness without stress, the Crawford at Union Station mixes history, location, and ease. For budget trips, Ember Hostel gives real charm at backpacker prices. For big events, Brown Palace sets the standard Denver luxury is judged against.</p>
-
-<div class="related-articles">
-<h3>Related Articles</h3>
-<ul>
-<li><a href="/denver/where-to-stay/">Where to Stay in Denver</a></li>
-<li><a href="/denver/romantic-fireplace-hotels/">Romantic Fireplace Hotels in Denver</a></li>
-<li><a href="/aurora/unique-hotels/">Unique Hotels in Aurora</a></li>
-<li><a href="/denver/lodo/">LoDo Neighborhood Guide</a></li>
-<li><a href="/denver/union-station/">Union Station Guide</a></li>
-</ul>
-</div>
+        <!-- Hero -->
+        <section class="uh-hero">
+            <div class="uh-hero-inner">
+                <span class="uh-badge">
+                    <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"/></svg>
+                    One-of-a-Kind Stays
+                </span>
+                <h1>9 Unique Hotels in Denver</h1>
+                <p class="uh-hero-subtitle">Train stations, mansions, art galleries & bank vaults—not your average hotels</p>
+                <div class="uh-hero-stats">
+                    <div>
+                        <span class="uh-stat-value">$45–$500</span>
+                        <span class="uh-stat-label">Price Range</span>
+                    </div>
+                    <div>
+                        <span class="uh-stat-value">9</span>
+                        <span class="uh-stat-label">Hotels</span>
+                    </div>
+                    <div>
+                        <span class="uh-stat-value">Dec 2026</span>
+                        <span class="uh-stat-label">Updated</span>
+                    </div>
                 </div>
             </div>
         </section>
+
+        <!-- Quick Compare -->
+        <section class="uh-compare">
+            <div class="uh-compare-inner">
+                <h2 class="uh-compare-title">Quick Compare</h2>
+                <div class="uh-compare-cards">
+                    <a href="#crawford" class="uh-compare-card">
+                        <div class="uh-compare-name">Crawford</div>
+                        <div class="uh-compare-price">$250–400</div>
+                        <div class="uh-compare-vibe">Train station</div>
+                    </a>
+                    <a href="#brown-palace" class="uh-compare-card">
+                        <div class="uh-compare-name">Brown Palace</div>
+                        <div class="uh-compare-price">$300–500</div>
+                        <div class="uh-compare-vibe">1892 landmark</div>
+                    </a>
+                    <a href="#art-hotel" class="uh-compare-card">
+                        <div class="uh-compare-name">The Art</div>
+                        <div class="uh-compare-price">$200–350</div>
+                        <div class="uh-compare-vibe">Living gallery</div>
+                    </a>
+                    <a href="#renaissance" class="uh-compare-card">
+                        <div class="uh-compare-name">Renaissance</div>
+                        <div class="uh-compare-price">$180–280</div>
+                        <div class="uh-compare-vibe">Bank building</div>
+                    </a>
+                    <a href="#teatro" class="uh-compare-card">
+                        <div class="uh-compare-name">Teatro</div>
+                        <div class="uh-compare-price">$200–350</div>
+                        <div class="uh-compare-vibe">Theater district</div>
+                    </a>
+                    <a href="#monaco" class="uh-compare-card">
+                        <div class="uh-compare-name">Monaco</div>
+                        <div class="uh-compare-price">$200–300</div>
+                        <div class="uh-compare-vibe">Colorful + fun</div>
+                    </a>
+                    <a href="#magnolia" class="uh-compare-card">
+                        <div class="uh-compare-name">Magnolia</div>
+                        <div class="uh-compare-price">$180–280</div>
+                        <div class="uh-compare-vibe">Cozy historic</div>
+                    </a>
+                    <a href="#warwick" class="uh-compare-card">
+                        <div class="uh-compare-name">Warwick</div>
+                        <div class="uh-compare-price">$170–250</div>
+                        <div class="uh-compare-vibe">Rooftop pool</div>
+                    </a>
+                    <a href="#ember" class="uh-compare-card">
+                        <div class="uh-compare-name">Ember Hostel</div>
+                        <div class="uh-compare-price">$45–120</div>
+                        <div class="uh-compare-vibe">Mansion hostel</div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Content -->
+        <div class="uh-content">
+
+            <!-- HISTORIC HOTELS SECTION -->
+            <div class="uh-section-header">
+                <h2>Historic Hotels</h2>
+                <p>Sleep where presidents slept and trains still run</p>
+            </div>
+
+            <!-- Hotel 1: Crawford -->
+            <article class="uh-hotel-card" id="crawford">
+                <div class="uh-hotel-header">
+                    <div class="uh-hotel-top">
+                        <h3 class="uh-hotel-name">The Crawford Hotel</h3>
+                        <div class="uh-hotel-price">
+                            <div class="uh-price-value">$250–400</div>
+                            <div class="uh-price-label">per night</div>
+                        </div>
+                    </div>
+                    <div class="uh-hotel-tags">
+                        <span class="uh-tag vibe">Train Station</span>
+                        <span class="uh-tag location">Union Station</span>
+                        <span class="uh-tag best">Best for History</span>
+                    </div>
+                </div>
+
+                <div class="uh-actions">
+                    <a href="tel:+17204603700" class="uh-action">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                        Call
+                    </a>
+                    <a href="https://www.google.com/maps/place/The+Crawford+Hotel/@39.7531,-105.0002,17z/" class="uh-action" target="_blank" rel="noopener">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                        Directions
+                    </a>
+                    <a href="https://www.thecrawfordhotel.com" class="uh-action" target="_blank" rel="noopener">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                        Book
+                    </a>
+                </div>
+
+                <div class="uh-details">
+                    <p class="uh-description">The Crawford sits above Denver's 1881 Union Station. Locals call the station "Denver's Living Room." You walk through the grand hall where travelers have passed for 140+ years, then take the elevator to rooms styled around train history. Pullman rooms channel 1920s sleeper car style. Classic rooms offer comfort. Loft rooms have exposed brick and wood beams.</p>
+
+                    <div class="uh-highlights">
+                        <div class="uh-highlight">
+                            <span class="uh-highlight-icon">🚆</span>
+                            <div>
+                                <span class="uh-highlight-label">Airport</span>
+                                <span class="uh-highlight-text">A-Line 37 min to DIA</span>
+                            </div>
+                        </div>
+                        <div class="uh-highlight">
+                            <span class="uh-highlight-icon">🍷</span>
+                            <div>
+                                <span class="uh-highlight-label">Dining</span>
+                                <span class="uh-highlight-text">Ultreia, Terminal Bar</span>
+                            </div>
+                        </div>
+                        <div class="uh-highlight">
+                            <span class="uh-highlight-icon">📚</span>
+                            <div>
+                                <span class="uh-highlight-label">Bonus</span>
+                                <span class="uh-highlight-text">Tattered Cover downstairs</span>
+                            </div>
+                        </div>
+                        <div class="uh-highlight">
+                            <span class="uh-highlight-icon">🚶</span>
+                            <div>
+                                <span class="uh-highlight-label">Walk to</span>
+                                <span class="uh-highlight-text">LoDo, Coors Field</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="uh-instagram">
+                        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DQX1EHRiRy4/" data-instgrm-version="14"></blockquote>
+                    </div>
+
+                    <div class="uh-tip blue">
+                        <div class="uh-tip-label">Why It's Special</div>
+                        <p class="uh-tip-text">The location alone adds value—shops and restaurants are your lobby. But the real draw is staying inside a working station where travelers create constant energy around you. No car needed.</p>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Hotel 2: Brown Palace -->
+            <article class="uh-hotel-card" id="brown-palace">
+                <div class="uh-hotel-header">
+                    <div class="uh-hotel-top">
+                        <h3 class="uh-hotel-name">Brown Palace Hotel and Spa</h3>
+                        <div class="uh-hotel-price">
+                            <div class="uh-price-value">$300–500</div>
+                            <div class="uh-price-label">per night</div>
+                        </div>
+                    </div>
+                    <div class="uh-hotel-tags">
+                        <span class="uh-tag vibe">Old-World Luxury</span>
+                        <span class="uh-tag location">Downtown</span>
+                        <span class="uh-tag">Since 1892</span>
+                        <span class="uh-tag best">Best for Special Events</span>
+                    </div>
+                </div>
+
+                <div class="uh-actions">
+                    <a href="tel:+13032973111" class="uh-action">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                        Call
+                    </a>
+                    <a href="https://www.google.com/maps/place/Brown+Palace+Hotel/@39.7434,-104.9875,17z/" class="uh-action" target="_blank" rel="noopener">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                        Directions
+                    </a>
+                    <a href="https://www.brownpalace.com" class="uh-action" target="_blank" rel="noopener">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                        Book
+                    </a>
+                </div>
+
+                <div class="uh-details">
+                    <p class="uh-description">Every president since Teddy Roosevelt has visited. The Beatles stayed in 1964. Eisenhower used it as his Western White House. The eight-story atrium rises through the center with stained glass ceiling. Denver's only triangle building with original iron railings and onyx walls from 1892.</p>
+
+                    <div class="uh-highlights">
+                        <div class="uh-highlight">
+                            <span class="uh-highlight-icon">🫖</span>
+                            <div>
+                                <span class="uh-highlight-label">Experience</span>
+                                <span class="uh-highlight-text">Afternoon tea service</span>
+                            </div>
+                        </div>
+                        <div class="uh-highlight">
+                            <span class="uh-highlight-icon">🥂</span>
+                            <div>
+                                <span class="uh-highlight-label">Sunday</span>
+                                <span class="uh-highlight-text">Champagne brunch</span>
+                            </div>
+                        </div>
+                        <div class="uh-highlight">
+                            <span class="uh-highlight-icon">🎷</span>
+                            <div>
+                                <span class="uh-highlight-label">Nightlife</span>
+                                <span class="uh-highlight-text">Live jazz, Ship Tavern</span>
+                            </div>
+                        </div>
+                        <div class="uh-highlight">
+                            <span class="uh-highlight-icon">💆</span>
+                            <div>
+                                <span class="uh-highlight-label">Amenity</span>
+                                <span class="uh-highlight-text">Full spa</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <figure style="margin: 20px 0; border-radius: 12px; overflow: hidden;">
+                        <img src="/media/uploads/Brown-Palace-Hotel.jpg" alt="Brown Palace Hotel atrium" style="width: 100%; height: auto;">
+                    </figure>
+
+                    <div class="uh-tip gold">
+                        <div class="uh-tip-label">Worth the Splurge</div>
+                        <p class="uh-tip-text">The Brown Palace costs more than most Denver hotels. It's also the only place where you sleep in rooms where world leaders have slept. For proposals, anniversaries, or milestone birthdays, the extra cost delivers real meaning.</p>
+                    </div>
+                </div>
+            </article>
+
+            <!-- ART HOTELS SECTION -->
+            <div class="uh-section-header">
+                <h2>Art Hotels</h2>
+                <p>Museums you can sleep in</p>
+            </div>
+
+            <!-- Hotel 3: The Art -->
+            <article class="uh-hotel-card" id="art-hotel">
+                <div class="uh-hotel-header">
+                    <div class="uh-hotel-top">
+                        <h3 class="uh-hotel-name">The Art Hotel</h3>
+                        <div class="uh-hotel-price">
+                            <div class="uh-price-value">$200–350</div>
+                            <div class="uh-price-label">per night</div>
+                        </div>
+                    </div>
+                    <div class="uh-hotel-tags">
+                        <span class="uh-tag vibe">Modern Art Gallery</span>
+                        <span class="uh-tag location">Golden Triangle</span>
+                        <span class="uh-tag best">Best for Art Lovers</span>
+                    </div>
+                </div>
+
+                <div class="uh-actions">
+                    <a href="tel:+13035728000" class="uh-action">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                        Call
+                    </a>
+                    <a href="https://www.google.com/maps/place/The+Art+Hotel/@39.7365,-104.9893,17z/" class="uh-action" target="_blank" rel="noopener">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                        Directions
+                    </a>
+                    <a href="https://www.thearthotel.com" class="uh-action" target="_blank" rel="noopener">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                        Book
+                    </a>
+                </div>
+
+                <div class="uh-details">
+                    <p class="uh-description">The Art Hotel works like a museum you sleep in. The ceiling at the entrance has 22,000 LED lights that pulse and shift. Inside, art fills every floor—this isn't random lobby stuff, it's a real collection that changes over time. Condé Nast ranked it among the 25 best hotels in the world.</p>
+
+                    <div class="uh-highlights">
+                        <div class="uh-highlight">
+                            <span class="uh-highlight-icon">🎨</span>
+                            <div>
+                                <span class="uh-highlight-label">Art</span>
+                                <span class="uh-highlight-text">Every floor, real collection</span>
+                            </div>
+                        </div>
+                        <div class="uh-highlight">
+                            <span class="uh-highlight-icon">🏛️</span>
+                            <div>
+                                <span class="uh-highlight-label">Near</span>
+                                <span class="uh-highlight-text">Denver Art Museum</span>
+                            </div>
+                        </div>
+                        <div class="uh-highlight">
+                            <span class="uh-highlight-icon">🔥</span>
+                            <div>
+                                <span class="uh-highlight-label">Rooftop</span>
+                                <span class="uh-highlight-text">Fire bar + city views</span>
+                            </div>
+                        </div>
+                        <div class="uh-highlight">
+                            <span class="uh-highlight-icon">💡</span>
+                            <div>
+                                <span class="uh-highlight-label">Entry</span>
+                                <span class="uh-highlight-text">22,000 LED lights</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="uh-instagram">
+                        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DQ994rqj92C/" data-instgrm-version="14"></blockquote>
+                    </div>
+
+                    <div class="uh-tip">
+                        <div class="uh-tip-label">Pro Tip</div>
+                        <p class="uh-tip-text">Take the stairs to see art on every floor. Staff can guide you through the pieces. The Golden Triangle location puts you next to Denver's best museums—perfect for culture trips.</p>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Hotel 4: Renaissance -->
+            <article class="uh-hotel-card" id="renaissance">
+                <div class="uh-hotel-header">
+                    <div class="uh-hotel-top">
+                        <h3 class="uh-hotel-name">Renaissance Denver Downtown</h3>
+                        <div class="uh-hotel-price">
+                            <div class="uh-price-value">$180–280</div>
+                            <div class="uh-price-label">per night</div>
+                        </div>
+                    </div>
+                    <div class="uh-hotel-tags">
+                        <span class="uh-tag vibe">Grand Bank Building</span>
+                        <span class="uh-tag location">Downtown</span>
+                        <span class="uh-tag best">Best for Architecture</span>
+                    </div>
+                </div>
+
+                <div class="uh-actions">
+                    <a href="tel:+13038678000" class="uh-action">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                        Call
+                    </a>
+                    <a href="https://www.google.com/maps/place/Renaissance+Denver+Downtown/@39.7478,-104.9927,17z/" class="uh-action" target="_blank" rel="noopener">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                        Directions
+                    </a>
+                    <a href="https://www.marriott.com/hotels/travel/denrd-renaissance-denver-downtown-city-center-hotel/" class="uh-action" target="_blank" rel="noopener">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                        Book
+                    </a>
+                </div>
+
+                <div class="uh-details">
+                    <p class="uh-description">The Denver Post called the lobby "the most pretty room in Denver." The building was Colorado National Bank until 1958. High ceilings, fancy details, and 16 wall murals by western artist Allen Tupper True painted in the 1930s. Three old bank vaults can be rented for private dinners.</p>
+
+                    <div class="uh-highlights">
+                        <div class="uh-highlight">
+                            <span class="uh-highlight-icon">🖼️</span>
+                            <div>
+                                <span class="uh-highlight-label">Art</span>
+                                <span class="uh-highlight-text">16 original 1930s murals</span>
+                            </div>
+                        </div>
+                        <div class="uh-highlight">
+                            <span class="uh-highlight-icon">🔐</span>
+                            <div>
+                                <span class="uh-highlight-label">Unique</span>
+                                <span class="uh-highlight-text">Bank vault dinners</span>
+                            </div>
+                        </div>
+                        <div class="uh-highlight">
+                            <span class="uh-highlight-icon">🍽️</span>
+                            <div>
+                                <span class="uh-highlight-label">Restaurant</span>
+                                <span class="uh-highlight-text">Range (local menu)</span>
+                            </div>
+                        </div>
+                        <div class="uh-highlight">
+                            <span class="uh-highlight-icon">🚶</span>
+                            <div>
+                                <span class="uh-highlight-label">Near</span>
+                                <span class="uh-highlight-text">1 block to Larimer Sq</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="uh-instagram">
+                        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DRu1a1Uk_Jx/" data-instgrm-version="14"></blockquote>
+                    </div>
+
+                    <div class="uh-tip gold">
+                        <div class="uh-tip-label">Don't Miss</div>
+                        <p class="uh-tip-text">The vault dinners are truly odd. For groups, you can rent an actual bank vault for your meal. Steel doors, safety boxes on the walls—eating there feels like a movie scene.</p>
+                    </div>
+                </div>
+            </article>
+
+            <!-- BOUTIQUE HOTELS SECTION -->
+            <div class="uh-section-header">
+                <h2>Boutique Hotels</h2>
+                <p>Character and charm without chain hotel vibes</p>
+            </div>
+
+            <!-- Hotel 5: Teatro -->
+            <article class="uh-hotel-card" id="teatro">
+                <div class="uh-hotel-header">
+                    <div class="uh-hotel-top">
+                        <h3 class="uh-hotel-name">Hotel Teatro</h3>
+                        <div class="uh-hotel-price">
+                            <div class="uh-price-value">$200–350</div>
+                            <div class="uh-price-label">per night</div>
+                        </div>
+                    </div>
+                    <div class="uh-hotel-tags">
+                        <span class="uh-tag vibe">Classy Boutique</span>
+                        <span class="uh-tag location">Theater District</span>
+                        <span class="uh-tag best">Best for Show Nights</span>
+                    </div>
+                </div>
+
+                <div class="uh-actions">
+                    <a href="tel:+13032281100" class="uh-action">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                        Call
+                    </a>
+                    <a href="https://www.google.com/maps/place/Hotel+Teatro/@39.7437,-104.9963,17z/" class="uh-action" target="_blank" rel="noopener">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                        Directions
+                    </a>
+                    <a href="https://www.hotelteatro.com" class="uh-action" target="_blank" rel="noopener">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                        Book
+                    </a>
+                </div>
+
+                <div class="uh-details">
+                    <p class="uh-description">Denver's first boutique hotel, opened in 1998 in the old Tramway Building. Before Teatro, Denver had mostly chains. High ceilings with original trim, rich leather chairs, warm lights. Upscale without being stiff—you can wear jeans and feel fine.</p>
+
+                    <div class="uh-highlights">
+                        <div class="uh-highlight">
+                            <span class="uh-highlight-icon">🎭</span>
+                            <div>
+                                <span class="uh-highlight-label">Location</span>
+                                <span class="uh-highlight-text">Steps from DCPA</span>
+                            </div>
+                        </div>
+                        <div class="uh-highlight">
+                            <span class="uh-highlight-icon">🍽️</span>
+                            <div>
+                                <span class="uh-highlight-label">Restaurant</span>
+                                <span class="uh-highlight-text">The Nickel (seasonal)</span>
+                            </div>
+                        </div>
+                        <div class="uh-highlight">
+                            <span class="uh-highlight-icon">☕</span>
+                            <div>
+                                <span class="uh-highlight-label">Coffee</span>
+                                <span class="uh-highlight-text">House-roasted</span>
+                            </div>
+                        </div>
+                        <div class="uh-highlight">
+                            <span class="uh-highlight-icon">🥃</span>
+                            <div>
+                                <span class="uh-highlight-label">Bar</span>
+                                <span class="uh-highlight-text">House-aged spirits</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="uh-instagram">
+                        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DPPBtcjD3aA/" data-instgrm-version="14"></blockquote>
+                    </div>
+
+                    <div class="uh-tip blue">
+                        <div class="uh-tip-label">Perfect Evening</div>
+                        <p class="uh-tip-text">See a show at Denver Center for the Arts, walk across the street, have dinner at The Nickel. No driving, no stress.</p>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Hotel 6: Monaco -->
+            <article class="uh-hotel-card" id="monaco">
+                <div class="uh-hotel-header">
+                    <div class="uh-hotel-top">
+                        <h3 class="uh-hotel-name">Kimpton Hotel Monaco</h3>
+                        <div class="uh-hotel-price">
+                            <div class="uh-price-value">$200–300</div>
+                            <div class="uh-price-label">per night</div>
+                        </div>
+                    </div>
+                    <div class="uh-hotel-tags">
+                        <span class="uh-tag vibe">Colorful & Fun</span>
+                        <span class="uh-tag location">Downtown</span>
+                        <span class="uh-tag best">Best for Nightlife</span>
+                    </div>
+                </div>
+
+                <div class="uh-actions">
+                    <a href="tel:+13032961717" class="uh-action">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                        Call
+                    </a>
+                    <a href="https://www.google.com/maps/place/Kimpton+Hotel+Monaco+Denver/@39.7469,-104.9925,17z/" class="uh-action" target="_blank" rel="noopener">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                        Directions
+                    </a>
+                    <a href="https://www.monaco-denver.com" class="uh-action" target="_blank" rel="noopener">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                        Book
+                    </a>
+                </div>
+
+                <div class="uh-details">
+                    <p class="uh-description">U.S. News calls it one of Denver's best, but the vibe feels playful, not fancy. Bright colors, bold patterns, fun furniture. The opposite of boring hotel beige. Free wine hour from 5-6pm daily—a good way to meet people and shift from day mode to night mode.</p>
+
+                    <div class="uh-highlights">
+                        <div class="uh-highlight">
+                            <span class="uh-highlight-icon">🍷</span>
+                            <div>
+                                <span class="uh-highlight-label">Free</span>
+                                <span class="uh-highlight-text">Wine hour 5-6pm daily</span>
+                            </div>
+                        </div>
+                        <div class="uh-highlight">
+                            <span class="uh-highlight-icon">🐕</span>
+                            <div>
+                                <span class="uh-highlight-label">Pet Policy</span>
+                                <span class="uh-highlight-text">No fees, no size limits</span>
+                            </div>
+                        </div>
+                        <div class="uh-highlight">
+                            <span class="uh-highlight-icon">🍝</span>
+                            <div>
+                                <span class="uh-highlight-label">Restaurant</span>
+                                <span class="uh-highlight-text">Panzano (Italian)</span>
+                            </div>
+                        </div>
+                        <div class="uh-highlight">
+                            <span class="uh-highlight-icon">🚶</span>
+                            <div>
+                                <span class="uh-highlight-label">Walk to</span>
+                                <span class="uh-highlight-text">LoDo bars, Coors Field</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="uh-instagram">
+                        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DGiyszrNqUE/" data-instgrm-version="14"></blockquote>
+                    </div>
+
+                    <div class="uh-tip green">
+                        <div class="uh-tip-label">LoDo Location</div>
+                        <p class="uh-tip-text">LoDo location puts you in Denver's nightlife center. Baseball at Coors Field, comedy clubs, live music, late-night food—all within walking range.</p>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Hotel 7: Magnolia -->
+            <article class="uh-hotel-card" id="magnolia">
+                <div class="uh-hotel-header">
+                    <div class="uh-hotel-top">
+                        <h3 class="uh-hotel-name">Magnolia Hotel Denver</h3>
+                        <div class="uh-hotel-price">
+                            <div class="uh-price-value">$180–280</div>
+                            <div class="uh-price-label">per night</div>
+                        </div>
+                    </div>
+                    <div class="uh-hotel-tags">
+                        <span class="uh-tag vibe">Cozy Historic</span>
+                        <span class="uh-tag location">Downtown</span>
+                        <span class="uh-tag">Since 1911</span>
+                        <span class="uh-tag best">Best for Couples</span>
+                    </div>
+                </div>
+
+                <div class="uh-actions">
+                    <a href="tel:+13036071000" class="uh-action">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                        Call
+                    </a>
+                    <a href="https://www.google.com/maps/place/Magnolia+Hotel+Denver/@39.7468,-104.9903,17z/" class="uh-action" target="_blank" rel="noopener">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                        Directions
+                    </a>
+                    <a href="https://www.magnoliahotels.com/denver" class="uh-action" target="_blank" rel="noopener">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                        Book
+                    </a>
+                </div>
+
+                <div class="uh-details">
+                    <p class="uh-description">The 1911 First National Bank building with high ceilings, brick work, and a corner clock from when 17th Street was Denver's "Wall Street." Two things set Magnolia apart: big soaking tubs in many rooms, and warm cookies with milk from 8-10pm every night.</p>
+
+                    <div class="uh-highlights">
+                        <div class="uh-highlight">
+                            <span class="uh-highlight-icon">🍪</span>
+                            <div>
+                                <span class="uh-highlight-label">Nightly</span>
+                                <span class="uh-highlight-text">Cookies & milk 8-10pm</span>
+                            </div>
+                        </div>
+                        <div class="uh-highlight">
+                            <span class="uh-highlight-icon">🛁</span>
+                            <div>
+                                <span class="uh-highlight-label">Rooms</span>
+                                <span class="uh-highlight-text">Deep soaking tubs</span>
+                            </div>
+                        </div>
+                        <div class="uh-highlight">
+                            <span class="uh-highlight-icon">🥬</span>
+                            <div>
+                                <span class="uh-highlight-label">Restaurant</span>
+                                <span class="uh-highlight-text">Harry's (great sprouts)</span>
+                            </div>
+                        </div>
+                        <div class="uh-highlight">
+                            <span class="uh-highlight-icon">🏛️</span>
+                            <div>
+                                <span class="uh-highlight-label">Building</span>
+                                <span class="uh-highlight-text">1911 landmark</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="uh-instagram">
+                        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DJpqe-CNu8g/" data-instgrm-version="14"></blockquote>
+                    </div>
+
+                    <div class="uh-tip">
+                        <div class="uh-tip-label">Food Tip</div>
+                        <p class="uh-tip-text">Harry's restaurant beats most hotel food. The Brussels sprouts with bacon have fans. Bar seating works for solo diners. Worth eating there even if you stay somewhere else.</p>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Hotel 8: Warwick -->
+            <article class="uh-hotel-card" id="warwick">
+                <div class="uh-hotel-header">
+                    <div class="uh-hotel-top">
+                        <h3 class="uh-hotel-name">The Warwick Denver</h3>
+                        <div class="uh-hotel-price">
+                            <div class="uh-price-value">$170–250</div>
+                            <div class="uh-price-label">per night</div>
+                        </div>
+                    </div>
+                    <div class="uh-hotel-tags">
+                        <span class="uh-tag vibe">Modern Rooftop Pool</span>
+                        <span class="uh-tag location">Uptown</span>
+                        <span class="uh-tag best">Best for Local Feel</span>
+                    </div>
+                </div>
+
+                <div class="uh-actions">
+                    <a href="tel:+13038619000" class="uh-action">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                        Call
+                    </a>
+                    <a href="https://www.google.com/maps/place/The+Warwick+Denver/@39.7457,-104.9795,17z/" class="uh-action" target="_blank" rel="noopener">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                        Directions
+                    </a>
+                    <a href="https://www.warwickhotels.com/warwick-denver" class="uh-action" target="_blank" rel="noopener">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                        Book
+                    </a>
+                </div>
+
+                <div class="uh-details">
+                    <p class="uh-description">The only hotel in Uptown—you get a different Denver than the usual tourist zones. Walk to dinner at places where locals eat. Shop at stores without tourist prices. Many rooms have floor-to-ceiling windows and private patios. The heated rooftop pool offers sunset views over the mountains.</p>
+
+                    <div class="uh-highlights">
+                        <div class="uh-highlight">
+                            <span class="uh-highlight-icon">🏊</span>
+                            <div>
+                                <span class="uh-highlight-label">Pool</span>
+                                <span class="uh-highlight-text">Heated rooftop + views</span>
+                            </div>
+                        </div>
+                        <div class="uh-highlight">
+                            <span class="uh-highlight-icon">🌅</span>
+                            <div>
+                                <span class="uh-highlight-label">Views</span>
+                                <span class="uh-highlight-text">Sunset over mountains</span>
+                            </div>
+                        </div>
+                        <div class="uh-highlight">
+                            <span class="uh-highlight-icon">🐙</span>
+                            <div>
+                                <span class="uh-highlight-label">Restaurant</span>
+                                <span class="uh-highlight-text">Gattara (charred octopus)</span>
+                            </div>
+                        </div>
+                        <div class="uh-highlight">
+                            <span class="uh-highlight-icon">📍</span>
+                            <div>
+                                <span class="uh-highlight-label">Vibe</span>
+                                <span class="uh-highlight-text">Local neighborhood</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="uh-instagram">
+                        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DPjy7gfic7u/" data-instgrm-version="14"></blockquote>
+                    </div>
+
+                    <div class="uh-tip blue">
+                        <div class="uh-tip-label">Different Denver</div>
+                        <p class="uh-tip-text">Uptown sits 15 minutes by foot from downtown. You trade central location for a quieter area with its own vibe. For repeat visitors wanting something new, the Warwick fits.</p>
+                    </div>
+                </div>
+            </article>
+
+            <!-- BUDGET SECTION -->
+            <div class="uh-section-header">
+                <h2>Budget Option</h2>
+                <p>Unique doesn't have to mean expensive</p>
+            </div>
+
+            <!-- Hotel 9: Ember -->
+            <article class="uh-hotel-card" id="ember">
+                <div class="uh-hotel-header">
+                    <div class="uh-hotel-top">
+                        <h3 class="uh-hotel-name">Ember Hostel</h3>
+                        <div class="uh-hotel-price">
+                            <div class="uh-price-value">$45–120</div>
+                            <div class="uh-price-label">bunk / private</div>
+                        </div>
+                    </div>
+                    <div class="uh-hotel-tags">
+                        <span class="uh-tag vibe">Mansion Hostel</span>
+                        <span class="uh-tag location">Capitol Hill</span>
+                        <span class="uh-tag best">Best for Budget</span>
+                        <span class="uh-tag">USA's Best Hostel</span>
+                    </div>
+                </div>
+
+                <div class="uh-actions">
+                    <a href="tel:+17202956778" class="uh-action">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                        Call
+                    </a>
+                    <a href="https://www.google.com/maps/place/Ember+Hostel/@39.7332,-104.9795,17z/" class="uh-action" target="_blank" rel="noopener">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                        Directions
+                    </a>
+                    <a href="https://www.emberhostel.com" class="uh-action" target="_blank" rel="noopener">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                        Book
+                    </a>
+                </div>
+
+                <div class="uh-details">
+                    <p class="uh-description">Winner of "Best Hostel in the USA." This isn't a grimy backpacker spot—it's a 9,000 sq ft mansion turned boutique hostel. Common areas rival mid-range hotels: leather couches, wood accents, a yard with fire pit. Comfy bunks with nice bedding, rainfall showers. The vibe lands between summer camp and boutique hotel.</p>
+
+                    <div class="uh-highlights">
+                        <div class="uh-highlight">
+                            <span class="uh-highlight-icon">🏠</span>
+                            <div>
+                                <span class="uh-highlight-label">Building</span>
+                                <span class="uh-highlight-text">9,000 sq ft mansion</span>
+                            </div>
+                        </div>
+                        <div class="uh-highlight">
+                            <span class="uh-highlight-icon">🔥</span>
+                            <div>
+                                <span class="uh-highlight-label">Outdoor</span>
+                                <span class="uh-highlight-text">Yard with fire pit</span>
+                            </div>
+                        </div>
+                        <div class="uh-highlight">
+                            <span class="uh-highlight-icon">🚿</span>
+                            <div>
+                                <span class="uh-highlight-label">Bathrooms</span>
+                                <span class="uh-highlight-text">Rainfall showers</span>
+                            </div>
+                        </div>
+                        <div class="uh-highlight">
+                            <span class="uh-highlight-icon">🚶</span>
+                            <div>
+                                <span class="uh-highlight-label">Near</span>
+                                <span class="uh-highlight-text">Capitol, Art Museum</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="uh-instagram">
+                        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/C6SXATBs2Q_/" data-instgrm-version="14"></blockquote>
+                    </div>
+
+                    <div class="uh-tip green">
+                        <div class="uh-tip-label">Budget Math</div>
+                        <p class="uh-tip-text">At $45/night, a week costs less than two nights downtown. For solo trips, the social aspect adds value beyond cheap beds. Private rooms at $120 if bunks aren't for you.</p>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Comparison Table -->
+            <section class="uh-table-section" id="comparison">
+                <h2>At a Glance</h2>
+                <table class="uh-table">
+                    <thead>
+                        <tr>
+                            <th>Hotel</th>
+                            <th>Vibe</th>
+                            <th>Best For</th>
+                            <th>Price</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><span class="uh-table-name">Crawford</span></td>
+                            <td>Train station</td>
+                            <td>History, transit</td>
+                            <td>$250–400</td>
+                        </tr>
+                        <tr>
+                            <td><span class="uh-table-name">Brown Palace</span></td>
+                            <td>1892 luxury</td>
+                            <td>Special events</td>
+                            <td>$300–500</td>
+                        </tr>
+                        <tr>
+                            <td><span class="uh-table-name">The Art</span></td>
+                            <td>Gallery hotel</td>
+                            <td>Art & culture</td>
+                            <td>$200–350</td>
+                        </tr>
+                        <tr>
+                            <td><span class="uh-table-name">Renaissance</span></td>
+                            <td>Bank building</td>
+                            <td>Architecture</td>
+                            <td>$180–280</td>
+                        </tr>
+                        <tr>
+                            <td><span class="uh-table-name">Teatro</span></td>
+                            <td>Classy boutique</td>
+                            <td>Show nights</td>
+                            <td>$200–350</td>
+                        </tr>
+                        <tr>
+                            <td><span class="uh-table-name">Monaco</span></td>
+                            <td>Colorful + fun</td>
+                            <td>Nightlife</td>
+                            <td>$200–300</td>
+                        </tr>
+                        <tr>
+                            <td><span class="uh-table-name">Magnolia</span></td>
+                            <td>Cozy historic</td>
+                            <td>Couples</td>
+                            <td>$180–280</td>
+                        </tr>
+                        <tr>
+                            <td><span class="uh-table-name">Warwick</span></td>
+                            <td>Rooftop pool</td>
+                            <td>Local vibe</td>
+                            <td>$170–250</td>
+                        </tr>
+                        <tr>
+                            <td><span class="uh-table-name">Ember Hostel</span></td>
+                            <td>Mansion hostel</td>
+                            <td>Budget</td>
+                            <td>$45–120</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- Quick Picks -->
+            <section class="uh-table-section">
+                <h2>Quick Picks</h2>
+                <ul style="list-style: none; padding: 0; margin: 0;">
+                    <li style="padding: 8px 0; border-bottom: 1px solid #f3f4f6;"><strong>Best for special events:</strong> Brown Palace—tea service, brunch, historic weight</li>
+                    <li style="padding: 8px 0; border-bottom: 1px solid #f3f4f6;"><strong>Best for art & culture:</strong> The Art Hotel—museum district, living gallery</li>
+                    <li style="padding: 8px 0; border-bottom: 1px solid #f3f4f6;"><strong>Best for nightlife:</strong> Kimpton Monaco—free wine, LoDo location</li>
+                    <li style="padding: 8px 0; border-bottom: 1px solid #f3f4f6;"><strong>Best for local feel:</strong> Warwick—Uptown neighborhood, rooftop pool</li>
+                    <li style="padding: 8px 0; border-bottom: 1px solid #f3f4f6;"><strong>Best for transit:</strong> Crawford—train to airport, no car needed</li>
+                    <li style="padding: 8px 0;"><strong>Best for budget:</strong> Ember Hostel—mansion vibes at $45/night</li>
+                </ul>
+            </section>
+
+            <!-- FAQ -->
+            <section class="uh-faq">
+                <h2>Frequently Asked Questions</h2>
+                <div class="uh-faq-item">
+                    <h3 class="uh-faq-q">What is the most unique hotel in Denver?</h3>
+                    <p class="uh-faq-a">The Crawford at Union Station is most unique for its setting—inside a working 1881 train station. The Art Hotel is most unique for design with its 22,000 LED lights and art on every floor. Brown Palace is most unique for history, having hosted every president since Teddy Roosevelt.</p>
+                </div>
+                <div class="uh-faq-item">
+                    <h3 class="uh-faq-q">What is the oldest hotel in Denver?</h3>
+                    <p class="uh-faq-a">The Brown Palace opened in 1892 and has run ever since. The eight-story atrium and stained glass ceiling are still there from day one. It's one of the few grand old hotels still running as planned.</p>
+                </div>
+                <div class="uh-faq-item">
+                    <h3 class="uh-faq-q">Are there cheap unique hotels in Denver?</h3>
+                    <p class="uh-faq-a">Ember Hostel has bunks for $45-55/night in a mansion that won "Best Hostel in the USA." Private rooms cost $120. For hotels, Warwick and Magnolia drop to $150-180 during slow times.</p>
+                </div>
+                <div class="uh-faq-item">
+                    <h3 class="uh-faq-q">Which Denver hotel has the best food?</h3>
+                    <p class="uh-faq-a">Hotel Teatro's The Nickel gets praise for its changing menu and house coffee. The Crawford has Union Station's spots like Ultreia. Brown Palace has Palace Arms for fine dining. Harry's at Magnolia beats most hotel food.</p>
+                </div>
+                <div class="uh-faq-item">
+                    <h3 class="uh-faq-q">Which Denver hotel has the best views?</h3>
+                    <p class="uh-faq-a">The Art Hotel's Fire rooftop has city and mountain views. The Warwick's rooftop pool shows sunset over the peaks. For room views, high floors at the Crawford look over Union Station's grand hall.</p>
+                </div>
+                <div class="uh-faq-item">
+                    <h3 class="uh-faq-q">What is the most romantic hotel in Denver?</h3>
+                    <p class="uh-faq-a">Brown Palace for classic romance with tea and champagne. Magnolia for cozy vibes with tubs and cookies. Crawford's Pullman rooms create intimate train-style spaces. Monaco adds fun with bright design and wine hours.</p>
+                </div>
+            </section>
+
+            <!-- Related Articles -->
+            <section class="uh-related">
+                <h2>Related Articles</h2>
+                <ul>
+                    <li><a href="/denver/where-to-stay/">Where to Stay in Denver</a></li>
+                    <li><a href="/denver/romantic-fireplace-hotels/">Romantic Fireplace Hotels in Denver</a></li>
+                    <li><a href="/aurora/unique-hotels/">Unique Hotels in Aurora</a></li>
+                    <li><a href="/denver/lodo/">LoDo Neighborhood Guide</a></li>
+                    <li><a href="/denver/union-station/">Union Station Guide</a></li>
+                </ul>
+            </section>
+
+        </div>
     </main>
+
+    <!-- Sticky Footer -->
+    <div class="uh-sticky-footer">
+        <div class="uh-sticky-inner">
+            <a href="#comparison" class="uh-sticky-btn secondary">
+                <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/></svg>
+                Compare
+            </a>
+            <a href="tel:+17204603700" class="uh-sticky-btn primary">
+                <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                Call Crawford
+            </a>
+        </div>
+    </div>
 
     <footer class="site-footer" role="contentinfo">
         <div class="footer-container">
             <div class="footer-content">
                 <div class="footer-section">
                     <h3>Denver Sam</h3>
-                    <p>Your local guide to Colorado. Helping travelers discover the best of the Centennial State.</p>
+                    <p>Your local guide to Colorado.</p>
                 </div>
-
                 <div class="footer-section">
                     <h3>Popular Cities</h3>
                     <ul role="list">
@@ -425,12 +1505,9 @@
                         <li><a href="/estes-park">Estes Park</a></li>
                         <li><a href="/boulder">Boulder</a></li>
                         <li><a href="/colorado-springs">Colorado Springs</a></li>
-                        <li><a href="/vail">Vail</a></li>
                     </ul>
                 </div>
-
             </div>
-
             <div class="footer-bottom">
                 <p><a href="/terms-of-service" style="color: inherit; text-decoration: underline;">Terms of Service</a> | <a href="/privacy-policy" style="color: inherit; text-decoration: underline;">Privacy Policy</a></p>
                 <p>&copy; 2026 Denver Sam.</p>
@@ -440,5 +1517,16 @@
 
     <script async src="//www.instagram.com/embed.js"></script>
     <script src="/script.js"></script>
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+    </script>
 </body>
 </html>
