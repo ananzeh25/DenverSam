@@ -66,7 +66,7 @@ When limits are exceeded:
 | `title` | Headline text |
 | `source` | News outlet name |
 | `date` | Publication date (YYYY-MM-DD) |
-| `category` | For filtering (weather, traffic, local, world, events, sports, videos) |
+| `category` | For filtering (weather, traffic, local, national, world, events, sports, videos) |
 | `link` | External article URL |
 | `type` | **"editor"** or **"auto"** |
 | `addedAt` | ISO timestamp when added |
