@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Denver events calendar. Concerts, festivals, markets, and things to do in Denver, Colorado.">
+    <link rel="canonical" href="https://denversam.com/events/">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <title>Denver Events Calendar | Denver Sam</title>
+
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-LLL4VPHMHH"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-LLL4VPHMHH');
+        gtag('config', 'GT-5N2922J');
+    </script>
+
+    <link rel="stylesheet" href="/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        /* Events Page Styles */
+
+        /* Pastel badge colors */
+        .ev-badge-blue { background: #dbeafe; color: #1e40af; }
+        .ev-badge-purple { background: #ede9fe; color: #5b21b6; }
+        .ev-badge-amber { background: #fef3c7; color: #92400e; }
+        .ev-badge-green { background: #dcfce7; color: #166534; }
+        .ev-badge-pink { background: #fce7f3; color: #9d174d; }
+
+        /* Filter Tabs - News style underline */
+        .ev-filter-tabs {
+            display: flex;
+            gap: 0;
+            padding: 0 20px;
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+            background: #fff;
+            border-bottom: 1px solid #e5e7eb;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .ev-filter-tabs::-webkit-scrollbar {
+            display: none;
+        }
+        .ev-filter-tab {
+            padding: 14px 16px;
+            border: none;
+            border-bottom: 2px solid transparent;
+            background: transparent;
+            cursor: pointer;
+            font-size: 0.9rem;
+            font-weight: 500;
+            white-space: nowrap;
+            color: #6b7280;
+            transition: all 0.2s;
+        }
+        .ev-filter-tab:hover {
+            color: #1f2937;
+        }
+        .ev-filter-tab.active {
+            color: #0369a1;
+            border-bottom-color: #0369a1;
+        }
+
+        /* Events Section */
+        .ev-events-section {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 24px 20px 40px;
+        }
+
+        /* Events Grid */
+        .ev-events-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 16px;
+        }
+        @media (max-width: 1024px) {
+            .ev-events-grid { grid-template-columns: repeat(2, 1fr); }
+        }
+        @media (max-width: 600px) {
+            .ev-events-grid { grid-template-columns: 1fr; }
+        }
+
+        /* Event Card */
+        .ev-event-card {
+            background: #fff;
+            border-radius: 10px;
+            padding: 14px;
+            text-decoration: none;
+            color: inherit;
+            border: 1px solid #e5e7eb;
+            transition: all 0.2s ease;
+            display: flex;
+            gap: 12px;
+            align-items: flex-start;
+        }
+        .ev-event-card:hover {
+            border-color: #0369a1;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+        }
+
+        /* Date Badge */
+        .ev-date-badge {
+            min-width: 48px;
+            padding: 6px 8px;
+            border-radius: 6px;
+            text-align: center;
+            flex-shrink: 0;
+        }
+        .ev-date-badge .ev-badge-month {
+            font-size: 0.6rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.02em;
+        }
+        .ev-date-badge .ev-badge-day {
+            font-size: 1.1rem;
+            font-weight: 800;
+            line-height: 1.1;
+        }
+        .ev-date-badge .ev-badge-weekday {
+            font-size: 0.55rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            opacity: 0.8;
+        }
+
+        /* Card Content */
+        .ev-event-content {
+            flex: 1;
+            min-width: 0;
+        }
+        .ev-event-content h3 {
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: #1f2937;
+            margin: 0 0 4px;
+            line-height: 1.3;
+        }
+        .ev-event-details {
+            font-size: 0.75rem;
+            color: #6b7280;
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+        }
+        .ev-event-details span {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        .ev-event-details svg {
+            width: 12px;
+            height: 12px;
+            opacity: 0.5;
+            flex-shrink: 0;
+        }
+
+        /* Empty state */
+        .ev-empty {
+            text-align: center;
+            padding: 40px 20px;
+            color: #6b7280;
+        }
+    </style>
+</head>
+<body>
+    <a class="skip-link visually-hidden" href="#main-content">Skip to main content</a>
+
+    <header class="site-header" role="banner">
+        <div class="header-container">
+            <a href="/" class="site-logo" aria-label="Denver Sam - Home">DENVER SAM</a>
+            <nav class="main-nav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="/denver">Denver</a></li>
+                    <li><a href="/estes-park">Estes Park</a></li>
+                    <li><a href="/boulder">Boulder</a></li>
+                    <li><a href="/cities/">All Cities</a></li>
+                </ul>
+            </nav>
+            <button class="mobile-menu-toggle" aria-label="Open mobile menu" aria-expanded="false" aria-controls="mobile-menu"><span aria-hidden="true">☰</span></button>
+        </div>
+        <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation" aria-hidden="true">
+            <button class="mobile-menu-close" aria-label="Close mobile menu"><span aria-hidden="true">×</span></button>
+            <div class="mobile-menu-content">
+                <nav><ul role="list">
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/denver">Denver</a></li>
+                    <li><a href="/events/">Events</a></li>
+                    <li><a href="/estes-park">Estes Park</a></li>
+                    <li><a href="/boulder">Boulder</a></li>
+                </ul></nav>
+            </div>
+        </nav>
+    </header>
+
+    <main class="site-main" id="main-content" role="main">
+        <section class="hero-section" style="padding: 60px 20px;">
+            <div class="hero-container">
+                <h1 class="hero-title">Denver Events</h1>
+                <p class="hero-subtitle">Concerts, festivals, markets & things to do</p>
+            </div>
+        </section>
+
+        <!--
+            EVENTS PAGE
+            Documentation: docs/events.md
+            Read docs/events.md before making changes.
+        -->
+
+        <!-- Filter Tabs -->
+        <div class="ev-filter-tabs">
+            <button class="ev-filter-tab active" data-filter="all">All</button>
+            <button class="ev-filter-tab" data-filter="free">Free</button>
+            <button class="ev-filter-tab" data-filter="concert">Concerts</button>
+            <button class="ev-filter-tab" data-filter="market">Markets</button>
+            <button class="ev-filter-tab" data-filter="holiday">Holiday</button>
+            <button class="ev-filter-tab" data-filter="theater">Theater</button>
+            <button class="ev-filter-tab" data-filter="family">Family</button>
+        </div>
+
+        <!-- Events Grid -->
+        <section class="ev-events-section">
+            <div class="ev-events-grid" id="all-events-container">
+                <!-- Events loaded by JavaScript -->
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Denver Sam</h3>
+                    <p>Your local guide to Colorado.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const container = document.getElementById('all-events-container');
+            const filterTabs = document.querySelectorAll('.ev-filter-tab');
+            let allEvents = [];
+
+            // Badge color rotation
+            const badgeColors = ['ev-badge-blue', 'ev-badge-purple', 'ev-badge-amber', 'ev-badge-green', 'ev-badge-pink'];
+
+            function getBadgeColor(index) {
+                return badgeColors[index % badgeColors.length];
+            }
+
+            function renderEventCard(event, index) {
+                const eventDate = new Date(event.date);
+                const month = eventDate.toLocaleDateString('en-US', { month: 'short' });
+                const day = eventDate.getDate();
+                const weekday = eventDate.toLocaleDateString('en-US', { weekday: 'short' });
+                const isExternal = event.link.startsWith('http');
+                const badgeColor = getBadgeColor(index);
+
+                // Handle multi-day events
+                let dayDisplay = day.toString();
+                let weekdayDisplay = weekday;
+                if (event.endDate) {
+                    const endDate = new Date(event.endDate);
+                    const endDay = endDate.getDate();
+                    if (endDay !== day) {
+                        dayDisplay = `${day}-${endDay}`;
+                        weekdayDisplay = 'Multi';
+                    }
+                }
+
+                return `
+                    <a href="${event.link}" class="ev-event-card" ${isExternal ? 'target="_blank" rel="noopener"' : ''}
+                       onclick="trackEventClick('${event.title.replace(/'/g, "\\'")}', '${event.category}')">
+                        <div class="ev-date-badge ${badgeColor}">
+                            <div class="ev-badge-month">${month}</div>
+                            <div class="ev-badge-day">${dayDisplay}</div>
+                            <div class="ev-badge-weekday">${weekdayDisplay}</div>
+                        </div>
+                        <div class="ev-event-content">
+                            <h3>${event.title}</h3>
+                            <div class="ev-event-details">
+                                <span>
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                                    ${event.description.split(',')[0]}
+                                </span>
+                                <span>
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                                    ${event.location}
+                                </span>
+                            </div>
+                        </div>
+                    </a>
+                `;
+            }
+
+            function renderEvents(events) {
+                if (events.length === 0) {
+                    container.innerHTML = '<div class="ev-empty">No events in this category. Check back soon!</div>';
+                    return;
+                }
+                container.innerHTML = events.map((event, index) => renderEventCard(event, index)).join('');
+            }
+
+            // Track event clicks
+            window.trackEventClick = function(title, category) {
+                if (typeof gtag === 'function') {
+                    gtag('event', 'click', {
+                        'event_category': 'Events',
+                        'event_label': title,
+                        'event_type': category
+                    });
+                }
+            };
+
+            // Filter tab functionality
+            filterTabs.forEach(tab => {
+                tab.addEventListener('click', function() {
+                    filterTabs.forEach(t => t.classList.remove('active'));
+                    this.classList.add('active');
+
+                    const filter = this.dataset.filter;
+                    if (filter === 'all') {
+                        renderEvents(allEvents);
+                    } else {
+                        renderEvents(allEvents.filter(event => event.category === filter));
+                    }
+                });
+            });
+
+            // Hide filter tabs for categories with no events
+            function updateFilterTabs(events) {
+                const categories = new Set(events.map(e => e.category));
+                filterTabs.forEach(tab => {
+                    const filter = tab.dataset.filter;
+                    if (filter !== 'all' && !categories.has(filter)) {
+                        tab.style.display = 'none';
+                    } else {
+                        tab.style.display = '';
+                    }
+                });
+            }
+
+            // Load events
+            fetch('/data/events.json')
+                .then(response => {
+                    if (!response.ok) throw new Error('Failed to load events');
+                    return response.json();
+                })
+                .then(data => {
+                    const today = new Date();
+                    today.setHours(0, 0, 0, 0);
+
+                    allEvents = data.events
+                        .filter(event => {
+                            const eventEnd = event.endDate ? new Date(event.endDate) : new Date(event.date);
+                            return eventEnd >= today;
+                        })
+                        .sort((a, b) => new Date(a.date) - new Date(b.date));
+
+                    if (allEvents.length === 0) {
+                        container.innerHTML = '<div class="ev-empty">No upcoming events. Check back soon!</div>';
+                        return;
+                    }
+
+                    updateFilterTabs(allEvents);
+                    renderEvents(allEvents);
+                })
+                .catch(error => {
+                    console.error('Error loading events:', error);
+                    container.innerHTML = '<div class="ev-empty">Events coming soon</div>';
+                });
+        });
+    </script>
+
+    <!-- Swipe Navigation: any horizontal swipe → home -->
+    <div class="swipe-hint swipe-hint-left" aria-hidden="true">
+        <span>Home</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+    </div>
+    <div class="swipe-hint swipe-hint-right" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+        <span>Home</span>
+    </div>
+    <style>
+        .swipe-hint {
+            position: fixed;
+            top: 50%;
+            transform: translateY(-50%);
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            padding: 12px 8px;
+            background: rgba(0,0,0,0.6);
+            color: #fff;
+            font-size: 0.7rem;
+            font-weight: 500;
+            border-radius: 8px;
+            opacity: 0;
+            transition: opacity 0.3s;
+            pointer-events: none;
+            z-index: 1000;
+        }
+        .swipe-hint svg { width: 16px; height: 16px; }
+        .swipe-hint-left { left: 8px; }
+        .swipe-hint-right { right: 8px; }
+        .swipe-hint.visible { opacity: 1; }
+        @media (min-width: 769px) { .swipe-hint { display: none; } }
+    </style>
+    <script>
+        (function() {
+            // Only enable swipe on actual touch devices (phones, tablets)
+            // This prevents Mac trackpad gestures from triggering navigation
+            if (!window.matchMedia('(pointer: coarse)').matches) return;
+            if (window.innerWidth >= 769) return;
+
+            let startX = 0, startY = 0, distX = 0, distY = 0;
+            const threshold = 80;
+            const hintLeft = document.querySelector('.swipe-hint-left');
+            const hintRight = document.querySelector('.swipe-hint-right');
+
+            document.addEventListener('touchstart', function(e) {
+                startX = e.touches[0].clientX;
+                startY = e.touches[0].clientY;
+            }, { passive: true });
+
+            document.addEventListener('touchmove', function(e) {
+                distX = e.touches[0].clientX - startX;
+                distY = e.touches[0].clientY - startY;
+                if (Math.abs(distX) > 30 && Math.abs(distX) > Math.abs(distY)) {
+                    if (distX < 0) { hintLeft.classList.add('visible'); hintRight.classList.remove('visible'); }
+                    else { hintRight.classList.add('visible'); hintLeft.classList.remove('visible'); }
+                } else {
+                    hintLeft.classList.remove('visible');
+                    hintRight.classList.remove('visible');
+                }
+            }, { passive: true });
+
+            document.addEventListener('touchend', function() {
+                hintLeft.classList.remove('visible');
+                hintRight.classList.remove('visible');
+                if (Math.abs(distX) > threshold && Math.abs(distX) > Math.abs(distY) * 2) {
+                    window.location.href = '/';
+                }
+                distX = 0; distY = 0;
+            }, { passive: true });
+        })();
+    </script>
+</body>
+</html>
