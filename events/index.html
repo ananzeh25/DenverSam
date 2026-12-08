@@ -260,30 +260,46 @@
             }
 
             function renderEventCard(event, index) {
+                const today = new Date();
+                today.setHours(0, 0, 0, 0);
                 const eventDate = new Date(event.date);
-                const month = eventDate.toLocaleDateString('en-US', { month: 'short' });
-                const day = eventDate.getDate();
-                const weekday = eventDate.toLocaleDateString('en-US', { weekday: 'short' });
                 const isExternal = event.link.startsWith('http');
                 const badgeColor = getBadgeColor(index);
 
-                // Handle multi-day events
-                let dayDisplay = day.toString();
-                let weekdayDisplay = weekday;
-                if (event.endDate) {
+                // Check if event has already started (ongoing event)
+                const hasStarted = eventDate < today;
+
+                let monthDisplay, dayDisplay, weekdayDisplay;
+
+                if (hasStarted && event.endDate) {
+                    // Ongoing multi-day event: show "Now thru [end date]"
+                    const endDate = new Date(event.endDate);
+                    const endMonth = endDate.toLocaleDateString('en-US', { month: 'short' });
+                    const endDay = endDate.getDate();
+                    monthDisplay = 'Now';
+                    dayDisplay = `thru`;
+                    weekdayDisplay = `${endMonth} ${endDay}`;
+                } else if (event.endDate) {
+                    // Future multi-day event
                     const endDate = new Date(event.endDate);
                     const endDay = endDate.getDate();
-                    if (endDay !== day) {
-                        dayDisplay = `${day}-${endDay}`;
-                        weekdayDisplay = 'Multi';
-                    }
+                    const month = eventDate.toLocaleDateString('en-US', { month: 'short' });
+                    const day = eventDate.getDate();
+                    monthDisplay = month;
+                    dayDisplay = `${day}-${endDay}`;
+                    weekdayDisplay = 'Multi';
+                } else {
+                    // Single day event
+                    monthDisplay = eventDate.toLocaleDateString('en-US', { month: 'short' });
+                    dayDisplay = eventDate.getDate().toString();
+                    weekdayDisplay = eventDate.toLocaleDateString('en-US', { weekday: 'short' });
                 }
 
                 return `
                     <a href="${event.link}" class="ev-event-card" ${isExternal ? 'target="_blank" rel="noopener"' : ''}
                        onclick="trackEventClick('${event.title.replace(/'/g, "\\'")}', '${event.category}')">
                         <div class="ev-date-badge ${badgeColor}">
-                            <div class="ev-badge-month">${month}</div>
+                            <div class="ev-badge-month">${monthDisplay}</div>
                             <div class="ev-badge-day">${dayDisplay}</div>
                             <div class="ev-badge-weekday">${weekdayDisplay}</div>
                         </div>

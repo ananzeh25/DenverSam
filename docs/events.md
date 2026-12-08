@@ -85,8 +85,20 @@ Located in `/script.js`:
 4. External links open in new tab automatically
 5. Past events auto-hide (no manual cleanup needed)
 
+## Ongoing Events Display
+
+For multi-day events where the start date is in the past, the date badge shows:
+- **"Now"** instead of the past month
+- **"thru"** instead of the day number  
+- **"[Month] [Day]"** showing the end date
+
+Example: An event from Nov 21 - Dec 31 displays as "Now thru Dec 31" (not "Nov 21-31")
+
+**Rule:** Never show past dates in the UI. If an event has started, show when it ends.
+
 ## Notes
 - Category visuals support light/dark mode
 - Hover effects: card lifts, icon scales
 - Events sorted by date (soonest first)
 - Homepage shows max 4 events
+- Ongoing events show "Now thru [end date]" instead of past start dates
