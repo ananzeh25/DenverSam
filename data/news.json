@@ -1,6 +1,18 @@
 {
   "news": [
     {
+      "id": 24,
+      "title": "US Supreme Court Rejects Challenge to Law Improving Conditions at Private ICE Facility",
+      "source": "Reuters",
+      "date": "2026-12-07",
+      "category": "national",
+      "thumbnail": "https://s.yimg.com/ny/api/res/1.2/qH5OKvR3zHbU8HZxMj0Y4w--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyMDA7aD02MzA-/https://media.zenfs.com/en/reuters.com/7fcc02ab1e0673c4c30f8b6b29a51533.jpg",
+      "link": "https://www.yahoo.com/news/us/articles/us-supreme-court-rebuffs-geo-151416463.html",
+      "type": "editor",
+      "addedAt": "2026-12-08T07:00:00.000Z",
+      "expiresAt": "2026-12-13T07:00:00.000Z"
+    },
+    {
       "id": 23,
       "title": "Judge Rules Against Trump Administration on Utah's Kalshi Crackdown",
       "source": "Fox 13",
