@@ -1,6 +1,149 @@
 {
   "events": [
     {
+      "id": 45,
+      "title": "Wintersköl Winter Festival",
+      "description": "Snow sculptures, live music and winter celebrations in Aspen",
+      "location": "Aspen",
+      "date": "2026-12-10",
+      "endDate": "2026-12-13",
+      "category": "festival",
+      "link": "https://aspenchamber.org/events/acra-signature-events/winterskol/"
+    },
+    {
+      "id": 44,
+      "title": "Vail Kris Kringle Market",
+      "description": "Free holiday market with European vendors, Thu-Fri afternoons",
+      "location": "Vail Village",
+      "date": "2026-12-10",
+      "endDate": "2026-12-13",
+      "category": "market",
+      "link": "https://www.vailvacay.com/events/vail-kris-kringle-market"
+    },
+    {
+      "id": 43,
+      "title": "White Christmas: A Tribute to Bing Crosby",
+      "description": "Holiday concert at historic castle venue, $81.20 tickets",
+      "location": "Cherokee Ranch & Castle, Sedalia",
+      "date": "2026-12-10",
+      "category": "concert",
+      "link": "https://cherokeeranch.org/"
+    },
+    {
+      "id": 42,
+      "title": "Granny Dances to a Holiday Drum",
+      "description": "Holiday dance performance by Cleo Parker Robinson Dance",
+      "location": "Denver",
+      "date": "2026-12-11",
+      "category": "theater",
+      "link": "https://cleoparkerdance.org/"
+    },
+    {
+      "id": 41,
+      "title": "Harry Potter: The Exhibition",
+      "description": "Immersive Harry Potter experience with timed admission",
+      "location": "Denver",
+      "date": "2026-12-08",
+      "endDate": "2026-12-11",
+      "category": "family",
+      "link": "https://harrypotterexhibition.com/"
+    },
+    {
+      "id": 40,
+      "title": "The Nutcracker - Colorado Ballet",
+      "description": "Classic holiday ballet with live orchestra, various showtimes",
+      "location": "Ellie Caulkins Opera House",
+      "date": "2026-12-09",
+      "endDate": "2026-12-11",
+      "category": "theater",
+      "link": "https://coloradoballet.org/"
+    },
+    {
+      "id": 39,
+      "title": "An Old-Fashioned Christmas Concert",
+      "description": "Holiday concert in Pueblo, 7 PM",
+      "location": "Pueblo Memorial Hall",
+      "date": "2026-12-11",
+      "category": "concert",
+      "link": "https://www.pueblomemorialhall.com/"
+    },
+    {
+      "id": 38,
+      "title": "A Colorado Christmas - Colorado Symphony",
+      "description": "Holiday concert with Colorado Symphony, 7:30 PM",
+      "location": "Boettcher Hall, Denver",
+      "date": "2026-12-11",
+      "category": "concert",
+      "link": "https://coloradosymphony.org/"
+    },
+    {
+      "id": 37,
+      "title": "A Clay Walker Family Christmas",
+      "description": "Country star Clay Walker holiday show, $46-$111",
+      "location": "Paramount Theatre, Denver",
+      "date": "2026-12-10",
+      "category": "concert",
+      "link": "https://www.paramountdenver.com/"
+    },
+    {
+      "id": 36,
+      "title": "Jonas Brothers: The Burning Up Tour",
+      "description": "Pop concert at Ball Arena, tickets starting at $34",
+      "location": "Ball Arena, Denver",
+      "date": "2026-12-09",
+      "category": "concert",
+      "link": "https://www.ticketmaster.com/"
+    },
+    {
+      "id": 35,
+      "title": "DragonForce: Inhuman Rampage 20th Anniversary",
+      "description": "Power metal concert celebrating 20 years, $54-$71",
+      "location": "Fillmore Auditorium, Denver",
+      "date": "2026-12-08",
+      "category": "concert",
+      "link": "https://www.ticketmaster.com/"
+    },
+    {
+      "id": 34,
+      "title": "Christmas in Color",
+      "description": "Drive-through light show with music, timed admission",
+      "location": "Morrison, Centennial & Federal Heights",
+      "date": "2026-12-08",
+      "endDate": "2026-12-11",
+      "category": "holiday",
+      "link": "https://christmasincolor.net/"
+    },
+    {
+      "id": 33,
+      "title": "Western Wonderland",
+      "description": "Holiday festivities at the National Western Center",
+      "location": "National Western Center, Denver",
+      "date": "2026-12-08",
+      "endDate": "2026-12-11",
+      "category": "holiday",
+      "link": "https://nationalwesterncenter.com/"
+    },
+    {
+      "id": 32,
+      "title": "Zoo Lights",
+      "description": "2 million lights, animal lanterns, timed evening admission",
+      "location": "Denver Zoo",
+      "date": "2026-12-08",
+      "endDate": "2026-12-11",
+      "category": "holiday",
+      "link": "https://denverzoo.org/"
+    },
+    {
+      "id": 31,
+      "title": "Blossoms of Light",
+      "description": "Holiday lights at the gardens, timed evening admission",
+      "location": "Denver Botanic Gardens",
+      "date": "2026-12-08",
+      "endDate": "2026-12-11",
+      "category": "holiday",
+      "link": "https://www.botanicgardens.org/"
+    },
+    {
       "id": 30,
       "title": "Mile High Tree & Drone Show",
       "description": "Walk inside illuminated tree, 600-drone show nightly over downtown",
