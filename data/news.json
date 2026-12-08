@@ -1,6 +1,18 @@
 {
   "news": [
     {
+      "id": 26,
+      "title": "CLAW Colorado Tow Company Helps Reopen Roads After Winter Storms",
+      "source": "9NEWS",
+      "date": "2026-12-08",
+      "category": "local",
+      "thumbnail": "https://images.unsplash.com/photo-1517524008697-84bbe3c3fd98?w=400&h=280&fit=crop",
+      "link": "https://www.9news.com/article/news/community/transportation/claw-colorado-tow-company-reopen-roads/73-7c56adb7-a1bc-46f6-8a73-1a78fe664315",
+      "type": "editor",
+      "addedAt": "2026-12-08T08:30:00.000Z",
+      "expiresAt": "2026-12-13T08:30:00.000Z"
+    },
+    {
       "id": 25,
       "title": "South Korea Says US Asked for $7.6 Billion Second Payment for Texas AI Power Plant",
       "source": "US News",
