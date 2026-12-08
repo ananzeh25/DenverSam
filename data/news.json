@@ -1,6 +1,18 @@
 {
   "news": [
     {
+      "id": 25,
+      "title": "South Korea Says US Asked for $7.6 Billion Second Payment for Texas AI Power Plant",
+      "source": "US News",
+      "date": "2026-12-08",
+      "category": "world",
+      "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400&h=280&fit=crop",
+      "link": "https://www.usnews.com/news/top-news/articles/2026-12-08/south-korea-says-us-asked-for-7-6-billion-second-payment-for-texas-ai-power-plant",
+      "type": "editor",
+      "addedAt": "2026-12-08T08:00:00.000Z",
+      "expiresAt": "2026-12-13T08:00:00.000Z"
+    },
+    {
       "id": 24,
       "title": "US Supreme Court Rejects Challenge to Law Improving Conditions at Private ICE Facility",
       "source": "Reuters",
