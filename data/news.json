@@ -1,6 +1,18 @@
 {
   "news": [
     {
+      "id": 30,
+      "title": "SpaceX: AT&T, T-Mobile, Verizon Formed a 'Cartel' to Stop Starlink Mobile",
+      "source": "PCMag",
+      "date": "2026-12-10",
+      "category": "national",
+      "thumbnail": "https://images.unsplash.com/photo-1516849841032-87cbac4d88f7?w=400&h=280&fit=crop",
+      "link": "https://www.pcmag.com/news/spacex-att-t-mobile-verizon-formed-a-cartel-to-stop-starlink-mobile",
+      "type": "editor",
+      "addedAt": "2026-12-10T12:00:00.000Z",
+      "expiresAt": "2026-12-15T12:00:00.000Z"
+    },
+    {
       "id": 29,
       "title": "Congress Drops Pentagon Request to Rename Defense Department to Department of War",
       "source": "Military Times",
