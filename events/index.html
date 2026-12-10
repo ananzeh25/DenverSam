@@ -449,7 +449,7 @@
             document.addEventListener('touchstart', function(e) {
                 startX = e.touches[0].clientX;
                 startY = e.touches[0].clientY;
-                inScrollableArea = e.target.closest('.ev-filters') !== null;
+                inScrollableArea = e.target.closest('.ev-filter-tabs') !== null;
             }, { passive: true });
 
             document.addEventListener('touchmove', function(e) {
