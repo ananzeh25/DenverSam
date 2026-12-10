@@ -1,6 +1,18 @@
 {
   "news": [
     {
+      "id": 31,
+      "title": "Quality Problems Cut U.S. Demand for Venezuelan Oil",
+      "source": "OilPrice",
+      "date": "2026-12-09",
+      "category": "world",
+      "thumbnail": "https://images.unsplash.com/photo-1518709766631-a6a7f45921c3?w=400&h=280&fit=crop",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Quality-Problems-Cut-US-Demand-for-Venezuelan-Oil.html",
+      "type": "editor",
+      "addedAt": "2026-12-10T14:00:00.000Z",
+      "expiresAt": "2026-12-15T14:00:00.000Z"
+    },
+    {
       "id": 30,
       "title": "SpaceX: AT&T, T-Mobile, Verizon Formed a 'Cartel' to Stop Starlink Mobile",
       "source": "PCMag",
