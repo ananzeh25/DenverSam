@@ -826,6 +826,32 @@
             let allNews = [];
 
             // Interleave editor and feed articles: editor, feed, editor, feed...
+            // Spread articles so same source doesn't appear consecutively
+            function spreadBySource(articles) {
+                if (articles.length <= 1) return articles;
+                const result = [];
+                const bySource = {};
+
+                // Group by source
+                articles.forEach(a => {
+                    if (!bySource[a.source]) bySource[a.source] = [];
+                    bySource[a.source].push(a);
+                });
+
+                // Round-robin through sources
+                let hasMore = true;
+                while (hasMore) {
+                    hasMore = false;
+                    for (const source of Object.keys(bySource)) {
+                        if (bySource[source].length > 0) {
+                            result.push(bySource[source].shift());
+                            hasMore = true;
+                        }
+                    }
+                }
+                return result;
+            }
+
             function interleaveNews(articles) {
                 const editor = articles
                     .filter(a => a.type === 'editor')
@@ -833,11 +859,16 @@
                 const feed = articles
                     .filter(a => a.type === 'auto' || a.type === 'feed')
                     .sort((a, b) => new Date(b.addedAt || b.date) - new Date(a.addedAt || a.date));
+
+                // Spread each group by source to avoid clustering
+                const spreadEditor = spreadBySource(editor);
+                const spreadFeed = spreadBySource(feed);
+
                 const result = [];
-                const maxLen = Math.max(editor.length, feed.length);
+                const maxLen = Math.max(spreadEditor.length, spreadFeed.length);
                 for (let i = 0; i < maxLen; i++) {
-                    if (i < editor.length) result.push(editor[i]);
-                    if (i < feed.length) result.push(feed[i]);
+                    if (i < spreadEditor.length) result.push(spreadEditor[i]);
+                    if (i < spreadFeed.length) result.push(spreadFeed[i]);
                 }
                 return result;
             }
