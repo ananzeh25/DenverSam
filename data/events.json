@@ -1,6 +1,107 @@
 {
   "events": [
     {
+      "id": 56,
+      "title": "Nuggets vs Lakers",
+      "description": "NBA basketball at Ball Arena, 7 PM tipoff",
+      "location": "Ball Arena, Denver",
+      "date": "2026-12-15",
+      "category": "sports",
+      "link": "https://www.nba.com/nuggets/"
+    },
+    {
+      "id": 55,
+      "title": "Trans-Siberian Orchestra",
+      "description": "Christmas Eve and Other Stories tour, two shows at 3 PM & 8 PM",
+      "location": "Ball Arena, Denver",
+      "date": "2026-12-14",
+      "category": "concert",
+      "link": "https://www.trans-siberian.com/"
+    },
+    {
+      "id": 54,
+      "title": "Georgetown Christmas Market",
+      "description": "Historic mountain town market with 50+ vendors, food & Santa",
+      "location": "Georgetown, CO",
+      "date": "2026-12-12",
+      "endDate": "2026-12-13",
+      "category": "market",
+      "link": "https://www.georgetown-colorado.org/"
+    },
+    {
+      "id": 53,
+      "title": "Avalanche vs Stars",
+      "description": "NHL hockey at Ball Arena, 7 PM puck drop",
+      "location": "Ball Arena, Denver",
+      "date": "2026-12-12",
+      "category": "sports",
+      "link": "https://www.nhl.com/avalanche/"
+    },
+    {
+      "id": 52,
+      "title": "Broncos vs Chiefs",
+      "description": "AFC West rivalry game, 2:25 PM kickoff",
+      "location": "Empower Field at Mile High",
+      "date": "2026-12-13",
+      "category": "sports",
+      "link": "https://www.denverbroncos.com/"
+    },
+    {
+      "id": 51,
+      "title": "SantaCon Denver 2026",
+      "description": "Annual Santa pub crawl through LoDo, 2 PM start",
+      "location": "LoDo, Denver",
+      "date": "2026-12-12",
+      "category": "nightlife",
+      "link": "https://santacon.info/denver/"
+    },
+    {
+      "id": 50,
+      "title": "Candlelight: Holiday Classics",
+      "description": "String quartet performs holiday favorites by candlelight",
+      "location": "Moss Performing Arts Center",
+      "date": "2026-12-13",
+      "category": "concert",
+      "link": "https://feverup.com/denver"
+    },
+    {
+      "id": 49,
+      "title": "Boulder Holiday Artisan Market",
+      "description": "75+ local artists and makers, free admission",
+      "location": "Boulder County Fairgrounds",
+      "date": "2026-12-12",
+      "endDate": "2026-12-13",
+      "category": "market",
+      "link": "https://www.bouldercounty.org/"
+    },
+    {
+      "id": 48,
+      "title": "Telluride Luminary Walk",
+      "description": "Candlelit walk through historic downtown, free hot cocoa",
+      "location": "Telluride",
+      "date": "2026-12-14",
+      "category": "holiday",
+      "link": "https://telluride.com/"
+    },
+    {
+      "id": 47,
+      "title": "Swingle Singers Holiday Concert",
+      "description": "Grammy-winning a cappella group performs holiday favorites",
+      "location": "Newman Center, DU",
+      "date": "2026-12-13",
+      "category": "concert",
+      "link": "https://newmancenterpresents.com/"
+    },
+    {
+      "id": 46,
+      "title": "Colorado Gives Day Celebration",
+      "description": "Free community celebration with live music and food trucks",
+      "location": "Civic Center Park, Denver",
+      "date": "2026-12-10",
+      "category": "free",
+      "link": "https://www.coloradogives.org/"
+    },
+    {
       "id": 45,
       "title": "Wintersköl Winter Festival",
       "description": "Snow sculptures, live music and winter celebrations in Aspen",
