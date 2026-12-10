@@ -115,6 +115,30 @@
             border-bottom-color: #0369a1;
         }
 
+        .filter-count {
+            display: inline-block;
+            min-width: 18px;
+            height: 18px;
+            padding: 0 5px;
+            margin-left: 4px;
+            background: #e5e7eb;
+            color: #6b7280;
+            border-radius: 9px;
+            font-size: 0.7rem;
+            font-weight: 600;
+            line-height: 18px;
+            text-align: center;
+        }
+
+        .news-filter-btn.active .filter-count {
+            background: #0369a1;
+            color: white;
+        }
+
+        .filter-count:empty {
+            display: none;
+        }
+
         /* News feed - full width edge-to-edge cards on mobile */
         .news-feed {
             background: transparent;
@@ -553,13 +577,13 @@
 
     <!-- Filter pills -->
     <div class="news-filters">
-        <button class="news-filter-btn active" data-filter="all">All</button>
-        <button class="news-filter-btn" data-filter="local">Local</button>
-        <button class="news-filter-btn" data-filter="weather">Weather</button>
-        <button class="news-filter-btn" data-filter="traffic">Traffic</button>
-        <button class="news-filter-btn" data-filter="events">Events</button>
-        <button class="news-filter-btn" data-filter="sports">Sports</button>
-        <button class="news-filter-btn" data-filter="videos">Videos</button>
+        <button class="news-filter-btn active" data-filter="all">All <span class="filter-count"></span></button>
+        <button class="news-filter-btn" data-filter="local">Local <span class="filter-count"></span></button>
+        <button class="news-filter-btn" data-filter="national">National <span class="filter-count"></span></button>
+        <button class="news-filter-btn" data-filter="world">World <span class="filter-count"></span></button>
+        <button class="news-filter-btn" data-filter="videos">Videos <span class="filter-count"></span></button>
+        <button class="news-filter-btn" data-filter="weather">Weather <span class="filter-count"></span></button>
+        <button class="news-filter-btn" data-filter="sports">Sports <span class="filter-count"></span></button>
     </div>
 
     <!-- News Feed -->
@@ -879,19 +903,31 @@
                     const activeNews = filterActiveNews(data.news || []);
                     allNews = interleaveNews(activeNews);
                     renderNews(allNews);
-                    hideEmptyCategories(activeNews); // Use activeNews for category detection
+                    updateFilterCounts(activeNews); // Show counts and hide empty categories
                 })
                 .catch(error => {
                     console.error('Error:', error);
                     container.innerHTML = '<p style="padding: 20px; text-align: center;">News coming soon</p>';
                 });
 
-            // Hide filter tabs for categories with no articles
-            function hideEmptyCategories(news) {
-                const categories = new Set(news.map(item => item.category));
+            // Update filter tab counts and hide empty categories
+            function updateFilterCounts(news) {
+                const categoryCounts = {};
+                news.forEach(item => {
+                    categoryCounts[item.category] = (categoryCounts[item.category] || 0) + 1;
+                });
+
                 filterBtns.forEach(btn => {
                     const filter = btn.dataset.filter;
-                    if (filter !== 'all' && !categories.has(filter)) {
+                    const countSpan = btn.querySelector('.filter-count');
+
+                    if (filter === 'all') {
+                        countSpan.textContent = news.length;
+                    } else if (categoryCounts[filter]) {
+                        countSpan.textContent = categoryCounts[filter];
+                        btn.style.display = '';
+                    } else {
+                        countSpan.textContent = '';
                         btn.style.display = 'none';
                     }
                 });
