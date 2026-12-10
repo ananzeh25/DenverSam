@@ -1,6 +1,18 @@
 {
   "news": [
     {
+      "id": 28,
+      "title": "Canada Removes Hundreds of Americans in Immigration Crackdown",
+      "source": "Newsweek",
+      "date": "2026-12-10",
+      "category": "world",
+      "thumbnail": "https://images.unsplash.com/photo-1569974507005-6dc61f97fb5c?w=400&h=280&fit=crop",
+      "link": "https://www.newsweek.com/canada-us-border-hundreds-americans-immigration-crackdown-12804246",
+      "type": "editor",
+      "addedAt": "2026-12-10T10:00:00.000Z",
+      "expiresAt": "2026-12-15T10:00:00.000Z"
+    },
+    {
       "id": 27,
       "title": "Amazon Tests Stair-Climbing Delivery Robots in Austin",
       "source": "Quartz",
