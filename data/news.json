@@ -1,6 +1,18 @@
 {
   "news": [
     {
+      "id": 33,
+      "title": "Texas Lost Half of Its $10 Million Bitcoin Investment",
+      "source": "Spectrum News",
+      "date": "2026-12-09",
+      "category": "national",
+      "thumbnail": "https://images.unsplash.com/photo-1518546305927-5a555bb7020d?w=400&h=280&fit=crop",
+      "link": "https://spectrumlocalnews.com/tx/south-texas-el-paso/news/2026/12/09/texas-lost-half-of-its--10-million-bitcoin-investment",
+      "type": "editor",
+      "addedAt": "2026-12-10T16:00:00.000Z",
+      "expiresAt": "2026-12-15T16:00:00.000Z"
+    },
+    {
       "id": 32,
       "title": "ICE Loses Courtroom Credibility as Judges Flag False Statements",
       "source": "Bloomberg Law",
