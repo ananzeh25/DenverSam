@@ -1,6 +1,18 @@
 {
   "news": [
     {
+      "id": 32,
+      "title": "ICE Loses Courtroom Credibility as Judges Flag False Statements",
+      "source": "Bloomberg Law",
+      "date": "2026-12-09",
+      "category": "national",
+      "thumbnail": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=400&h=280&fit=crop",
+      "link": "https://news.bloomberglaw.com/us-law-week/ice-loses-courtroom-credibility-as-judges-flag-false-statements",
+      "type": "editor",
+      "addedAt": "2026-12-10T15:00:00.000Z",
+      "expiresAt": "2026-12-15T15:00:00.000Z"
+    },
+    {
       "id": 31,
       "title": "Quality Problems Cut U.S. Demand for Venezuelan Oil",
       "source": "OilPrice",
