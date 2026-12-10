@@ -49,16 +49,16 @@
       "expiresAt": "2026-12-15T12:00:00.000Z"
     },
     {
-      "id": 29,
-      "title": "Congress Drops Pentagon Request to Rename to 'Department of War'",
-      "source": "Military Times",
-      "date": "2026-12-09",
-      "category": "national",
-      "thumbnail": "https://images.unsplash.com/photo-1529251333259-d36cccaf22ea?w=400&h=280&fit=crop",
-      "link": "https://www.militarytimes.com/news/pentagon-congress/2026/12/09/congress-drops-pentagon-request-to-rename-defense-department-to-department-of-war/",
-      "type": "editor",
-      "addedAt": "2026-12-10T11:00:00.000Z",
-      "expiresAt": "2026-12-15T11:00:00.000Z"
+      "id": "auto-denver7-j129ha",
+      "title": "Elbert County commissioners approve proposal to rezone site of future data center",
+      "source": "Denver7",
+      "date": "2026-12-10",
+      "category": "local",
+      "thumbnail": "https://ewscripps.brightspotcdn.com/f0/47/c4cfc8194753bed1ea5f1133919b/screenshot-2026-11-18-at-7-42-54-pm.png",
+      "link": "https://www.denver7.com/news/local-news/elbert-county-commissioners-approve-proposal-to-rezone-site-of-future-data-center",
+      "type": "auto",
+      "addedAt": "2026-12-10T11:54:58.674Z",
+      "expiresAt": "2026-12-15T11:54:58.674Z"
     },
     {
       "id": 28,
@@ -73,42 +73,6 @@
       "expiresAt": "2026-12-15T10:00:00.000Z"
     },
     {
-      "id": 27,
-      "title": "Amazon Tests Stair-Climbing Delivery Robots in Austin",
-      "source": "Quartz",
-      "date": "2026-12-08",
-      "category": "national",
-      "thumbnail": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=400&h=280&fit=crop",
-      "link": "https://qz.com/amazon-stair-climbing-delivery-robots-austin-test-120826",
-      "type": "editor",
-      "addedAt": "2026-12-08T12:00:00.000Z",
-      "expiresAt": "2026-12-13T12:00:00.000Z"
-    },
-    {
-      "id": "auto-denver7-az4wnt",
-      "title": "Mountain lion activity is about to ramp out across Colorado. Here’s what to know to avoid an encounter.",
-      "source": "Denver7",
-      "date": "2026-12-09",
-      "category": "local",
-      "thumbnail": null,
-      "link": "https://www.denver7.com/news/environment/mountain-lion-activity-is-about-to-ramp-out-across-colorado-heres-what-to-know-to-avoid-an-encounter",
-      "type": "auto",
-      "addedAt": "2026-12-09T19:36:27.462Z",
-      "expiresAt": "2026-12-14T19:36:27.462Z"
-    },
-    {
-      "id": 26,
-      "title": "CLAW Colorado Tow Company Helps Reopen Roads After Winter Storms",
-      "source": "9NEWS",
-      "date": "2026-12-08",
-      "category": "local",
-      "thumbnail": "https://images.unsplash.com/photo-1517524008697-84bbe3c3fd98?w=400&h=280&fit=crop",
-      "link": "https://www.9news.com/article/news/community/transportation/claw-colorado-tow-company-reopen-roads/73-7c56adb7-a1bc-46f6-8a73-1a78fe664315",
-      "type": "editor",
-      "addedAt": "2026-12-08T08:30:00.000Z",
-      "expiresAt": "2026-12-13T08:30:00.000Z"
-    },
-    {
       "id": "auto-fox31-3koanl",
       "title": "Vietnam fast-tracks $920 million Trump Tower in Hanoi as US tariff talks continue",
       "source": "FOX31",
@@ -121,16 +85,16 @@
       "expiresAt": "2026-12-14T19:36:27.460Z"
     },
     {
-      "id": 25,
-      "title": "South Korea Says US Asked for $7.6 Billion Second Payment for Texas AI Power Plant",
-      "source": "US News",
-      "date": "2026-12-08",
-      "category": "world",
-      "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400&h=280&fit=crop",
-      "link": "https://www.usnews.com/news/top-news/articles/2026-12-08/south-korea-says-us-asked-for-7-6-billion-second-payment-for-texas-ai-power-plant",
+      "id": 32,
+      "title": "ICE Loses Courtroom Credibility as Judges Flag False Statements",
+      "source": "Bloomberg Law",
+      "date": "2026-12-09",
+      "category": "national",
+      "thumbnail": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=400&h=280&fit=crop",
+      "link": "https://news.bloomberglaw.com/us-law-week/ice-loses-courtroom-credibility-as-judges-flag-false-statements",
       "type": "editor",
-      "addedAt": "2026-12-08T08:00:00.000Z",
-      "expiresAt": "2026-12-13T08:00:00.000Z"
+      "addedAt": "2026-12-10T15:00:00.000Z",
+      "expiresAt": "2026-12-15T15:00:00.000Z"
     },
     {
       "id": "auto-youtube-1s2qxr",
@@ -145,40 +109,40 @@
       "expiresAt": "2026-12-14T19:36:27.454Z"
     },
     {
-      "id": 24,
-      "title": "US Supreme Court Rejects Challenge to Law Improving Conditions at Private ICE Facility",
-      "source": "Reuters",
-      "date": "2026-12-07",
-      "category": "national",
-      "thumbnail": "https://images.unsplash.com/photo-1589994965851-a8f479c573a9?w=400&h=280&fit=crop",
-      "link": "https://www.yahoo.com/news/us/articles/us-supreme-court-rebuffs-geo-151416463.html",
-      "type": "editor",
-      "addedAt": "2026-12-08T07:00:00.000Z",
-      "expiresAt": "2026-12-13T07:00:00.000Z"
-    },
-    {
-      "id": "auto-denver7-op90ar",
-      "title": "Southwest bringing largest airline lounge in the Americas to Denver International Airport",
-      "source": "Denver7",
+      "id": 31,
+      "title": "Quality Problems Cut U.S. Demand for Venezuelan Oil",
+      "source": "OilPrice",
       "date": "2026-12-09",
-      "category": "local",
-      "thumbnail": null,
-      "link": "https://www.denver7.com/news/local-news/southwest-bringing-largest-airline-lounge-in-the-americas-to-denver-international-airport",
-      "type": "auto",
-      "addedAt": "2026-12-09T19:36:27.462Z",
-      "expiresAt": "2026-12-14T19:36:27.462Z"
+      "category": "world",
+      "thumbnail": "https://images.unsplash.com/photo-1513828583688-c52646db42da?w=400&h=280&fit=crop",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Quality-Problems-Cut-US-Demand-for-Venezuelan-Oil.html",
+      "type": "editor",
+      "addedAt": "2026-12-10T14:00:00.000Z",
+      "expiresAt": "2026-12-15T14:00:00.000Z"
     },
     {
-      "id": 23,
-      "title": "Judge Rules Against Trump Administration on Utah's Kalshi Crackdown",
-      "source": "Fox 13",
-      "date": "2026-12-06",
+      "id": "auto-denver7-149yje",
+      "title": "Who will take the reins? National Western Center CEO exits amid audit scrutiny, community concerns",
+      "source": "Denver7",
+      "date": "2026-12-10",
+      "category": "local",
+      "thumbnail": "https://ewscripps.brightspotcdn.com/91/5b/26fb5bfd4a5dae529471ddd505b7/national-western-center-2.png",
+      "link": "https://www.denver7.com/news/local-news/who-will-take-the-reins-national-western-center-ceo-exits-amid-audit-scrutiny-community-concerns",
+      "type": "auto",
+      "addedAt": "2026-12-10T11:54:58.674Z",
+      "expiresAt": "2026-12-15T11:54:58.674Z"
+    },
+    {
+      "id": 29,
+      "title": "Congress Drops Pentagon Request to Rename to 'Department of War'",
+      "source": "Military Times",
+      "date": "2026-12-09",
       "category": "national",
-      "thumbnail": "https://ewscripps.brightspotcdn.com/dims4/default/9397c00/2147483647/strip/true/crop/1024x538+0+72/resize/1200x630!/quality/90/?url=https%3A%2F%2Fewscripps.brightspotcdn.com%2F71%2Ff6%2F899f4af745b0ac18e78830c91c36%2Fap26218067458235.jpg",
-      "link": "https://www.fox13now.com/news/politics/judge-rules-against-trump-administration-on-utahs-kalshi-crackdown",
+      "thumbnail": "https://images.unsplash.com/photo-1529251333259-d36cccaf22ea?w=400&h=280&fit=crop",
+      "link": "https://www.militarytimes.com/news/pentagon-congress/2026/12/09/congress-drops-pentagon-request-to-rename-defense-department-to-department-of-war/",
       "type": "editor",
-      "addedAt": "2026-12-06T10:00:00.000Z",
-      "expiresAt": "2026-12-11T10:00:00.000Z"
+      "addedAt": "2026-12-10T11:00:00.000Z",
+      "expiresAt": "2026-12-15T11:00:00.000Z"
     },
     {
       "id": "auto-fox31-9sytjt",
@@ -193,16 +157,16 @@
       "expiresAt": "2026-12-14T19:36:27.460Z"
     },
     {
-      "id": 22,
-      "title": "Palestinian Christians in West Bank Vow to Remain on Their Land Despite Repeated Attacks",
-      "source": "Anadolu",
-      "date": "2026-12-05",
-      "category": "videos",
-      "thumbnail": "https://i.ytimg.com/vi/iK-d8lD6wqw/hqdefault.jpg",
-      "link": "https://youtu.be/iK-d8lD6wqw",
+      "id": 27,
+      "title": "Amazon Tests Stair-Climbing Delivery Robots in Austin",
+      "source": "Quartz",
+      "date": "2026-12-08",
+      "category": "national",
+      "thumbnail": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=400&h=280&fit=crop",
+      "link": "https://qz.com/amazon-stair-climbing-delivery-robots-austin-test-120826",
       "type": "editor",
-      "addedAt": "2026-12-05T15:00:00.000Z",
-      "expiresAt": "2026-12-10T15:00:00.000Z"
+      "addedAt": "2026-12-08T12:00:00.000Z",
+      "expiresAt": "2026-12-13T12:00:00.000Z"
     },
     {
       "id": "auto-youtube-uvbt5f",
@@ -217,40 +181,40 @@
       "expiresAt": "2026-12-14T19:36:27.454Z"
     },
     {
-      "id": 21,
-      "title": "Mexico in Talks With Russia Over Citizens Recruited for Ukraine War",
-      "source": "US News",
-      "date": "2026-12-05",
-      "category": "world",
-      "thumbnail": "https://images.unsplash.com/photo-1518639192441-8fce0a366e2e?w=800&h=500&fit=crop",
-      "link": "https://www.usnews.com/news/world/articles/2026-12-03/mexico-in-talks-with-russia-over-citizens-recruited-for-ukraine-war-president-says",
-      "type": "editor",
-      "addedAt": "2026-12-05T14:30:00.000Z",
-      "expiresAt": "2026-12-10T14:30:00.000Z"
-    },
-    {
-      "id": "auto-denver7-aw80lr",
-      "title": "A windy Wednesday along Colorado's Front Range",
-      "source": "Denver7",
-      "date": "2026-12-09",
+      "id": 26,
+      "title": "CLAW Colorado Tow Company Helps Reopen Roads After Winter Storms",
+      "source": "9NEWS",
+      "date": "2026-12-08",
       "category": "local",
-      "thumbnail": "https://ewscripps.brightspotcdn.com/5d/3b/3e0ff2234f0baaf44c3e87fbff11/poster-image-2026-12-09t074526-770.jpg",
-      "link": "https://www.denver7.com/weather/denver-weather/a-windy-wednesday-along-colorados-front-range",
-      "type": "auto",
-      "addedAt": "2026-12-09T19:36:27.462Z",
-      "expiresAt": "2026-12-14T19:36:27.462Z"
+      "thumbnail": "https://images.unsplash.com/photo-1517524008697-84bbe3c3fd98?w=400&h=280&fit=crop",
+      "link": "https://www.9news.com/article/news/community/transportation/claw-colorado-tow-company-reopen-roads/73-7c56adb7-a1bc-46f6-8a73-1a78fe664315",
+      "type": "editor",
+      "addedAt": "2026-12-08T08:30:00.000Z",
+      "expiresAt": "2026-12-13T08:30:00.000Z"
     },
     {
-      "id": 20,
-      "title": "Trump Administration Blocked From Selling Seized Oil Tanker in Court Ruling",
-      "source": "Maritime Executive",
-      "date": "2026-12-05",
-      "category": "national",
-      "thumbnail": "https://maritime-executive.com/media/images/article/Bella-1-USCG-observation.abfbf2.jpg",
-      "link": "https://maritime-executive.com/article/court-dismisses-us-forfeiture-claim-for-oil-tanker-seized-off-venezuela",
+      "id": "auto-denver7-8wu0s6",
+      "title": "Former Southeast Denver hotel now a home for 100+ unhoused veterans",
+      "source": "Denver7",
+      "date": "2026-12-10",
+      "category": "local",
+      "thumbnail": "https://ewscripps.brightspotcdn.com/13/11/c1e48a294d5ca8067a73fdabec84/screenshot-2026-12-09-at-4-56-28-pm.png",
+      "link": "https://www.denver7.com/news/local-news/in-your-community/east-denver/former-southeast-denver-hotel-now-a-home-for-100-unhoused-veterans",
+      "type": "auto",
+      "addedAt": "2026-12-10T11:54:58.674Z",
+      "expiresAt": "2026-12-15T11:54:58.674Z"
+    },
+    {
+      "id": 25,
+      "title": "South Korea Says US Asked for $7.6 Billion Second Payment for Texas AI Power Plant",
+      "source": "US News",
+      "date": "2026-12-08",
+      "category": "world",
+      "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400&h=280&fit=crop",
+      "link": "https://www.usnews.com/news/top-news/articles/2026-12-08/south-korea-says-us-asked-for-7-6-billion-second-payment-for-texas-ai-power-plant",
       "type": "editor",
-      "addedAt": "2026-12-05T14:00:00.000Z",
-      "expiresAt": "2026-12-10T14:00:00.000Z"
+      "addedAt": "2026-12-08T08:00:00.000Z",
+      "expiresAt": "2026-12-13T08:00:00.000Z"
     },
     {
       "id": "auto-fox31-a963v1",
@@ -265,16 +229,16 @@
       "expiresAt": "2026-12-14T19:36:27.460Z"
     },
     {
-      "id": 19,
-      "title": "Opinion: They Gave Me a Ticket While I Was Fighting Eviction",
-      "source": "Denver Sam",
-      "date": "2026-12-05",
-      "category": "local",
-      "thumbnail": "/media/uploads/Market-and-Walnut-.jpg",
-      "link": "/denver/mail-in-parking-citations/",
+      "id": 24,
+      "title": "US Supreme Court Rejects Challenge to Law Improving Conditions at Private ICE Facility",
+      "source": "Reuters",
+      "date": "2026-12-07",
+      "category": "national",
+      "thumbnail": "https://images.unsplash.com/photo-1589994965851-a8f479c573a9?w=400&h=280&fit=crop",
+      "link": "https://www.yahoo.com/news/us/articles/us-supreme-court-rebuffs-geo-151416463.html",
       "type": "editor",
-      "addedAt": "2026-12-05T12:00:00.000Z",
-      "expiresAt": "2026-12-10T12:00:00.000Z"
+      "addedAt": "2026-12-08T07:00:00.000Z",
+      "expiresAt": "2026-12-13T07:00:00.000Z"
     },
     {
       "id": "auto-youtube-q4gllb",
@@ -289,16 +253,40 @@
       "expiresAt": "2026-12-14T19:36:27.454Z"
     },
     {
-      "id": "auto-denver7-w851kd",
-      "title": "Mountain lion spotted in Boulder apartment stairwell one day after CPW warned of increased activity",
+      "id": 23,
+      "title": "Judge Rules Against Trump Administration on Utah's Kalshi Crackdown",
+      "source": "Fox 13",
+      "date": "2026-12-06",
+      "category": "national",
+      "thumbnail": "https://ewscripps.brightspotcdn.com/dims4/default/9397c00/2147483647/strip/true/crop/1024x538+0+72/resize/1200x630!/quality/90/?url=https%3A%2F%2Fewscripps.brightspotcdn.com%2F71%2Ff6%2F899f4af745b0ac18e78830c91c36%2Fap26218067458235.jpg",
+      "link": "https://www.fox13now.com/news/politics/judge-rules-against-trump-administration-on-utahs-kalshi-crackdown",
+      "type": "editor",
+      "addedAt": "2026-12-06T10:00:00.000Z",
+      "expiresAt": "2026-12-11T10:00:00.000Z"
+    },
+    {
+      "id": "auto-denver7-az4wnt",
+      "title": "Mountain lion activity is about to ramp out across Colorado. Here’s what to know to avoid an encounter.",
       "source": "Denver7",
       "date": "2026-12-09",
       "category": "local",
-      "thumbnail": "https://ewscripps.brightspotcdn.com/eb/98/2de5177540edab424a451ec19afa/1000058249.JPG",
-      "link": "https://www.denver7.com/news/local-news/mountain-lion-spotted-in-boulder-apartment-stairwell-days-after-cpw-warns-of-increased-activity",
+      "thumbnail": null,
+      "link": "https://www.denver7.com/news/environment/mountain-lion-activity-is-about-to-ramp-out-across-colorado-heres-what-to-know-to-avoid-an-encounter",
       "type": "auto",
       "addedAt": "2026-12-09T19:36:27.462Z",
       "expiresAt": "2026-12-14T19:36:27.462Z"
+    },
+    {
+      "id": 22,
+      "title": "Palestinian Christians in West Bank Vow to Remain on Their Land Despite Repeated Attacks",
+      "source": "Anadolu",
+      "date": "2026-12-05",
+      "category": "videos",
+      "thumbnail": "https://i.ytimg.com/vi/iK-d8lD6wqw/hqdefault.jpg",
+      "link": "https://youtu.be/iK-d8lD6wqw",
+      "type": "editor",
+      "addedAt": "2026-12-05T15:00:00.000Z",
+      "expiresAt": "2026-12-10T15:00:00.000Z"
     },
     {
       "id": "auto-fox31-o8etb8",
@@ -313,6 +301,18 @@
       "expiresAt": "2026-12-14T19:36:27.460Z"
     },
     {
+      "id": 21,
+      "title": "Mexico in Talks With Russia Over Citizens Recruited for Ukraine War",
+      "source": "US News",
+      "date": "2026-12-05",
+      "category": "world",
+      "thumbnail": "https://images.unsplash.com/photo-1518639192441-8fce0a366e2e?w=800&h=500&fit=crop",
+      "link": "https://www.usnews.com/news/world/articles/2026-12-03/mexico-in-talks-with-russia-over-citizens-recruited-for-ukraine-war-president-says",
+      "type": "editor",
+      "addedAt": "2026-12-05T14:30:00.000Z",
+      "expiresAt": "2026-12-10T14:30:00.000Z"
+    },
+    {
       "id": "auto-youtube-zc9deh",
       "title": "12/8: Here comes the wind, Colorado!",
       "source": "9NEWS",
@@ -325,16 +325,40 @@
       "expiresAt": "2026-12-14T19:36:27.454Z"
     },
     {
-      "id": "auto-denver7-jxv5pe",
-      "title": "Energy drinks, pre-workout supplements linked to increased reports of cardiac arrest and heart attacks",
+      "id": 20,
+      "title": "Trump Administration Blocked From Selling Seized Oil Tanker in Court Ruling",
+      "source": "Maritime Executive",
+      "date": "2026-12-05",
+      "category": "national",
+      "thumbnail": "https://maritime-executive.com/media/images/article/Bella-1-USCG-observation.abfbf2.jpg",
+      "link": "https://maritime-executive.com/article/court-dismisses-us-forfeiture-claim-for-oil-tanker-seized-off-venezuela",
+      "type": "editor",
+      "addedAt": "2026-12-05T14:00:00.000Z",
+      "expiresAt": "2026-12-10T14:00:00.000Z"
+    },
+    {
+      "id": "auto-denver7-op90ar",
+      "title": "Southwest bringing largest airline lounge in the Americas to Denver International Airport",
       "source": "Denver7",
       "date": "2026-12-09",
       "category": "local",
-      "thumbnail": "https://ewscripps.brightspotcdn.com/fe/f3/8ed81b214e199a83a535df818b38/screenshot-2026-12-09-at-6-58-00-am.png",
-      "link": "https://www.denver7.com/news/local-news/energy-drinks-pre-workout-supplements-linked-to-increased-reports-of-cardiac-arrest-and-heart-attacks",
+      "thumbnail": null,
+      "link": "https://www.denver7.com/news/local-news/southwest-bringing-largest-airline-lounge-in-the-americas-to-denver-international-airport",
       "type": "auto",
       "addedAt": "2026-12-09T19:36:27.462Z",
       "expiresAt": "2026-12-14T19:36:27.462Z"
+    },
+    {
+      "id": 19,
+      "title": "Opinion: They Gave Me a Ticket While I Was Fighting Eviction",
+      "source": "Denver Sam",
+      "date": "2026-12-05",
+      "category": "local",
+      "thumbnail": "/media/uploads/Market-and-Walnut-.jpg",
+      "link": "/denver/mail-in-parking-citations/",
+      "type": "editor",
+      "addedAt": "2026-12-05T12:00:00.000Z",
+      "expiresAt": "2026-12-10T12:00:00.000Z"
     },
     {
       "id": "auto-fox31-gxgnle",
@@ -359,6 +383,186 @@
       "type": "auto",
       "addedAt": "2026-12-09T19:36:27.454Z",
       "expiresAt": "2026-12-14T19:36:27.454Z"
+    },
+    {
+      "id": "auto-denver7-aw80lr",
+      "title": "A windy Wednesday along Colorado's Front Range",
+      "source": "Denver7",
+      "date": "2026-12-09",
+      "category": "local",
+      "thumbnail": "https://ewscripps.brightspotcdn.com/5d/3b/3e0ff2234f0baaf44c3e87fbff11/poster-image-2026-12-09t074526-770.jpg",
+      "link": "https://www.denver7.com/weather/denver-weather/a-windy-wednesday-along-colorados-front-range",
+      "type": "auto",
+      "addedAt": "2026-12-09T19:36:27.462Z",
+      "expiresAt": "2026-12-14T19:36:27.462Z"
+    },
+    {
+      "id": "auto-fox31-d1z67g",
+      "title": "US stocks fall after the Federal Reserve hikes interest rates and indicates more to come",
+      "source": "FOX31",
+      "date": "2026-12-09",
+      "category": "local",
+      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/6b19a826052cc0.68036528.jpeg?w=900",
+      "link": "https://kdvr.com/news/money/ap-asian-stocks-fall-despite-a-rebound-in-technology-shares-on-wall-street/",
+      "type": "auto",
+      "addedAt": "2026-12-10T11:54:58.554Z",
+      "expiresAt": "2026-12-15T11:54:58.554Z"
+    },
+    {
+      "id": "auto-youtube-c6teb3",
+      "title": "Years after decriminalization, Colorado's psilocybin rules remain murky",
+      "source": "9NEWS",
+      "date": "2026-12-09",
+      "category": "videos",
+      "thumbnail": "https://img.youtube.com/vi/lJH_wXI_uOM/hqdefault.jpg",
+      "link": "https://www.youtube.com/watch?v=lJH_wXI_uOM",
+      "type": "auto",
+      "addedAt": "2026-12-10T11:54:58.550Z",
+      "expiresAt": "2026-12-15T11:54:58.550Z"
+    },
+    {
+      "id": "auto-denver7-w851kd",
+      "title": "Mountain lion spotted in Boulder apartment stairwell one day after CPW warned of increased activity",
+      "source": "Denver7",
+      "date": "2026-12-09",
+      "category": "local",
+      "thumbnail": "https://ewscripps.brightspotcdn.com/eb/98/2de5177540edab424a451ec19afa/1000058249.JPG",
+      "link": "https://www.denver7.com/news/local-news/mountain-lion-spotted-in-boulder-apartment-stairwell-days-after-cpw-warns-of-increased-activity",
+      "type": "auto",
+      "addedAt": "2026-12-09T19:36:27.462Z",
+      "expiresAt": "2026-12-14T19:36:27.462Z"
+    },
+    {
+      "id": "auto-fox31-dfmuw",
+      "title": "Hundreds flee critical crossroads in Haiti as forces intensify attack on gangs",
+      "source": "FOX31",
+      "date": "2026-12-09",
+      "category": "local",
+      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/6b199c6a026418.98173923.jpeg?w=900",
+      "link": "https://kdvr.com/news/money/ap-hundreds-flee-critical-crossroads-in-haiti-as-forces-intensify-attack-on-gangs/",
+      "type": "auto",
+      "addedAt": "2026-12-10T11:54:58.554Z",
+      "expiresAt": "2026-12-15T11:54:58.554Z"
+    },
+    {
+      "id": "auto-youtube-j9xo9k",
+      "title": "Dozens of items in JonBenét Ramsey case being retested for DNA in renewed effort",
+      "source": "9NEWS",
+      "date": "2026-12-09",
+      "category": "videos",
+      "thumbnail": "https://i2.ytimg.com/vi/MqonVrVs4Nw/hqdefault.jpg",
+      "link": "https://www.youtube.com/shorts/MqonVrVs4Nw",
+      "type": "auto",
+      "addedAt": "2026-12-10T11:54:58.550Z",
+      "expiresAt": "2026-12-15T11:54:58.550Z"
+    },
+    {
+      "id": "auto-denver7-jxv5pe",
+      "title": "Energy drinks, pre-workout supplements linked to increased reports of cardiac arrest and heart attacks",
+      "source": "Denver7",
+      "date": "2026-12-09",
+      "category": "local",
+      "thumbnail": "https://ewscripps.brightspotcdn.com/fe/f3/8ed81b214e199a83a535df818b38/screenshot-2026-12-09-at-6-58-00-am.png",
+      "link": "https://www.denver7.com/news/local-news/energy-drinks-pre-workout-supplements-linked-to-increased-reports-of-cardiac-arrest-and-heart-attacks",
+      "type": "auto",
+      "addedAt": "2026-12-09T19:36:27.462Z",
+      "expiresAt": "2026-12-14T19:36:27.462Z"
+    },
+    {
+      "id": "auto-fox31-esnvc4",
+      "title": "State Patrol trooper involved in crash on Highway 94 in Colorado Springs",
+      "source": "FOX31",
+      "date": "2026-12-09",
+      "category": "local",
+      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/10/csp.jpeg?w=900",
+      "link": "https://kdvr.com/news/local/state-patrol-trooper-involved-in-crash-on-highway-94-in-colorado-springs/",
+      "type": "auto",
+      "addedAt": "2026-12-10T11:54:58.554Z",
+      "expiresAt": "2026-12-15T11:54:58.554Z"
+    },
+    {
+      "id": "auto-youtube-atulnn",
+      "title": "Small talk, big impact: What not to say at holiday gatherings",
+      "source": "9NEWS",
+      "date": "2026-12-09",
+      "category": "videos",
+      "thumbnail": "https://img.youtube.com/vi/IDToKa5W-Mg/hqdefault.jpg",
+      "link": "https://www.youtube.com/watch?v=IDToKa5W-Mg",
+      "type": "auto",
+      "addedAt": "2026-12-10T11:54:58.550Z",
+      "expiresAt": "2026-12-15T11:54:58.550Z"
+    },
+    {
+      "id": "auto-denver7-hxw6x9",
+      "title": "Former rescue director charged with 130 counts of animal cruelty after cats seized from Lakewood home",
+      "source": "Denver7",
+      "date": "2026-12-09",
+      "category": "local",
+      "thumbnail": null,
+      "link": "https://www.denver7.com/news/local-news/former-rescue-director-charged-with-130-counts-of-animal-cruelty-after-cats-seized-from-lakewood-home",
+      "type": "auto",
+      "addedAt": "2026-12-10T11:54:58.674Z",
+      "expiresAt": "2026-12-15T11:54:58.674Z"
+    },
+    {
+      "id": "auto-fox31-jtbzs1",
+      "title": "Broncos’ Zach Allen named AFC Defensive Player of the Week",
+      "source": "FOX31",
+      "date": "2026-12-09",
+      "category": "local",
+      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/AP26342248128941.jpg?w=900",
+      "link": "https://kdvr.com/sports/denver-broncos/broncos-zach-allen-named-afc-defensive-player-of-the-week/",
+      "type": "auto",
+      "addedAt": "2026-12-10T11:54:58.554Z",
+      "expiresAt": "2026-12-15T11:54:58.554Z"
+    },
+    {
+      "id": "auto-youtube-6a77cu",
+      "title": "Sundance announces 107 feature films for first festival in Boulder",
+      "source": "9NEWS",
+      "date": "2026-12-09",
+      "category": "videos",
+      "thumbnail": "https://img.youtube.com/vi/t8luLGb5_cs/hqdefault.jpg",
+      "link": "https://www.youtube.com/watch?v=t8luLGb5_cs",
+      "type": "auto",
+      "addedAt": "2026-12-10T11:54:58.550Z",
+      "expiresAt": "2026-12-15T11:54:58.550Z"
+    },
+    {
+      "id": "auto-denver7-6z54ov",
+      "title": "Denver fifth graders learn coding and AI literacy through a digital dance party",
+      "source": "Denver7",
+      "date": "2026-12-09",
+      "category": "local",
+      "thumbnail": null,
+      "link": "https://www.denver7.com/news/local-news/denver-fifth-graders-learn-coding-and-ai-literacy-through-a-digital-dance-party",
+      "type": "auto",
+      "addedAt": "2026-12-10T11:54:58.674Z",
+      "expiresAt": "2026-12-15T11:54:58.674Z"
+    },
+    {
+      "id": "auto-fox31-tikiab",
+      "title": "Jokić meets his match in hilarious interview with 11-year-old fan",
+      "source": "FOX31",
+      "date": "2026-12-09",
+      "category": "local",
+      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2025/10/68e844cecf4172.83529027.jpeg?w=900",
+      "link": "https://kdvr.com/sports/denver-nuggets/jokic-meets-his-match-in-hilarious-interview-with-11-year-old-fan/",
+      "type": "auto",
+      "addedAt": "2026-12-10T11:54:58.554Z",
+      "expiresAt": "2026-12-15T11:54:58.554Z"
+    },
+    {
+      "id": "auto-youtube-om807q",
+      "title": "Breckenridge Ski Area hosting its first ski and snowboard Grand Prix in more than a decade",
+      "source": "9NEWS",
+      "date": "2026-12-09",
+      "category": "videos",
+      "thumbnail": "https://i3.ytimg.com/vi/Ji9yg6bFBFY/hqdefault.jpg",
+      "link": "https://www.youtube.com/shorts/Ji9yg6bFBFY",
+      "type": "auto",
+      "addedAt": "2026-12-10T11:54:58.550Z",
+      "expiresAt": "2026-12-15T11:54:58.550Z"
     },
     {
       "id": "auto-denver7-xa1c7h",
@@ -397,18 +601,6 @@
       "expiresAt": "2026-12-13T17:23:23.268Z"
     },
     {
-      "id": "auto-denver7-fdqvq4",
-      "title": "Colorado Universal Preschool registration opens for upcoming school year",
-      "source": "Denver7",
-      "date": "2026-12-08",
-      "category": "local",
-      "thumbnail": null,
-      "link": "https://www.denver7.com/news/local-news/colorado-universal-preschool-registration-opens-for-upcoming-school-year",
-      "type": "auto",
-      "addedAt": "2026-12-08T17:23:23.395Z",
-      "expiresAt": "2026-12-13T17:23:23.395Z"
-    },
-    {
       "id": "auto-fox31-ycha27",
       "title": "Water.org to unveil Blue Access coalition with the World Bank to raise $10B for better water access",
       "source": "FOX31",
@@ -433,18 +625,6 @@
       "expiresAt": "2026-12-13T17:23:23.268Z"
     },
     {
-      "id": "auto-denver7-hnqoqt",
-      "title": "Aurora City Council weighs new data center zoning rules as Colorado communities push back on growth",
-      "source": "Denver7",
-      "date": "2026-12-08",
-      "category": "local",
-      "thumbnail": null,
-      "link": "https://www.denver7.com/news/local-news/in-your-community/aurora-arapahoe-county/aurora-city-council-weighs-new-data-center-zoning-rules-as-colorado-communities-push-back-on-growth",
-      "type": "auto",
-      "addedAt": "2026-12-08T17:23:23.395Z",
-      "expiresAt": "2026-12-13T17:23:23.395Z"
-    },
-    {
       "id": "auto-fox31-iw3eu5",
       "title": "Britain will ban children under 16 from social media platforms from May",
       "source": "FOX31",
@@ -455,222 +635,6 @@
       "type": "auto",
       "addedAt": "2026-12-08T17:23:23.267Z",
       "expiresAt": "2026-12-13T17:23:23.267Z"
-    },
-    {
-      "id": "auto-youtube-9cz8q3",
-      "title": "Congress delays SNAP cost-sharing in farm bill deal",
-      "source": "9NEWS",
-      "date": "2026-12-08",
-      "category": "videos",
-      "thumbnail": "https://img.youtube.com/vi/dgaaps3gauY/hqdefault.jpg",
-      "link": "https://www.youtube.com/watch?v=dgaaps3gauY",
-      "type": "auto",
-      "addedAt": "2026-12-08T17:23:23.268Z",
-      "expiresAt": "2026-12-13T17:23:23.268Z"
-    },
-    {
-      "id": "auto-fox31-xnysjm",
-      "title": "China’s trade surplus edges closer to last year’s record as November exports soar",
-      "source": "FOX31",
-      "date": "2026-12-08",
-      "category": "local",
-      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/6b177b85f35668.81496413.jpeg?w=900",
-      "link": "https://kdvr.com/news/money/ap-chinas-trade-surplus-edges-closer-to-last-years-record-as-november-exports-soar/",
-      "type": "auto",
-      "addedAt": "2026-12-08T17:23:23.267Z",
-      "expiresAt": "2026-12-13T17:23:23.267Z"
-    },
-    {
-      "id": "auto-youtube-qxl3n5",
-      "title": "Aurora moves forward with large data center restrictions near residentially zoned areas",
-      "source": "9NEWS",
-      "date": "2026-12-08",
-      "category": "videos",
-      "thumbnail": "https://img.youtube.com/vi/eb0SpO6uXxE/hqdefault.jpg",
-      "link": "https://www.youtube.com/watch?v=eb0SpO6uXxE",
-      "type": "auto",
-      "addedAt": "2026-12-08T17:23:23.268Z",
-      "expiresAt": "2026-12-13T17:23:23.268Z"
-    },
-    {
-      "id": "auto-fox31-dwcoir",
-      "title": "State health officials should make the call on measles deaths, US disease-tracking group says",
-      "source": "FOX31",
-      "date": "2026-12-08",
-      "category": "local",
-      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/6b1773c6657ae4.54605432.jpeg?w=900",
-      "link": "https://kdvr.com/news/health/ap-state-health-officials-should-make-the-call-on-measles-deaths-us-disease-tracking-group-says/",
-      "type": "auto",
-      "addedAt": "2026-12-08T17:23:23.267Z",
-      "expiresAt": "2026-12-13T17:23:23.267Z"
-    },
-    {
-      "id": "auto-youtube-bp3ruc",
-      "title": "CSU releases documents leading to athletics shakeup",
-      "source": "9NEWS",
-      "date": "2026-12-08",
-      "category": "videos",
-      "thumbnail": "https://img.youtube.com/vi/rE6YQWjb5HI/hqdefault.jpg",
-      "link": "https://www.youtube.com/watch?v=rE6YQWjb5HI",
-      "type": "auto",
-      "addedAt": "2026-12-08T17:23:23.268Z",
-      "expiresAt": "2026-12-13T17:23:23.268Z"
-    },
-    {
-      "id": "auto-denver7-um75x8",
-      "title": "A bright but chilly Tuesday across Colorado",
-      "source": "Denver7",
-      "date": "2026-12-08",
-      "category": "local",
-      "thumbnail": "https://ewscripps.brightspotcdn.com/1a/4d/59856b944a69a710194d81902f00/poster-image-2026-12-08t071830-777.jpg",
-      "link": "https://www.denver7.com/weather/denver-weather/a-bright-but-chilly-tuesday-across-colorado",
-      "type": "auto",
-      "addedAt": "2026-12-09T02:59:45.774Z",
-      "expiresAt": "2026-12-14T02:59:45.774Z"
-    },
-    {
-      "id": "auto-fox31-1h1hxc",
-      "title": "Chipotle opening 3 new Colorado locations before end of year",
-      "source": "FOX31",
-      "date": "2026-12-08",
-      "category": "local",
-      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/06/GettyImages-495542806-e1780592805320.jpg?w=900",
-      "link": "https://kdvr.com/news/local/chipotle-opening-3-new-colorado-locations-before-end-of-year/",
-      "type": "auto",
-      "addedAt": "2026-12-09T02:59:45.665Z",
-      "expiresAt": "2026-12-14T02:59:45.665Z"
-    },
-    {
-      "id": "auto-youtube-qquhow",
-      "title": "Gaining weight during the holiday season | Ways to prevent holiday weight gain this year",
-      "source": "9NEWS",
-      "date": "2026-12-08",
-      "category": "videos",
-      "thumbnail": "https://img.youtube.com/vi/AMjOye5Ug9U/hqdefault.jpg",
-      "link": "https://www.youtube.com/watch?v=AMjOye5Ug9U",
-      "type": "auto",
-      "addedAt": "2026-12-09T02:59:45.668Z",
-      "expiresAt": "2026-12-14T02:59:45.668Z"
-    },
-    {
-      "id": "auto-denver7-c7zadm",
-      "title": "Flu cases rise across Colorado following Thanksgiving gatherings and travel",
-      "source": "Denver7",
-      "date": "2026-12-07",
-      "category": "local",
-      "thumbnail": "https://ewscripps.brightspotcdn.com/8d/2a/aba9c1b64df1bd24d7c64ddaa96d/screenshot-2026-12-07-at-4-18-17-am.png",
-      "link": "https://www.denver7.com/news/local-news/flu-cases-rise-across-colorado-following-thanksgiving-gatherings-and-travel",
-      "type": "auto",
-      "addedAt": "2026-12-07T17:47:47.641Z",
-      "expiresAt": "2026-12-12T17:47:47.641Z"
-    },
-    {
-      "id": "auto-fox31-m1iosz",
-      "title": "Microsoft president joins industry calls for AI safety guardrails and urges 'legal limits'",
-      "source": "FOX31",
-      "date": "2026-12-08",
-      "category": "local",
-      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/6b182b50803196.25008325.jpeg?w=900",
-      "link": "https://kdvr.com/news/money/ap-microsoft-president-joins-industry-calls-for-ai-safety-guardrails-and-urges-legal-limits/",
-      "type": "auto",
-      "addedAt": "2026-12-09T02:59:45.665Z",
-      "expiresAt": "2026-12-14T02:59:45.665Z"
-    },
-    {
-      "id": "auto-youtube-zhx1e8",
-      "title": "Water main break closes area around Lincoln, Broadway and 16th Street in Denver",
-      "source": "9NEWS",
-      "date": "2026-12-08",
-      "category": "videos",
-      "thumbnail": "https://img.youtube.com/vi/AlNBXMrEfFM/hqdefault.jpg",
-      "link": "https://www.youtube.com/watch?v=AlNBXMrEfFM",
-      "type": "auto",
-      "addedAt": "2026-12-09T02:59:45.668Z",
-      "expiresAt": "2026-12-14T02:59:45.668Z"
-    },
-    {
-      "id": "auto-denver7-t3nskl",
-      "title": "'This definitely felt historic:' Idaho Springs gridlocked as I-70 backups spill into mountain town",
-      "source": "Denver7",
-      "date": "2026-12-07",
-      "category": "local",
-      "thumbnail": "https://ewscripps.brightspotcdn.com/ee/ff/974cce1d4ccca87049aec33ad570/jeannie-dalrymple.jpg",
-      "link": "https://www.denver7.com/news/local-news/this-definitely-felt-historic-idaho-springs-gridlocked-as-i-70-backups-spill-into-mountain-town",
-      "type": "auto",
-      "addedAt": "2026-12-07T17:47:47.641Z",
-      "expiresAt": "2026-12-12T17:47:47.641Z"
-    },
-    {
-      "id": "auto-fox31-3uyl2c",
-      "title": "Lawmakers will vote on whether to spend billions fixing Britain's crumbling Parliament",
-      "source": "FOX31",
-      "date": "2026-12-08",
-      "category": "local",
-      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/6b181183a0da65.26471856.jpeg?w=900",
-      "link": "https://kdvr.com/news/money/ap-lawmakers-will-vote-on-whether-to-spend-billions-fixing-britains-crumbling-parliament/",
-      "type": "auto",
-      "addedAt": "2026-12-09T02:59:45.665Z",
-      "expiresAt": "2026-12-14T02:59:45.665Z"
-    },
-    {
-      "id": "auto-youtube-6ygh3s",
-      "title": "Colorado regulators seek to clarify rules for magic mushrooms",
-      "source": "9NEWS",
-      "date": "2026-12-08",
-      "category": "videos",
-      "thumbnail": "https://img.youtube.com/vi/5OQ-9rf6hZo/hqdefault.jpg",
-      "link": "https://www.youtube.com/watch?v=5OQ-9rf6hZo",
-      "type": "auto",
-      "addedAt": "2026-12-09T02:59:45.668Z",
-      "expiresAt": "2026-12-14T02:59:45.668Z"
-    },
-    {
-      "id": "auto-denver7-9ebilq",
-      "title": "Clear Creek County sergeant describes factors behind weekend I-70 gridlock at Floyd Hill",
-      "source": "Denver7",
-      "date": "2026-12-07",
-      "category": "local",
-      "thumbnail": "https://ewscripps.brightspotcdn.com/26/89/0c50b9ff4334b5d2199c12fdc064/i70-image.jpg",
-      "link": "https://www.denver7.com/news/local-news/clear-creek-county-sergeant-describes-factors-behind-weekend-i-70-gridlock-at-floyd-hill",
-      "type": "auto",
-      "addedAt": "2026-12-07T17:47:47.641Z",
-      "expiresAt": "2026-12-12T17:47:47.641Z"
-    },
-    {
-      "id": "auto-fox31-b3i3y5",
-      "title": "Red light cameras going live at these Wheat Ridge intersections",
-      "source": "FOX31",
-      "date": "2026-12-07",
-      "category": "local",
-      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2018/07/july-12-18-joe-st-george-screenshot.jpeg?w=900",
-      "link": "https://kdvr.com/news/local/red-light-cameras-going-live-at-these-wheat-ridge-intersections/",
-      "type": "auto",
-      "addedAt": "2026-12-08T05:53:12.828Z",
-      "expiresAt": "2026-12-13T05:53:12.828Z"
-    },
-    {
-      "id": "auto-youtube-4338go",
-      "title": "CSU releases records behind firings of Mora, Weber",
-      "source": "9NEWS",
-      "date": "2026-12-08",
-      "category": "videos",
-      "thumbnail": "https://img.youtube.com/vi/45F9QoLSxq0/hqdefault.jpg",
-      "link": "https://www.youtube.com/watch?v=45F9QoLSxq0",
-      "type": "auto",
-      "addedAt": "2026-12-09T02:59:45.668Z",
-      "expiresAt": "2026-12-14T02:59:45.668Z"
-    },
-    {
-      "id": "auto-denver7-hpfqdg",
-      "title": "Strings and science, Colorado School of Mines student finds harmony in both",
-      "source": "Denver7",
-      "date": "2026-12-07",
-      "category": "local",
-      "thumbnail": "https://ewscripps.brightspotcdn.com/ec/76/66fab7af4005acc4a748edd4af0e/ava-playing-on-campus.jpg",
-      "link": "https://www.denver7.com/news/positive-news/strings-and-science-colorado-school-of-mines-student-finds-harmony-in-both",
-      "type": "auto",
-      "addedAt": "2026-12-08T05:53:12.664Z",
-      "expiresAt": "2026-12-13T05:53:12.664Z"
     }
   ],
   "config": {
@@ -681,5 +645,5 @@
     "clickedExpireDays": 5,
     "newsJsonPath": "/home/runner/work/DenverSam/DenverSam/data/news.json"
   },
-  "lastUpdated": "2026-12-09T19:36:27.464Z"
+  "lastUpdated": "2026-12-10T11:54:58.676Z"
 }
