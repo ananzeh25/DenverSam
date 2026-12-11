@@ -1,42 +1,6 @@
 {
   "news": [
     {
-      "id": 33,
-      "title": "Texas Lost Half of Its $10 Million Bitcoin Investment",
-      "source": "Spectrum News",
-      "date": "2026-12-09",
-      "category": "national",
-      "thumbnail": "https://images.unsplash.com/photo-1518546305927-5a555bb7020d?w=400&h=280&fit=crop",
-      "link": "https://spectrumlocalnews.com/tx/south-texas-el-paso/news/2026/12/09/texas-lost-half-of-its--10-million-bitcoin-investment",
-      "type": "editor",
-      "addedAt": "2026-12-10T16:00:00.000Z",
-      "expiresAt": "2026-12-15T16:00:00.000Z"
-    },
-    {
-      "id": 32,
-      "title": "ICE Loses Courtroom Credibility as Judges Flag False Statements",
-      "source": "Bloomberg Law",
-      "date": "2026-12-09",
-      "category": "national",
-      "thumbnail": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=400&h=280&fit=crop",
-      "link": "https://news.bloomberglaw.com/us-law-week/ice-loses-courtroom-credibility-as-judges-flag-false-statements",
-      "type": "editor",
-      "addedAt": "2026-12-10T15:00:00.000Z",
-      "expiresAt": "2026-12-15T15:00:00.000Z"
-    },
-    {
-      "id": 31,
-      "title": "Quality Problems Cut U.S. Demand for Venezuelan Oil",
-      "source": "OilPrice",
-      "date": "2026-12-09",
-      "category": "world",
-      "thumbnail": "https://images.unsplash.com/photo-1513828583688-c52646db42da?w=400&h=280&fit=crop",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Quality-Problems-Cut-US-Demand-for-Venezuelan-Oil.html",
-      "type": "editor",
-      "addedAt": "2026-12-10T14:00:00.000Z",
-      "expiresAt": "2026-12-15T14:00:00.000Z"
-    },
-    {
       "id": 30,
       "title": "SpaceX: AT&T, T-Mobile, Verizon Formed a 'Cartel' to Stop Starlink Mobile",
       "source": "PCMag",
@@ -49,16 +13,16 @@
       "expiresAt": "2026-12-15T12:00:00.000Z"
     },
     {
-      "id": "auto-denver7-j129ha",
-      "title": "Elbert County commissioners approve proposal to rezone site of future data center",
+      "id": "auto-denver7-8yrhye",
+      "title": "FBI Denver offers $20,000 reward for information leading to arrest of Aurora murder suspect",
       "source": "Denver7",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "category": "local",
-      "thumbnail": "https://ewscripps.brightspotcdn.com/f0/47/c4cfc8194753bed1ea5f1133919b/screenshot-2026-11-18-at-7-42-54-pm.png",
-      "link": "https://www.denver7.com/news/local-news/elbert-county-commissioners-approve-proposal-to-rezone-site-of-future-data-center",
+      "thumbnail": "https://ewscripps.brightspotcdn.com/d9/cc/50b7006640a8833e55da554a670e/screenshot-2026-12-10-at-5-17-09-pm.png",
+      "link": "https://www.denver7.com/news/local-news/in-your-community/aurora-arapahoe-county/fbi-denver-offers-20-000-reward-for-information-leading-to-arrest-of-aurora-murder-suspect",
       "type": "auto",
-      "addedAt": "2026-12-10T11:54:58.674Z",
-      "expiresAt": "2026-12-15T11:54:58.674Z"
+      "addedAt": "2026-12-11T04:56:50.590Z",
+      "expiresAt": "2026-12-16T04:56:50.590Z"
     },
     {
       "id": 28,
@@ -73,16 +37,40 @@
       "expiresAt": "2026-12-15T10:00:00.000Z"
     },
     {
-      "id": "auto-fox31-3koanl",
-      "title": "Vietnam fast-tracks $920 million Trump Tower in Hanoi as US tariff talks continue",
+      "id": "auto-fox31-ynsmlz",
+      "title": "Greece tightens cybersecurity after major AI-assisted attack on government services",
       "source": "FOX31",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "category": "local",
-      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/6b18bdcb72e393.54257383.jpeg?w=900",
-      "link": "https://kdvr.com/news/money/ap-vietnam-fast-tracks-920-million-trump-tower-in-hanoi-as-us-tariff-talks-continue/",
+      "thumbnail": null,
+      "link": "https://kdvr.com/news/technology/ap-greece-tightens-cybersecurity-after-major-ai-assisted-attack-on-government-services/",
       "type": "auto",
-      "addedAt": "2026-12-09T19:36:27.460Z",
-      "expiresAt": "2026-12-14T19:36:27.460Z"
+      "addedAt": "2026-12-11T04:56:50.431Z",
+      "expiresAt": "2026-12-16T04:56:50.431Z"
+    },
+    {
+      "id": 33,
+      "title": "Texas Lost Half of Its $10 Million Bitcoin Investment",
+      "source": "Spectrum News",
+      "date": "2026-12-09",
+      "category": "national",
+      "thumbnail": "https://images.unsplash.com/photo-1518546305927-5a555bb7020d?w=400&h=280&fit=crop",
+      "link": "https://spectrumlocalnews.com/tx/south-texas-el-paso/news/2026/12/09/texas-lost-half-of-its--10-million-bitcoin-investment",
+      "type": "editor",
+      "addedAt": "2026-12-10T16:00:00.000Z",
+      "expiresAt": "2026-12-15T16:00:00.000Z"
+    },
+    {
+      "id": "auto-youtube-clgsfw",
+      "title": "Colorado Parole Board elected to release prime suspect in 2022 death in Englewood, 9NEWS Investigate",
+      "source": "9NEWS",
+      "date": "2026-12-10",
+      "category": "videos",
+      "thumbnail": "https://img.youtube.com/vi/3Mmv5pH8cBg/hqdefault.jpg",
+      "link": "https://www.youtube.com/watch?v=3Mmv5pH8cBg",
+      "type": "auto",
+      "addedAt": "2026-12-11T04:56:50.435Z",
+      "expiresAt": "2026-12-16T04:56:50.435Z"
     },
     {
       "id": 32,
@@ -97,16 +85,64 @@
       "expiresAt": "2026-12-15T15:00:00.000Z"
     },
     {
-      "id": "auto-youtube-1s2qxr",
-      "title": "Boulder officials say DNA offers the best hope to finally solve JonBenét Ramsey case",
-      "source": "9NEWS",
-      "date": "2026-12-09",
-      "category": "videos",
-      "thumbnail": "https://i1.ytimg.com/vi/0yfR0kcOR1s/hqdefault.jpg",
-      "link": "https://www.youtube.com/shorts/0yfR0kcOR1s",
+      "id": "auto-denver7-j129ha",
+      "title": "Elbert County commissioners approve proposal to rezone site of future data center",
+      "source": "Denver7",
+      "date": "2026-12-10",
+      "category": "local",
+      "thumbnail": "https://ewscripps.brightspotcdn.com/f0/47/c4cfc8194753bed1ea5f1133919b/screenshot-2026-11-18-at-7-42-54-pm.png",
+      "link": "https://www.denver7.com/news/local-news/elbert-county-commissioners-approve-proposal-to-rezone-site-of-future-data-center",
       "type": "auto",
-      "addedAt": "2026-12-09T19:36:27.454Z",
-      "expiresAt": "2026-12-14T19:36:27.454Z"
+      "addedAt": "2026-12-10T11:54:58.674Z",
+      "expiresAt": "2026-12-15T11:54:58.674Z"
+    },
+    {
+      "id": 31,
+      "title": "Quality Problems Cut U.S. Demand for Venezuelan Oil",
+      "source": "OilPrice",
+      "date": "2026-12-09",
+      "category": "world",
+      "thumbnail": "https://images.unsplash.com/photo-1513828583688-c52646db42da?w=400&h=280&fit=crop",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Quality-Problems-Cut-US-Demand-for-Venezuelan-Oil.html",
+      "type": "editor",
+      "addedAt": "2026-12-10T14:00:00.000Z",
+      "expiresAt": "2026-12-15T14:00:00.000Z"
+    },
+    {
+      "id": "auto-fox31-1b295w",
+      "title": "Inflation likely stayed high last month even as gas prices fell",
+      "source": "FOX31",
+      "date": "2026-12-10",
+      "category": "local",
+      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/6b1a834e03cdc5.51717016.jpeg?w=900",
+      "link": "https://kdvr.com/news/money/ap-inflation-likely-stayed-high-last-month-even-as-gas-prices-fell/",
+      "type": "auto",
+      "addedAt": "2026-12-11T04:56:50.431Z",
+      "expiresAt": "2026-12-16T04:56:50.431Z"
+    },
+    {
+      "id": 32,
+      "title": "ICE Loses Courtroom Credibility as Judges Flag False Statements",
+      "source": "Bloomberg Law",
+      "date": "2026-12-09",
+      "category": "national",
+      "thumbnail": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=400&h=280&fit=crop",
+      "link": "https://news.bloomberglaw.com/us-law-week/ice-loses-courtroom-credibility-as-judges-flag-false-statements",
+      "type": "editor",
+      "addedAt": "2026-12-10T15:00:00.000Z",
+      "expiresAt": "2026-12-15T15:00:00.000Z"
+    },
+    {
+      "id": "auto-youtube-tc4w7m",
+      "title": "Man recovering at hospital after getting lost while hiking Mount Elbert",
+      "source": "9NEWS",
+      "date": "2026-12-10",
+      "category": "videos",
+      "thumbnail": "https://img.youtube.com/vi/KhCRu1270Rw/hqdefault.jpg",
+      "link": "https://www.youtube.com/watch?v=KhCRu1270Rw",
+      "type": "auto",
+      "addedAt": "2026-12-11T04:56:50.435Z",
+      "expiresAt": "2026-12-16T04:56:50.435Z"
     },
     {
       "id": 31,
@@ -145,16 +181,16 @@
       "expiresAt": "2026-12-15T11:00:00.000Z"
     },
     {
-      "id": "auto-fox31-9sytjt",
-      "title": "Suspected impaired driver causes 2 crashes in 1 day, totals patrol vehicle",
+      "id": "auto-fox31-s8k2l2",
+      "title": "US futures sink and global stocks are mixed after the Fed hikes rates",
       "source": "FOX31",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "category": "local",
-      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/DUi-Crash-San-Miguel.jpeg?w=640",
-      "link": "https://kdvr.com/news/local/suspected-impaired-driver-causes-2-crashes-in-1-day-totals-patrol-vehicle/",
+      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/6b1a754262ea52.19120293.jpeg?w=900",
+      "link": "https://kdvr.com/news/money/ap-asian-stocks-climb-and-us-futures-fall-after-the-fed-hikes-rates/",
       "type": "auto",
-      "addedAt": "2026-12-09T19:36:27.460Z",
-      "expiresAt": "2026-12-14T19:36:27.460Z"
+      "addedAt": "2026-12-11T04:56:50.431Z",
+      "expiresAt": "2026-12-16T04:56:50.431Z"
     },
     {
       "id": 27,
@@ -169,16 +205,16 @@
       "expiresAt": "2026-12-13T12:00:00.000Z"
     },
     {
-      "id": "auto-youtube-uvbt5f",
-      "title": "Prep Rally | HONOR ROLL (12.8)",
+      "id": "auto-youtube-ydmcw3",
+      "title": "Latest headlines | El Paso County deputy placed on leave after viral encounter with woman and young",
       "source": "9NEWS",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "category": "videos",
-      "thumbnail": "https://img.youtube.com/vi/flFWKnPgALE/hqdefault.jpg",
-      "link": "https://www.youtube.com/watch?v=flFWKnPgALE",
+      "thumbnail": "https://img.youtube.com/vi/nFKl0WiEQEc/hqdefault.jpg",
+      "link": "https://www.youtube.com/watch?v=nFKl0WiEQEc",
       "type": "auto",
-      "addedAt": "2026-12-09T19:36:27.454Z",
-      "expiresAt": "2026-12-14T19:36:27.454Z"
+      "addedAt": "2026-12-11T04:56:50.435Z",
+      "expiresAt": "2026-12-16T04:56:50.435Z"
     },
     {
       "id": 26,
@@ -217,16 +253,16 @@
       "expiresAt": "2026-12-13T08:00:00.000Z"
     },
     {
-      "id": "auto-fox31-a963v1",
-      "title": "When will Colorado voter-approved statewide ballot measures take effect?",
+      "id": "auto-fox31-ek5ztw",
+      "title": "Vietnam defense expo showcases domestic weapons as Hanoi seeks to reduce reliance on Russia",
       "source": "FOX31",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "category": "local",
-      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/11/Getty-Capitol-Sunny.jpg?w=900",
-      "link": "https://kdvr.com/news/local/when-will-colorado-voter-approved-statewide-ballot-measures-take-effect/",
+      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/6b1a627f83d5c1.78492723.jpeg?w=900",
+      "link": "https://kdvr.com/news/money/ap-vietnam-defense-expo-showcases-domestic-weapons-as-hanoi-seeks-to-reduce-reliance-on-russia/",
       "type": "auto",
-      "addedAt": "2026-12-09T19:36:27.460Z",
-      "expiresAt": "2026-12-14T19:36:27.460Z"
+      "addedAt": "2026-12-11T04:56:50.431Z",
+      "expiresAt": "2026-12-16T04:56:50.431Z"
     },
     {
       "id": 24,
@@ -241,16 +277,16 @@
       "expiresAt": "2026-12-13T07:00:00.000Z"
     },
     {
-      "id": "auto-youtube-q4gllb",
-      "title": "Colorado records warmest and wettest fall on record",
+      "id": "auto-youtube-odgf4o",
+      "title": "Car used in illegal street race could spend nearly a year in impound lot under Thornton proposal",
       "source": "9NEWS",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "category": "videos",
-      "thumbnail": "https://i1.ytimg.com/vi/P6Ke16x6sIc/hqdefault.jpg",
-      "link": "https://www.youtube.com/shorts/P6Ke16x6sIc",
+      "thumbnail": "https://img.youtube.com/vi/hpUY2_zR2Zw/hqdefault.jpg",
+      "link": "https://www.youtube.com/watch?v=hpUY2_zR2Zw",
       "type": "auto",
-      "addedAt": "2026-12-09T19:36:27.454Z",
-      "expiresAt": "2026-12-14T19:36:27.454Z"
+      "addedAt": "2026-12-11T04:56:50.435Z",
+      "expiresAt": "2026-12-16T04:56:50.435Z"
     },
     {
       "id": 23,
@@ -265,6 +301,150 @@
       "expiresAt": "2026-12-11T10:00:00.000Z"
     },
     {
+      "id": "auto-denver7-1akh4p",
+      "title": "Denver Children's Advocacy Center to build new facility with $10 million from city bond",
+      "source": "Denver7",
+      "date": "2026-12-10",
+      "category": "local",
+      "thumbnail": "https://ewscripps.brightspotcdn.com/9b/f0/cd7ffc45440db63af14ae5b08b61/denver-childrens-advocacy-center-to-build-new-facility-with-10-million-from-city-bond.jpg",
+      "link": "https://www.denver7.com/news/front-range/denver/denver-childrens-advocacy-center-to-build-new-facility-with-10-million-from-city-bond",
+      "type": "auto",
+      "addedAt": "2026-12-11T04:56:50.590Z",
+      "expiresAt": "2026-12-16T04:56:50.590Z"
+    },
+    {
+      "id": "auto-fox31-18kwfw",
+      "title": "New Zealand finds design problems with an Airbus jet switch that killed an engine during a flight",
+      "source": "FOX31",
+      "date": "2026-12-10",
+      "category": "local",
+      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/6b1a4d739fadc1.39896775.jpeg?w=900",
+      "link": "https://kdvr.com/news/money/ap-new-zealand-finds-design-problems-with-an-airbus-jet-switch-that-killed-an-engine-during-a-flight/",
+      "type": "auto",
+      "addedAt": "2026-12-11T04:56:50.431Z",
+      "expiresAt": "2026-12-16T04:56:50.431Z"
+    },
+    {
+      "id": "auto-youtube-qite28",
+      "title": "Breck gets more water to make snow after historically dry year",
+      "source": "9NEWS",
+      "date": "2026-12-10",
+      "category": "videos",
+      "thumbnail": "https://img.youtube.com/vi/752aCeBW78k/hqdefault.jpg",
+      "link": "https://www.youtube.com/watch?v=752aCeBW78k",
+      "type": "auto",
+      "addedAt": "2026-12-11T04:56:50.435Z",
+      "expiresAt": "2026-12-16T04:56:50.435Z"
+    },
+    {
+      "id": "auto-denver7-apqp69",
+      "title": "Broncos have won 7 of past 8 games and face a refreshed Jets team that has a 2-game winning streak",
+      "source": "Denver7",
+      "date": "2026-12-10",
+      "category": "local",
+      "thumbnail": null,
+      "link": "https://www.denver7.com/sports/broncos/broncos-have-won-7-of-past-8-games-and-face-a-refreshed-jets-team-that-has-a-2-game-winning-streak",
+      "type": "auto",
+      "addedAt": "2026-12-11T04:56:50.590Z",
+      "expiresAt": "2026-12-16T04:56:50.590Z"
+    },
+    {
+      "id": "auto-fox31-3koanl",
+      "title": "Vietnam fast-tracks $920 million Trump Tower in Hanoi as US tariff talks continue",
+      "source": "FOX31",
+      "date": "2026-12-09",
+      "category": "local",
+      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/6b18bdcb72e393.54257383.jpeg?w=900",
+      "link": "https://kdvr.com/news/money/ap-vietnam-fast-tracks-920-million-trump-tower-in-hanoi-as-us-tariff-talks-continue/",
+      "type": "auto",
+      "addedAt": "2026-12-09T19:36:27.460Z",
+      "expiresAt": "2026-12-14T19:36:27.460Z"
+    },
+    {
+      "id": "auto-youtube-1s2qxr",
+      "title": "Boulder officials say DNA offers the best hope to finally solve JonBenét Ramsey case",
+      "source": "9NEWS",
+      "date": "2026-12-09",
+      "category": "videos",
+      "thumbnail": "https://i1.ytimg.com/vi/0yfR0kcOR1s/hqdefault.jpg",
+      "link": "https://www.youtube.com/shorts/0yfR0kcOR1s",
+      "type": "auto",
+      "addedAt": "2026-12-09T19:36:27.454Z",
+      "expiresAt": "2026-12-14T19:36:27.454Z"
+    },
+    {
+      "id": "auto-denver7-1rvq12",
+      "title": "Colorado NICU families bond with newborns using scent cloths sewn by volunteers this holiday season",
+      "source": "Denver7",
+      "date": "2026-12-10",
+      "category": "local",
+      "thumbnail": "https://ewscripps.brightspotcdn.com/9f/4c/ba81be1043dd92a5c1bb99a9c258/screenshot-2026-12-10-at-3-02-35-pm.png",
+      "link": "https://www.denver7.com/news/local-news/in-your-community/jeffco/colorado-nicu-families-bond-with-newborns-using-scent-cloths-sewn-by-volunteers-this-holiday-season",
+      "type": "auto",
+      "addedAt": "2026-12-11T04:56:50.590Z",
+      "expiresAt": "2026-12-16T04:56:50.590Z"
+    },
+    {
+      "id": "auto-fox31-9sytjt",
+      "title": "Suspected impaired driver causes 2 crashes in 1 day, totals patrol vehicle",
+      "source": "FOX31",
+      "date": "2026-12-09",
+      "category": "local",
+      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/DUi-Crash-San-Miguel.jpeg?w=640",
+      "link": "https://kdvr.com/news/local/suspected-impaired-driver-causes-2-crashes-in-1-day-totals-patrol-vehicle/",
+      "type": "auto",
+      "addedAt": "2026-12-09T19:36:27.460Z",
+      "expiresAt": "2026-12-14T19:36:27.460Z"
+    },
+    {
+      "id": "auto-youtube-uvbt5f",
+      "title": "Prep Rally | HONOR ROLL (12.8)",
+      "source": "9NEWS",
+      "date": "2026-12-09",
+      "category": "videos",
+      "thumbnail": "https://img.youtube.com/vi/flFWKnPgALE/hqdefault.jpg",
+      "link": "https://www.youtube.com/watch?v=flFWKnPgALE",
+      "type": "auto",
+      "addedAt": "2026-12-09T19:36:27.454Z",
+      "expiresAt": "2026-12-14T19:36:27.454Z"
+    },
+    {
+      "id": "auto-denver7-vuncqm",
+      "title": "Warm winters mean a more difficult situation at Denver-area animals shelters",
+      "source": "Denver7",
+      "date": "2026-12-10",
+      "category": "local",
+      "thumbnail": null,
+      "link": "https://www.denver7.com/lifestyle/pets/warm-winters-mean-a-more-difficult-situation-at-denver-area-animals-shelters",
+      "type": "auto",
+      "addedAt": "2026-12-11T04:56:50.590Z",
+      "expiresAt": "2026-12-16T04:56:50.590Z"
+    },
+    {
+      "id": "auto-fox31-a963v1",
+      "title": "When will Colorado voter-approved statewide ballot measures take effect?",
+      "source": "FOX31",
+      "date": "2026-12-09",
+      "category": "local",
+      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/11/Getty-Capitol-Sunny.jpg?w=900",
+      "link": "https://kdvr.com/news/local/when-will-colorado-voter-approved-statewide-ballot-measures-take-effect/",
+      "type": "auto",
+      "addedAt": "2026-12-09T19:36:27.460Z",
+      "expiresAt": "2026-12-14T19:36:27.460Z"
+    },
+    {
+      "id": "auto-youtube-q4gllb",
+      "title": "Colorado records warmest and wettest fall on record",
+      "source": "9NEWS",
+      "date": "2026-12-09",
+      "category": "videos",
+      "thumbnail": "https://i1.ytimg.com/vi/P6Ke16x6sIc/hqdefault.jpg",
+      "link": "https://www.youtube.com/shorts/P6Ke16x6sIc",
+      "type": "auto",
+      "addedAt": "2026-12-09T19:36:27.454Z",
+      "expiresAt": "2026-12-14T19:36:27.454Z"
+    },
+    {
       "id": "auto-denver7-az4wnt",
       "title": "Mountain lion activity is about to ramp out across Colorado. Here’s what to know to avoid an encounter.",
       "source": "Denver7",
@@ -275,18 +455,6 @@
       "type": "auto",
       "addedAt": "2026-12-09T19:36:27.462Z",
       "expiresAt": "2026-12-14T19:36:27.462Z"
-    },
-    {
-      "id": 22,
-      "title": "Palestinian Christians in West Bank Vow to Remain on Their Land Despite Repeated Attacks",
-      "source": "Anadolu",
-      "date": "2026-12-05",
-      "category": "videos",
-      "thumbnail": "https://i.ytimg.com/vi/iK-d8lD6wqw/hqdefault.jpg",
-      "link": "https://youtu.be/iK-d8lD6wqw",
-      "type": "editor",
-      "addedAt": "2026-12-05T15:00:00.000Z",
-      "expiresAt": "2026-12-10T15:00:00.000Z"
     },
     {
       "id": "auto-fox31-o8etb8",
@@ -301,18 +469,6 @@
       "expiresAt": "2026-12-14T19:36:27.460Z"
     },
     {
-      "id": 21,
-      "title": "Mexico in Talks With Russia Over Citizens Recruited for Ukraine War",
-      "source": "US News",
-      "date": "2026-12-05",
-      "category": "world",
-      "thumbnail": "https://images.unsplash.com/photo-1518639192441-8fce0a366e2e?w=800&h=500&fit=crop",
-      "link": "https://www.usnews.com/news/world/articles/2026-12-03/mexico-in-talks-with-russia-over-citizens-recruited-for-ukraine-war-president-says",
-      "type": "editor",
-      "addedAt": "2026-12-05T14:30:00.000Z",
-      "expiresAt": "2026-12-10T14:30:00.000Z"
-    },
-    {
       "id": "auto-youtube-zc9deh",
       "title": "12/8: Here comes the wind, Colorado!",
       "source": "9NEWS",
@@ -325,18 +481,6 @@
       "expiresAt": "2026-12-14T19:36:27.454Z"
     },
     {
-      "id": 20,
-      "title": "Trump Administration Blocked From Selling Seized Oil Tanker in Court Ruling",
-      "source": "Maritime Executive",
-      "date": "2026-12-05",
-      "category": "national",
-      "thumbnail": "https://maritime-executive.com/media/images/article/Bella-1-USCG-observation.abfbf2.jpg",
-      "link": "https://maritime-executive.com/article/court-dismisses-us-forfeiture-claim-for-oil-tanker-seized-off-venezuela",
-      "type": "editor",
-      "addedAt": "2026-12-05T14:00:00.000Z",
-      "expiresAt": "2026-12-10T14:00:00.000Z"
-    },
-    {
       "id": "auto-denver7-op90ar",
       "title": "Southwest bringing largest airline lounge in the Americas to Denver International Airport",
       "source": "Denver7",
@@ -347,18 +491,6 @@
       "type": "auto",
       "addedAt": "2026-12-09T19:36:27.462Z",
       "expiresAt": "2026-12-14T19:36:27.462Z"
-    },
-    {
-      "id": 19,
-      "title": "Opinion: They Gave Me a Ticket While I Was Fighting Eviction",
-      "source": "Denver Sam",
-      "date": "2026-12-05",
-      "category": "local",
-      "thumbnail": "/media/uploads/Market-and-Walnut-.jpg",
-      "link": "/denver/mail-in-parking-citations/",
-      "type": "editor",
-      "addedAt": "2026-12-05T12:00:00.000Z",
-      "expiresAt": "2026-12-10T12:00:00.000Z"
     },
     {
       "id": "auto-fox31-gxgnle",
@@ -467,174 +599,6 @@
       "type": "auto",
       "addedAt": "2026-12-09T19:36:27.462Z",
       "expiresAt": "2026-12-14T19:36:27.462Z"
-    },
-    {
-      "id": "auto-fox31-esnvc4",
-      "title": "State Patrol trooper involved in crash on Highway 94 in Colorado Springs",
-      "source": "FOX31",
-      "date": "2026-12-09",
-      "category": "local",
-      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/10/csp.jpeg?w=900",
-      "link": "https://kdvr.com/news/local/state-patrol-trooper-involved-in-crash-on-highway-94-in-colorado-springs/",
-      "type": "auto",
-      "addedAt": "2026-12-10T11:54:58.554Z",
-      "expiresAt": "2026-12-15T11:54:58.554Z"
-    },
-    {
-      "id": "auto-youtube-atulnn",
-      "title": "Small talk, big impact: What not to say at holiday gatherings",
-      "source": "9NEWS",
-      "date": "2026-12-09",
-      "category": "videos",
-      "thumbnail": "https://img.youtube.com/vi/IDToKa5W-Mg/hqdefault.jpg",
-      "link": "https://www.youtube.com/watch?v=IDToKa5W-Mg",
-      "type": "auto",
-      "addedAt": "2026-12-10T11:54:58.550Z",
-      "expiresAt": "2026-12-15T11:54:58.550Z"
-    },
-    {
-      "id": "auto-denver7-hxw6x9",
-      "title": "Former rescue director charged with 130 counts of animal cruelty after cats seized from Lakewood home",
-      "source": "Denver7",
-      "date": "2026-12-09",
-      "category": "local",
-      "thumbnail": null,
-      "link": "https://www.denver7.com/news/local-news/former-rescue-director-charged-with-130-counts-of-animal-cruelty-after-cats-seized-from-lakewood-home",
-      "type": "auto",
-      "addedAt": "2026-12-10T11:54:58.674Z",
-      "expiresAt": "2026-12-15T11:54:58.674Z"
-    },
-    {
-      "id": "auto-fox31-jtbzs1",
-      "title": "Broncos’ Zach Allen named AFC Defensive Player of the Week",
-      "source": "FOX31",
-      "date": "2026-12-09",
-      "category": "local",
-      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/AP26342248128941.jpg?w=900",
-      "link": "https://kdvr.com/sports/denver-broncos/broncos-zach-allen-named-afc-defensive-player-of-the-week/",
-      "type": "auto",
-      "addedAt": "2026-12-10T11:54:58.554Z",
-      "expiresAt": "2026-12-15T11:54:58.554Z"
-    },
-    {
-      "id": "auto-youtube-6a77cu",
-      "title": "Sundance announces 107 feature films for first festival in Boulder",
-      "source": "9NEWS",
-      "date": "2026-12-09",
-      "category": "videos",
-      "thumbnail": "https://img.youtube.com/vi/t8luLGb5_cs/hqdefault.jpg",
-      "link": "https://www.youtube.com/watch?v=t8luLGb5_cs",
-      "type": "auto",
-      "addedAt": "2026-12-10T11:54:58.550Z",
-      "expiresAt": "2026-12-15T11:54:58.550Z"
-    },
-    {
-      "id": "auto-denver7-6z54ov",
-      "title": "Denver fifth graders learn coding and AI literacy through a digital dance party",
-      "source": "Denver7",
-      "date": "2026-12-09",
-      "category": "local",
-      "thumbnail": null,
-      "link": "https://www.denver7.com/news/local-news/denver-fifth-graders-learn-coding-and-ai-literacy-through-a-digital-dance-party",
-      "type": "auto",
-      "addedAt": "2026-12-10T11:54:58.674Z",
-      "expiresAt": "2026-12-15T11:54:58.674Z"
-    },
-    {
-      "id": "auto-fox31-tikiab",
-      "title": "Jokić meets his match in hilarious interview with 11-year-old fan",
-      "source": "FOX31",
-      "date": "2026-12-09",
-      "category": "local",
-      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2025/10/68e844cecf4172.83529027.jpeg?w=900",
-      "link": "https://kdvr.com/sports/denver-nuggets/jokic-meets-his-match-in-hilarious-interview-with-11-year-old-fan/",
-      "type": "auto",
-      "addedAt": "2026-12-10T11:54:58.554Z",
-      "expiresAt": "2026-12-15T11:54:58.554Z"
-    },
-    {
-      "id": "auto-youtube-om807q",
-      "title": "Breckenridge Ski Area hosting its first ski and snowboard Grand Prix in more than a decade",
-      "source": "9NEWS",
-      "date": "2026-12-09",
-      "category": "videos",
-      "thumbnail": "https://i3.ytimg.com/vi/Ji9yg6bFBFY/hqdefault.jpg",
-      "link": "https://www.youtube.com/shorts/Ji9yg6bFBFY",
-      "type": "auto",
-      "addedAt": "2026-12-10T11:54:58.550Z",
-      "expiresAt": "2026-12-15T11:54:58.550Z"
-    },
-    {
-      "id": "auto-denver7-xa1c7h",
-      "title": "Driving You Crazy: Left-Turn Showdown - Who goes in front at a unique east Denver offset intersection?",
-      "source": "Denver7",
-      "date": "2026-12-08",
-      "category": "local",
-      "thumbnail": null,
-      "link": "https://www.denver7.com/traffic/driving-you-crazy/driving-you-crazy-left-turn-showdown-who-goes-in-front-at-a-unique-east-denver-offset-intersection",
-      "type": "auto",
-      "addedAt": "2026-12-08T17:23:23.395Z",
-      "expiresAt": "2026-12-13T17:23:23.395Z"
-    },
-    {
-      "id": "auto-fox31-60sebs",
-      "title": "Asian stocks are mixed after Nvidia and other AI stocks drag Wall St lower",
-      "source": "FOX31",
-      "date": "2026-12-08",
-      "category": "local",
-      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/6b1791d34c5c66.33821745.jpeg?w=900",
-      "link": "https://kdvr.com/news/money/ap-asian-stocks-are-mixed-after-nvidia-and-other-ai-stocks-drag-wall-st-lower/",
-      "type": "auto",
-      "addedAt": "2026-12-08T17:23:23.267Z",
-      "expiresAt": "2026-12-13T17:23:23.267Z"
-    },
-    {
-      "id": "auto-youtube-o4znq6",
-      "title": "Remembering longtime 9NEWS anchor Ed Sardella",
-      "source": "9NEWS",
-      "date": "2026-12-08",
-      "category": "videos",
-      "thumbnail": "https://img.youtube.com/vi/9MJpuW0pMls/hqdefault.jpg",
-      "link": "https://www.youtube.com/watch?v=9MJpuW0pMls",
-      "type": "auto",
-      "addedAt": "2026-12-08T17:23:23.268Z",
-      "expiresAt": "2026-12-13T17:23:23.268Z"
-    },
-    {
-      "id": "auto-fox31-ycha27",
-      "title": "Water.org to unveil Blue Access coalition with the World Bank to raise $10B for better water access",
-      "source": "FOX31",
-      "date": "2026-12-08",
-      "category": "local",
-      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/6b178f75756554.76025450.jpeg?w=900",
-      "link": "https://kdvr.com/news/money/ap-water-org-to-unveil-blue-access-coalition-with-the-world-bank-to-raise-10b-for-better-water-access/",
-      "type": "auto",
-      "addedAt": "2026-12-08T17:23:23.267Z",
-      "expiresAt": "2026-12-13T17:23:23.267Z"
-    },
-    {
-      "id": "auto-youtube-frcss0",
-      "title": "Latest Headlines | CSU releases documents leading to the firings of Jim Mora and John Weber",
-      "source": "9NEWS",
-      "date": "2026-12-08",
-      "category": "videos",
-      "thumbnail": "https://img.youtube.com/vi/DyrWjScWUKs/hqdefault.jpg",
-      "link": "https://www.youtube.com/watch?v=DyrWjScWUKs",
-      "type": "auto",
-      "addedAt": "2026-12-08T17:23:23.268Z",
-      "expiresAt": "2026-12-13T17:23:23.268Z"
-    },
-    {
-      "id": "auto-fox31-iw3eu5",
-      "title": "Britain will ban children under 16 from social media platforms from May",
-      "source": "FOX31",
-      "date": "2026-12-08",
-      "category": "local",
-      "thumbnail": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/6b1791c8a72312.06756914.jpeg?w=900",
-      "link": "https://kdvr.com/news/technology/ap-britain-will-ban-children-under-16-from-social-media-platforms-from-may/",
-      "type": "auto",
-      "addedAt": "2026-12-08T17:23:23.267Z",
-      "expiresAt": "2026-12-13T17:23:23.267Z"
     }
   ],
   "config": {
@@ -645,5 +609,5 @@
     "clickedExpireDays": 5,
     "newsJsonPath": "/home/runner/work/DenverSam/DenverSam/data/news.json"
   },
-  "lastUpdated": "2026-12-10T11:54:58.676Z"
+  "lastUpdated": "2026-12-11T04:56:50.592Z"
 }
