@@ -1,6 +1,17 @@
 {
   "news": [
     {
+      "id": 42,
+      "title": "Uber Hit With Antitrust Class Action Over Drivers' Insurance",
+      "source": "Reuters",
+      "date": "2026-12-11",
+      "category": "national",
+      "thumbnail": "https://images.unsplash.com/photo-1554260570-e9689a3418b8?w=400&h=280&fit=crop",
+      "link": "https://www.reuters.com/legal/government/uber-hit-with-antitrust-class-action-over-drivers-insurance-2026-12-11/",
+      "type": "editor",
+      "addedAt": "2026-12-12T18:00:00.000Z"
+    },
+    {
       "id": 41,
       "title": "Rise of Delivery Drones Spurs Record Noise Complaints, DIY Flight Trackers",
       "source": "Ars Technica",
