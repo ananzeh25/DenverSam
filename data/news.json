@@ -1,6 +1,18 @@
 {
   "news": [
     {
+      "id": 38,
+      "title": "Bridgestone Firestone Closing North Carolina Plant",
+      "source": "The Independent",
+      "date": "2026-12-11",
+      "category": "national",
+      "thumbnail": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=280&fit=crop",
+      "link": "https://www.independent.co.uk/us/money/bridgestone-firestone-closing-north-carolina-b3101348.html",
+      "type": "editor",
+      "addedAt": "2026-12-12T14:00:00.000Z",
+      "expiresAt": "2026-12-17T14:00:00.000Z"
+    },
+    {
       "id": 37,
       "title": "ICE Buys Detention Facilities From Private Prisons for Billions",
       "source": "NPR",
