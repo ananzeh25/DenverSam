@@ -1,6 +1,17 @@
 {
   "news": [
     {
+      "id": 41,
+      "title": "Rise of Delivery Drones Spurs Record Noise Complaints, DIY Flight Trackers",
+      "source": "Ars Technica",
+      "date": "2026-12-12",
+      "category": "national",
+      "thumbnail": "https://images.unsplash.com/photo-1473968512647-3e447244af8f?w=400&h=280&fit=crop",
+      "link": "https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/",
+      "type": "editor",
+      "addedAt": "2026-12-12T17:00:00.000Z"
+    },
+    {
       "id": 40,
       "title": "Colorado Hiker Shares Survival Story After Getting Lost on Mount Elbert",
       "source": "9NEWS",
