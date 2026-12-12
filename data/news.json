@@ -1,6 +1,18 @@
 {
   "news": [
     {
+      "id": 36,
+      "title": "U.S. Citizen Charged With Providing Defense Services to Chinese Military",
+      "source": "Dept. of Justice",
+      "date": "2026-12-10",
+      "category": "national",
+      "thumbnail": "https://images.unsplash.com/photo-1555848962-6e79363ec58f?w=400&h=280&fit=crop",
+      "link": "https://www.justice.gov/opa/pr/ecuadorian-us-dual-citizen-charged-united-states-providing-defense-services-chinese-military",
+      "type": "editor",
+      "addedAt": "2026-12-12T12:00:00.000Z",
+      "expiresAt": "2026-12-17T12:00:00.000Z"
+    },
+    {
       "id": 35,
       "title": "Texas Firefighter Detained by ICE",
       "source": "The Guardian",
