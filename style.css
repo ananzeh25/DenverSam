@@ -225,7 +225,7 @@ select:focus {
 
 /* Hero Section */
 .hero-section {
-    background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+    background: linear-gradient(135deg, #1e3a5f 0%, #2d5a87 50%, #3b7cb8 100%);
     padding: 100px 20px 80px;
     text-align: center;
     color: #fff;
