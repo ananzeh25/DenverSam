@@ -1,6 +1,18 @@
 {
   "news": [
     {
+      "id": 34,
+      "title": "Newsom Calls for Legalizing Cannabis Nationally",
+      "source": "Politico",
+      "date": "2026-12-11",
+      "category": "national",
+      "thumbnail": "https://images.unsplash.com/photo-1603909223429-69bb7101f420?w=400&h=280&fit=crop",
+      "link": "https://www.politico.com/news/2026/12/11/newsom-calls-for-legalizing-cannabis-nationally-01206923",
+      "type": "editor",
+      "addedAt": "2026-12-12T10:00:00.000Z",
+      "expiresAt": "2026-12-17T10:00:00.000Z"
+    },
+    {
       "id": 33,
       "title": "Texas Lost Half of Its $10 Million Bitcoin Investment",
       "source": "Spectrum News",
