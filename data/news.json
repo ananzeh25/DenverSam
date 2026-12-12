@@ -1,6 +1,17 @@
 {
   "news": [
     {
+      "id": 40,
+      "title": "Colorado Hiker Shares Survival Story After Getting Lost on Mount Elbert",
+      "source": "9NEWS",
+      "date": "2026-12-10",
+      "category": "local",
+      "thumbnail": "https://images.unsplash.com/photo-1551632811-561732d1e306?w=400&h=280&fit=crop",
+      "link": "https://www.yahoo.com/news/weather-news/articles/colorado-hiker-shares-survival-story-060858969.html",
+      "type": "editor",
+      "addedAt": "2026-12-12T16:00:00.000Z"
+    },
+    {
       "id": 39,
       "title": "Denver Woman Receives 5 Years of Unwanted Furniture Deliveries",
       "source": "9NEWS",
