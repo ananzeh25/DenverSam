@@ -31,6 +31,31 @@
             border-bottom: 1px solid #e5e7eb;
         }
 
+        .news-hero {
+            background: linear-gradient(135deg, #1e3a5f 0%, #2d5a87 50%, #3b7cb8 100%);
+            padding: 32px 20px;
+            text-align: center;
+            color: #fff;
+        }
+        .news-hero h1 {
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin: 0 0 6px;
+        }
+        .news-hero p {
+            font-size: 0.95rem;
+            opacity: 0.85;
+            margin: 0;
+        }
+        @media (max-width: 767px) {
+            .news-hero {
+                padding: 24px 16px;
+            }
+            .news-hero h1 {
+                font-size: 1.5rem;
+            }
+        }
+
         .news-page-logo {
             font-size: 1.5rem;
             font-weight: 700;
@@ -538,6 +563,12 @@
         <a href="/" class="news-page-logo">Denver Sam</a>
         <span style="width: 24px;"></span>
     </div>
+
+    <!-- Hero Section -->
+    <section class="news-hero">
+        <h1>Colorado News</h1>
+        <p>Local stories & headlines</p>
+    </section>
 
     <!-- Today's Weather -->
     <div class="today-weather" id="today-weather">

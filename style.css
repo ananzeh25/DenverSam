@@ -109,9 +109,25 @@ select:focus {
 .site-logo {
     font-size: 28px;
     font-weight: 700;
-    color: #2c3e50;
+    color: #1f2937;
     text-decoration: none;
     letter-spacing: -0.5px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.site-logo::before {
+    content: '';
+    display: inline-block;
+    width: 32px;
+    height: 32px;
+    background: linear-gradient(135deg, #1e3a5f 0%, #2d5a87 100%);
+    border-radius: 8px;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z'/%3E%3Cpolyline points='9 22 9 12 15 12 15 22'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 18px;
 }
 
 .main-nav {
@@ -1589,7 +1605,7 @@ select:focus {
 
 /* Footer Styles */
 .site-footer {
-    background: #1f2937;
+    background: linear-gradient(135deg, #1e3a5f 0%, #2d5a87 100%);
     color: #fff;
     padding: 60px 20px 20px;
 }
@@ -1614,7 +1630,7 @@ select:focus {
 }
 
 .footer-section p {
-    color: #9ca3af;
+    color: rgba(255,255,255,0.7);
     margin-bottom: 10px;
     line-height: 1.6;
 }
