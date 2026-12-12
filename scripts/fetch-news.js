@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * News Feed Fetcher
- * Fetches RSS feeds, merges with existing news, applies expiration rules
+ * Fetches RSS feeds, merges with existing news, applies count-based limits
  * Run manually: node scripts/fetch-news.js
  * Or via GitHub Actions on schedule
  */
@@ -9,13 +9,12 @@
 const fs = require('fs');
 const path = require('path');
 
-// Configuration
+// Configuration - COUNT-BASED LIMITS (no time expiration)
 const CONFIG = {
-    maxArticles: 50,
-    maxNoThumbnail: 5,  // Limit articles without thumbnails
-    autoExpireDays: 5,
-    editorExpireDays: 5,
-    clickedExpireDays: 5,
+    maxEditorArticles: 30,  // Editor picks limit
+    maxFeedArticles: 30,    // Auto-fetched limit
+    maxArticles: 60,        // Total limit
+    maxNoThumbnail: 5,      // Limit articles without thumbnails
     newsJsonPath: path.join(__dirname, '..', 'data', 'news.json')
 };
 
@@ -51,7 +50,6 @@ async function fetchRSS(source) {
             : source.name;
 
         const now = new Date();
-        const expiresAt = new Date(now.getTime() + CONFIG.autoExpireDays * 24 * 60 * 60 * 1000);
 
         return data.items.slice(0, 5).map(item => ({
             id: `auto-${source.name.toLowerCase()}-${hashString(item.link)}`,
@@ -62,8 +60,7 @@ async function fetchRSS(source) {
             thumbnail: extractThumbnail(item, source.category),
             link: item.link,
             type: 'auto',
-            addedAt: now.toISOString(),
-            expiresAt: expiresAt.toISOString()
+            addedAt: now.toISOString()
         }));
     } catch (error) {
         console.error(`Error fetching ${source.name}:`, error.message);
@@ -136,50 +133,33 @@ function saveNews(newsData) {
     console.log(`Saved ${newsData.news.length} articles to news.json`);
 }
 
-function migrateExistingArticles(articles) {
-    const now = new Date();
-    return articles.map(article => {
-        const expireDays = article.type === 'editor' ? CONFIG.editorExpireDays : CONFIG.autoExpireDays;
-        const addedAt = article.addedAt ? new Date(article.addedAt) : now;
-        const expiresAt = new Date(addedAt.getTime() + expireDays * 24 * 60 * 60 * 1000);
-
-        return {
-            ...article,
-            type: article.type || 'editor',
-            addedAt: article.addedAt || now.toISOString(),
-            expiresAt: expiresAt.toISOString()  // Always recalculate based on config
-        };
-    });
-}
-
 function mergeNews(existing, fetched) {
-    const now = new Date();
-
-    // Migrate existing articles to new format
-    const migratedExisting = migrateExistingArticles(existing);
-
-    // Filter out expired articles
-    const activeExisting = migratedExisting.filter(article => {
-        if (!article.expiresAt) return true;
-        return new Date(article.expiresAt) > now;
-    });
-
     // Create a map of existing article links to avoid duplicates
-    const existingLinks = new Set(activeExisting.map(a => a.link));
+    const existingLinks = new Set(existing.map(a => a.link));
 
     // Add only new fetched articles
     const newArticles = fetched.filter(article => !existingLinks.has(article.link));
 
     // Combine all articles
-    const combined = [...activeExisting, ...newArticles];
+    const combined = [...existing, ...newArticles];
 
-    // Separate editor/clicked vs auto articles
-    const editorArticles = combined.filter(a => a.type === 'editor' || a.clicks > 0);
-    const autoArticles = combined.filter(a => a.type === 'auto' && !a.clicks);
+    // Separate editor vs auto articles
+    let editorArticles = combined.filter(a => a.type === 'editor');
+    let autoArticles = combined.filter(a => a.type === 'auto');
 
-    // Sort each group by date
-    editorArticles.sort((a, b) => new Date(b.date) - new Date(a.date));
-    autoArticles.sort((a, b) => new Date(b.date) - new Date(a.date));
+    // Sort each group by addedAt (newest first)
+    editorArticles.sort((a, b) => new Date(b.addedAt || b.date) - new Date(a.addedAt || a.date));
+    autoArticles.sort((a, b) => new Date(b.addedAt || b.date) - new Date(a.addedAt || a.date));
+
+    // ENFORCE COUNT LIMITS - keep newest, remove oldest
+    if (editorArticles.length > CONFIG.maxEditorArticles) {
+        console.log(`Editor over limit: ${editorArticles.length} → ${CONFIG.maxEditorArticles}`);
+        editorArticles = editorArticles.slice(0, CONFIG.maxEditorArticles);
+    }
+    if (autoArticles.length > CONFIG.maxFeedArticles) {
+        console.log(`Feed over limit: ${autoArticles.length} → ${CONFIG.maxFeedArticles}`);
+        autoArticles = autoArticles.slice(0, CONFIG.maxFeedArticles);
+    }
 
     // Spread out auto articles by source (don't stack same source)
     const spreadAutoArticles = spreadBySource(autoArticles);
@@ -190,7 +170,7 @@ function mergeNews(existing, fetched) {
     // Limit articles without thumbnails for better UX
     const limited = limitNoThumbnail(interleaved);
 
-    // Limit to max articles
+    // Final total limit
     return limited.slice(0, CONFIG.maxArticles);
 }
 
@@ -250,6 +230,7 @@ function interleaveArticles(editors, autos) {
 
 async function main() {
     console.log('=== News Feed Fetcher ===');
+    console.log(`Limits: ${CONFIG.maxEditorArticles} editor, ${CONFIG.maxFeedArticles} feed, ${CONFIG.maxArticles} total`);
     console.log(`Fetching from ${RSS_SOURCES.length} sources...`);
 
     // Fetch from all RSS sources
@@ -264,7 +245,7 @@ async function main() {
     const existingArticles = existingData.news || [];
     console.log(`Existing articles: ${existingArticles.length}`);
 
-    // Merge and apply rules
+    // Merge and apply count limits
     const mergedNews = mergeNews(existingArticles, fetchedArticles);
 
     const editorCount = mergedNews.filter(a => a.type === 'editor').length;

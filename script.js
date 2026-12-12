@@ -783,13 +783,9 @@ function trackNewsClick(title, source, category) {
     }
 }
 
-// Filter out expired articles
+// Return all articles (count-based limits enforced by fetch script)
 function filterActiveNews(articles) {
-    const now = new Date();
-    return articles.filter(article => {
-        if (!article.expiresAt) return true;
-        return new Date(article.expiresAt) > now;
-    });
+    return articles;
 }
 
 // Interleave editor and feed articles: editor, feed, editor, feed...

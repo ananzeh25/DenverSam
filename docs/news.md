@@ -8,20 +8,20 @@ The news system is a **hybrid** that combines:
 
 **Total limit: 60 articles maximum**
 
-Both types expire based on age. GitHub Actions runs every 6 hours to fetch new articles and enforce limits.
+Articles are removed by **count limits only** (no time-based expiration). When new articles push the count over the limit, the oldest are removed. GitHub Actions runs every 6 hours to fetch new articles and enforce limits.
 
 ## Article Limits
 
-| Type | Max Articles | Expiration |
-|------|--------------|------------|
-| Editor (manual) | 30 | 5 days from added |
-| Feed (auto RSS) | 30 | 5 days from added |
+| Type | Max Articles | Removal |
+|------|--------------|---------|
+| Editor (manual) | 30 | Oldest removed when over limit |
+| Feed (auto RSS) | 30 | Oldest removed when over limit |
 | **Total** | **60** | — |
 
 When limits are exceeded:
-- Oldest articles are removed first
-- Expired articles are removed regardless of count
+- Oldest articles (by `addedAt`) are removed first
 - Editor and feed counts are tracked separately
+- No time-based expiration - articles stay until pushed out
 
 ## Locations
 
@@ -43,16 +43,14 @@ When limits are exceeded:
       "thumbnail": "https://...",
       "link": "https://external-news-article.com",
       "type": "editor",
-      "addedAt": "2026-11-30T10:00:00Z",
-      "expiresAt": "2026-12-05T10:00:00Z"
+      "addedAt": "2026-11-30T10:00:00Z"
     }
   ],
   "config": {
     "maxArticles": 60,
     "maxEditorArticles": 30,
     "maxFeedArticles": 30,
-    "editorExpireDays": 5,
-    "feedExpireDays": 5
+    "maxNoThumbnail": 5
   },
   "lastUpdated": "2026-12-01T15:00:00Z"
 }
@@ -69,8 +67,7 @@ When limits are exceeded:
 | `category` | For filtering (weather, traffic, local, national, world, events, sports, videos) |
 | `link` | External article URL |
 | `type` | **"editor"** or **"auto"** |
-| `addedAt` | ISO timestamp when added |
-| `expiresAt` | ISO timestamp when it expires |
+| `addedAt` | ISO timestamp when added (used for sorting/removal) |
 
 ### Optional Fields
 
@@ -80,20 +77,15 @@ When limits are exceeded:
 | `status` | "new" shows NEW badge |
 | `clicks` | Number shows ♥ badge |
 
-## Expiration Logic
+## Removal Logic
 
-Articles expire based on `expiresAt` timestamp:
-
-```
-Editor article added → expiresAt = addedAt + 5 days
-Feed article added   → expiresAt = addedAt + 5 days
-```
+Articles are removed by **count limits only** (no time-based expiration):
 
 The fetch script:
-1. Removes all articles past their `expiresAt`
-2. Counts remaining editor vs feed articles
-3. If over limit, removes oldest first (by `addedAt`)
-4. Enforces: max 30 editor, max 30 feed, max 60 total
+1. Sorts articles by `addedAt` (newest first)
+2. Keeps newest 30 editor articles, removes oldest if over
+3. Keeps newest 30 feed articles, removes oldest if over
+4. Enforces total max of 60 articles
 
 ## Architecture
 
@@ -159,12 +151,11 @@ GitHub Actions (every 6 hours)
   "thumbnail": "https://og-image-url...",
   "link": "https://article-url...",
   "type": "editor",
-  "addedAt": "2026-12-02T10:00:00Z",
-  "expiresAt": "2026-12-07T10:00:00Z"
+  "addedAt": "2026-12-02T10:00:00Z"
 }
 ```
 
-**Tip:** Calculate `expiresAt` as 5 days after `addedAt`.
+**Note:** No expiration date needed - articles stay until count limit pushes them out.
 
 ## Thumbnail Handling
 
@@ -246,8 +237,7 @@ In `news.json`:
   "maxArticles": 60,
   "maxEditorArticles": 30,
   "maxFeedArticles": 30,
-  "editorExpireDays": 5,
-  "feedExpireDays": 5
+  "maxNoThumbnail": 5
 }
 ```
 
@@ -256,8 +246,7 @@ In `news.json`:
 | maxArticles | 60 | Total article limit |
 | maxEditorArticles | 30 | Editor picks limit |
 | maxFeedArticles | 30 | RSS feed limit |
-| editorExpireDays | 5 | Days until editor article expires |
-| feedExpireDays | 5 | Days until feed article expires |
+| maxNoThumbnail | 5 | Max articles without thumbnails |
 
 ## Display Order (Interleaved)
 
