@@ -185,6 +185,62 @@
             .info-header { padding: 20px; }
             .menu-item { padding: 12px 16px; }
         }
+
+        /* Menu Disclaimer */
+        .menu-disclaimer {
+            text-align: center;
+            padding: 20px;
+            margin-top: 16px;
+            border-top: 1px solid #e5e7eb;
+        }
+        .menu-disclaimer .disclaimer-icon { font-size: 18px; display: block; margin-bottom: 8px; }
+        .menu-disclaimer p { font-size: 12px; color: #9ca3af; margin: 0; line-height: 1.6; }
+
+        /* Related Restaurants */
+        .related-restaurants { padding: 48px 20px; background: #f8fafc; }
+        .related-container { max-width: 900px; margin: 0 auto; }
+        .related-container h2 { font-size: 24px; font-weight: 700; margin-bottom: 24px; text-align: center; }
+        .related-scroll-container { overflow-x: auto; margin: 0 -20px; padding: 0 20px 16px; -webkit-overflow-scrolling: touch; }
+        .related-scroll { display: flex; gap: 14px; }
+        .related-scroll-card {
+            flex: 0 0 200px;
+            background: white;
+            border-radius: 12px;
+            padding: 16px;
+            text-decoration: none;
+            color: inherit;
+            border: 1px solid #e2e8f0;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .related-scroll-card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+        .related-scroll-card .cuisine { font-size: 11px; color: #64748b; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 6px; }
+        .related-scroll-card .name { font-weight: 600; font-size: 14px; margin-bottom: 4px; color: #1f2937; }
+        .related-scroll-card .price-rating { margin-top: 8px; display: flex; justify-content: space-between; font-size: 12px; color: #6b7280; }
+        .related-scroll-card .price { color: #059669; font-weight: 500; }
+
+        .related-categories { margin-top: 32px; }
+        .related-category { margin-bottom: 20px; }
+        .related-category h3 { font-size: 13px; font-weight: 600; color: #64748b; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 12px; padding-bottom: 8px; border-bottom: 2px solid #e2e8f0; }
+        .category-links { display: flex; flex-wrap: wrap; gap: 10px; }
+        .category-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 10px 16px;
+            background: white;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            text-decoration: none;
+            color: #1f2937;
+            font-size: 14px;
+            font-weight: 500;
+            transition: all 0.2s;
+        }
+        .category-link:hover { background: #0369a1; color: white; border-color: #0369a1; }
+        .category-link .rating { font-size: 12px; color: #6b7280; }
+        .category-link:hover .rating { color: rgba(255,255,255,0.8); }
+
+        .related-container .cta-links { margin-top: 32px; display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
     </style>
 </head>
 <body>
@@ -531,14 +587,90 @@
                     <div class="tag-legend">
                         <span class="tag tag-v">V</span> Vegetarian
                     </div>
-                    <p style="margin: 8px 0 0;">Menu information from restaurant. Prices may vary.</p>
+                </div>
+                <div class="menu-disclaimer">
+                    <span class="disclaimer-icon">📋</span>
+                    <p>Menu information is for reference only. Prices and availability may vary.<br>Please verify directly with the restaurant before visiting.</p>
                 </div>
             </div>
         </section>
 
-        <section class="cta-section">
-            <div class="cta-container">
-                <h2>More Estes Park Restaurants</h2>
+        <section class="related-restaurants">
+            <div class="related-container">
+                <h2>Explore More Restaurants</h2>
+
+                <!-- Horizontal Scroll Cards -->
+                <div class="related-scroll-container">
+                    <div class="related-scroll">
+                        <a href="/estes-park/restaurants/el-mex-kal" class="related-scroll-card">
+                            <div class="cuisine">Mexican</div>
+                            <div class="name">El Mex Kal</div>
+                            <div class="price-rating">
+                                <span class="price">$$</span>
+                                <span>★ 4.3</span>
+                            </div>
+                        </a>
+                        <a href="/estes-park/restaurants/bird-and-jim-restaurant" class="related-scroll-card">
+                            <div class="cuisine">American & Wild Game</div>
+                            <div class="name">Bird & Jim</div>
+                            <div class="price-rating">
+                                <span class="price">$$$</span>
+                                <span>★ 4.5</span>
+                            </div>
+                        </a>
+                        <a href="/estes-park/restaurants/smokin-daves-bbq" class="related-scroll-card">
+                            <div class="cuisine">BBQ</div>
+                            <div class="name">Smokin' Dave's BBQ</div>
+                            <div class="price-rating">
+                                <span class="price">$$</span>
+                                <span>★ 4.4</span>
+                            </div>
+                        </a>
+                        <a href="/estes-park/restaurants/the-egg-of-estes" class="related-scroll-card">
+                            <div class="cuisine">Breakfast</div>
+                            <div class="name">The Egg of Estes</div>
+                            <div class="price-rating">
+                                <span class="price">$$</span>
+                                <span>★ 4.6</span>
+                            </div>
+                        </a>
+                        <a href="/estes-park/restaurants/eds-cantina-grill" class="related-scroll-card">
+                            <div class="cuisine">Mexican</div>
+                            <div class="name">Ed's Cantina & Grill</div>
+                            <div class="price-rating">
+                                <span class="price">$$</span>
+                                <span>★ 4.2</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Category Sections -->
+                <div class="related-categories">
+                    <div class="related-category">
+                        <h3>Similar Cuisine</h3>
+                        <div class="category-links">
+                            <a href="/estes-park/restaurants/eds-cantina-grill" class="category-link">Ed's Cantina & Grill <span class="rating">★ 4.2</span></a>
+                            <a href="/estes-park/restaurants/el-mex-kal" class="category-link">El Mex Kal <span class="rating">★ 4.3</span></a>
+                        </div>
+                    </div>
+                    <div class="related-category">
+                        <h3>Popular Nearby</h3>
+                        <div class="category-links">
+                            <a href="/estes-park/restaurants/bird-and-jim-restaurant" class="category-link">Bird & Jim <span class="rating">★ 4.5</span></a>
+                            <a href="/estes-park/restaurants/smokin-daves-bbq" class="category-link">Smokin' Dave's BBQ <span class="rating">★ 4.4</span></a>
+                            <a href="/estes-park/restaurants/the-egg-of-estes" class="category-link">The Egg of Estes <span class="rating">★ 4.6</span></a>
+                        </div>
+                    </div>
+                    <div class="related-category">
+                        <h3>Fine Dining</h3>
+                        <div class="category-links">
+                            <a href="/estes-park/restaurants/cascades-stanley-hotel" class="category-link">Cascades at Stanley Hotel <span class="rating">★ 4.2</span></a>
+                            <a href="/estes-park/restaurants/hunters-chop-house" class="category-link">Hunter's Chophouse <span class="rating">★ 4.3</span></a>
+                        </div>
+                    </div>
+                </div>
+
                 <div class="cta-links">
                     <a href="/estes-park/restaurants" class="cta-button">All Restaurants</a>
                     <a href="/estes-park" class="cta-button-secondary">Estes Park Guide</a>
