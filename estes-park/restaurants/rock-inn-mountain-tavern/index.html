@@ -3,30 +3,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rock Inn Estes Park 2026: Menu, Drinks &amp; Mountain Vibes</title>
-    <meta name="description" content="Live music, local wild game, and house-made pine syrup cocktails. The Rock Inn: 4.6 stars, $20-30, 2,159+ reviews. Full menu, hours, and honest review.">
+    <title>Rock Inn Mountain Tavern Estes Park - Menu & Prices</title>
+    <meta name="description" content="Rock Inn Mountain Tavern Estes Park menu with prices. Dinner with live music: trout, elk sausage, pine syrup cocktails. 4.6 stars, 2,159+ reviews. Phone: (970) 586-4116.">
     <link rel="icon" type="image/svg+xml" href="/favicon.svg">
     <link rel="icon" type="image/x-icon" href="/favicon.ico">
-    <link rel="canonical" href="https://denversam.com/estes-park/restaurants/rock-inn-mountain-tavern">
+    <link rel="canonical" href="https://denversam.com/estes-park/restaurants/rock-inn-mountain-tavern/">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/style.css">
 
-    <!-- Google Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-LLL4VPHMHH"></script>
     <script>
         window.dataLayer = window.dataLayer || [];
         function gtag(){dataLayer.push(arguments);}
         gtag('js', new Date());
         gtag('config', 'G-LLL4VPHMHH');
-    </script>
-    <!-- Google Tag Manager -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=GT-5N2922J"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
         gtag('config', 'GT-5N2922J');
     </script>
 
@@ -35,7 +27,6 @@
         "@context": "https://schema.org",
         "@type": "Restaurant",
         "name": "The Rock Inn Mountain Tavern",
-        "image": "",
         "address": {
             "@type": "PostalAddress",
             "streetAddress": "1675 CO-66",
@@ -54,16 +45,156 @@
         }
     }
     </script>
+
+    <style>
+        .restaurant-info {
+            background: #fff;
+            border-radius: 12px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+            overflow: hidden;
+            margin: 20px 0 30px;
+            border: 1px solid #e5e7eb;
+        }
+        .info-header {
+            background: linear-gradient(135deg, #1e3a5f 0%, #2d5a87 50%, #3b7cb8 100%);
+            padding: 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+        .rating-block {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .rating-star { color: #fbbf24; font-size: 1.75rem; }
+        .rating-num { color: #fbbf24; font-size: 2rem; font-weight: 700; }
+        .review-count { color: #e0f2fe; font-size: 0.875rem; }
+        .price-badge {
+            background: #059669;
+            color: white;
+            padding: 10px 18px;
+            border-radius: 8px;
+            font-weight: 600;
+        }
+        .info-grid {
+            padding: 20px 24px;
+            display: grid;
+            gap: 16px;
+        }
+        .info-row {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 0.95rem;
+        }
+        .info-row a { color: #1e3a5f; text-decoration: none; font-weight: 500; }
+        .info-row a:hover { text-decoration: underline; }
+        .closed-day { color: #dc2626; font-weight: 600; }
+        .action-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            padding: 20px 24px;
+            background: #f8fafc;
+            border-top: 1px solid #e5e7eb;
+        }
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 12px 20px;
+            border-radius: 8px;
+            font-weight: 600;
+            text-decoration: none;
+            font-size: 0.9rem;
+        }
+        .btn-primary { background: #1e3a5f; color: white; }
+        .btn-secondary { background: #e5e7eb; color: #1f2937; }
+
+        /* Menu Styles */
+        .menu-section { margin: 40px 0; }
+        .menu-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 24px;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+        .menu-title { font-size: 1.5rem; font-weight: 700; margin: 0; color: #1f2937; }
+        .menu-note { font-size: 0.75rem; color: #6b7280; background: #f3f4f6; padding: 6px 12px; border-radius: 4px; }
+
+        .menu-category {
+            margin-bottom: 32px;
+            background: #fff;
+            border-radius: 12px;
+            border: 1px solid #e5e7eb;
+            overflow: hidden;
+        }
+        .category-header {
+            background: #f8fafc;
+            padding: 14px 20px;
+            border-bottom: 1px solid #e5e7eb;
+        }
+        .category-name {
+            font-size: 0.9rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: #1e3a5f;
+            margin: 0;
+        }
+        .menu-items { padding: 0; }
+        .menu-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            padding: 14px 20px;
+            border-bottom: 1px solid #f3f4f6;
+            gap: 16px;
+        }
+        .menu-item:last-child { border-bottom: none; }
+        .item-name { font-weight: 500; color: #1f2937; flex: 1; }
+        .item-price { font-weight: 600; color: #1f2937; white-space: nowrap; }
+        .tag {
+            display: inline-block;
+            font-size: 0.65rem;
+            font-weight: 600;
+            padding: 2px 6px;
+            border-radius: 3px;
+            margin-left: 6px;
+            text-transform: uppercase;
+        }
+        .tag-gf { background: #dcfce7; color: #166534; }
+        .tag-v { background: #fef3c7; color: #92400e; }
+        .tag-df { background: #dbeafe; color: #1e40af; }
+
+        .menu-footer {
+            text-align: center;
+            padding: 24px;
+            color: #6b7280;
+            font-size: 0.85rem;
+            border-top: 1px solid #e5e7eb;
+            margin-top: 20px;
+        }
+        .tag-legend { margin-bottom: 8px; }
+        .tag-legend .tag { margin: 0 4px; }
+
+        @media (max-width: 600px) {
+            .info-header { padding: 20px; }
+            .menu-item { padding: 12px 16px; }
+        }
+    </style>
 </head>
 <body>
     <a href="#main-content" class="skip-link">Skip to main content</a>
 
-    <!-- Header -->
-        <header class="site-header" role="banner">
+    <header class="site-header" role="banner">
         <div class="header-container">
-            <a href="https://denversam.com" class="site-logo" aria-label="Denver Sam - Home">
-                DENVER SAM
-            </a>
+            <a href="/" class="site-logo" aria-label="Denver Sam - Home">DENVER SAM</a>
             <nav class="main-nav" aria-label="Main navigation">
                 <ul>
                     <li><a href="/estes-park/restaurants">Restaurants</a></li>
@@ -75,19 +206,14 @@
                 <span aria-hidden="true">☰</span>
             </button>
         </div>
-
         <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation" aria-hidden="true">
-            <button class="mobile-menu-close" aria-label="Close mobile menu">
-                <span aria-hidden="true">×</span>
-            </button>
+            <button class="mobile-menu-close" aria-label="Close mobile menu"><span aria-hidden="true">×</span></button>
             <div class="mobile-menu-content">
                 <nav>
                     <ul role="list">
-                        <li><a href="https://denversam.com/">Colorado Guide</a></li>
+                        <li><a href="/">Home</a></li>
                         <li><a href="/estes-park">Estes Park</a></li>
                         <li><a href="/estes-park/restaurants">Restaurants</a></li>
-                        <li><a href="/estes-park/coffee-shops">Coffee Shops</a></li>
-                        <li><a href="/estes-park/attractions">Attractions</a></li>
                     </ul>
                 </nav>
             </div>
@@ -95,339 +221,243 @@
     </header>
 
     <main id="main-content" class="site-main" role="main">
-        <!-- Hero Section -->
-        <section class="hero-section" style="padding: 60px 20px;">
+        <section class="hero-section" style="padding: 48px 20px;">
             <div class="hero-container">
-                <h1 id="hero-title" class="hero-title" style="font-size: 2.5rem;">The Rock Inn Mountain Tavern Review: Menu, Prices & Worth It?</h1>
-                <p class="hero-subtitle">Complete Guide to Estes Park's Best Live Music Dinner Spot</p>
+                <p style="color: #e0f2fe; font-size: 0.875rem; margin: 0 0 8px;">
+                    <a href="/estes-park" style="color: #93c5fd; text-decoration: none;">Estes Park</a> ›
+                    <a href="/estes-park/restaurants" style="color: #93c5fd; text-decoration: none;">Restaurants</a>
+                </p>
+                <h1 class="hero-title" style="font-size: 2.25rem; margin-bottom: 8px;">Rock Inn Mountain Tavern Estes Park</h1>
+                <p class="hero-subtitle" style="margin: 0;">American • Menu & Prices</p>
             </div>
         </section>
 
-        <!-- Opening Hook -->
-        <section class="content-section opening-hook" style="padding-top: 40px;">
-            <div class="article-text">
-                <p>Want dinner with live bluegrass, wild game, and cocktails made with pine syrup from their own trees? The Rock Inn Mountain Tavern is the locals' secret - a woodsy gathering place just outside downtown where the music is good enough to enjoy but quiet enough for conversation.</p>
-            </div>
-        </section>
+        <section class="content-section" style="padding-top: 20px;">
+            <div class="restaurant-info">
+                <div class="info-header">
+                    <div>
+                        <div class="rating-block">
+                            <span class="rating-star">★</span>
+                            <span class="rating-num">4.6</span>
+                        </div>
+                        <div class="review-count">2,159 Google Reviews</div>
+                    </div>
+                    <div class="price-badge">$20–30</div>
+                </div>
 
-        <!-- Essential Info Block -->
-        <section class="content-section" style="padding-top: 10px;">
-            <div style="background: white; border-radius: 12px; padding: 0; margin: 20px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.08); overflow: hidden; border: 1px solid #dee2e6;">
-                <!-- Header Section with Rating -->
-                <div style="background: linear-gradient(135deg, #1e3a5f 0%, #2d5a87 50%, #3b7cb8 100%); padding: 25px; border-bottom: 3px solid #3498db;">
-                    <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 15px;">
-                        <div>
-                            <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 8px;">
-                                <span style="font-size: 28px;">⭐</span>
-                                <span style="color: #fbbf24; font-size: 32px; font-weight: 700; line-height: 1;">4.6</span>
-                            </div>
-                            <div style="color: #e0f2fe; font-size: 14px;">2,159+ Google Reviews</div>
-                        </div>
-                        <div style="background: #27ae60; color: white; padding: 12px 20px; border-radius: 8px; font-weight: 600; box-shadow: 0 2px 8px rgba(39, 174, 96, 0.3);">
-                            💰 $20-30 per person
-                        </div>
+                <div class="info-grid">
+                    <div class="info-row">
+                        <span>📞</span>
+                        <a href="tel:+19705864116">(970) 586-4116</a>
+                    </div>
+                    <div class="info-row">
+                        <span>📍</span>
+                        <span>1675 CO-66, Estes Park, CO 80517</span>
+                    </div>
+                    <div class="info-row">
+                        <span>⏰</span>
+                        <span>Daily: 4pm-8pm · Live music at 5pm</span>
+                    </div>
+                    <div class="info-row">
+                        <span>🌐</span>
+                        <a href="https://rockinnestes.com" target="_blank" rel="noopener">rockinnestes.com</a>
                     </div>
                 </div>
 
-                <!-- Primary Contact Section -->
-                <div style="padding: 20px 25px; background: #f8f9fa; border-bottom: 1px solid #dee2e6;">
-                    <div style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: space-between; align-items: center;">
-                        <div style="display: flex; align-items: center; gap: 10px;">
-                            <span style="font-size: 20px;">📞</span>
-                            <a href="tel:+19705864116" style="color: #1e3a5f; text-decoration: none; font-weight: 600; font-size: 18px;">(970) 586-4116</a>
-                        </div>
-                        <div style="display: flex; align-items: center; gap: 10px;">
-                            <span style="font-size: 20px;">📍</span>
-                            <span style="color: #495057;">1675 CO-66 (outside downtown)</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Quick Info Grid -->
-                <div style="padding: 20px 25px;">
-                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px;">
-                        <!-- Hours -->
-                        <div style="background: #f8f9fa; padding: 18px; border-radius: 8px; border-left: 4px solid #2c3e50;">
-                            <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 10px;">
-                                <span style="font-size: 20px;">⏰</span>
-                                <span style="font-weight: 600; color: #1f2937;">Hours</span>
-                            </div>
-                            <div style="font-size: 14px; color: #495057; line-height: 1.6;">
-                                Daily: 4pm-8pm<br>
-                                Live music starts at 5pm
-                            </div>
-                        </div>
-                        <!-- Reservations -->
-                        <div style="background: #f8f9fa; padding: 18px; border-radius: 8px; border-left: 4px solid #3498db;">
-                            <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 10px;">
-                                <span style="font-size: 20px;">📅</span>
-                                <span style="font-weight: 600; color: #1f2937;">Reservations</span>
-                            </div>
-                            <div style="font-size: 14px; color: #495057; line-height: 1.6;">
-                                Walk-ins welcome<br>
-                                May have line at 4pm opening
-                            </div>
-                        </div>
-                        <!-- Parking -->
-                        <div style="background: #f8f9fa; padding: 18px; border-radius: 8px; border-left: 4px solid #27ae60;">
-                            <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 10px;">
-                                <span style="font-size: 20px;">🚗</span>
-                                <span style="font-weight: 600; color: #1f2937;">Parking</span>
-                            </div>
-                            <div style="font-size: 14px; color: #495057; line-height: 1.6;">
-                                Free lot on-site<br>
-                                Plenty of spaces
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- What You Get / Perfect For -->
-                <div style="padding: 0 25px 20px;">
-                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px;">
-                        <div style="background: #e3f2fd; padding: 18px; border-radius: 8px;">
-                            <div style="font-weight: 600; color: #1565c0; margin-bottom: 10px;">🍽️ What You Get</div>
-                            <div style="font-size: 14px; color: #495057; line-height: 1.8;">
-                                • Live bluegrass/folk music<br>
-                                • Pan-seared trout & elk sausage<br>
-                                • House-made pine syrup cocktails<br>
-                                • Woodsy mountain atmosphere
-                            </div>
-                        </div>
-                        <div style="background: #fff3e0; padding: 18px; border-radius: 8px;">
-                            <div style="font-weight: 600; color: #e65100; margin-bottom: 10px;">👥 Perfect For</div>
-                            <div style="font-size: 14px; color: #495057; line-height: 1.8;">
-                                • Date nights with music<br>
-                                • Couples & small groups<br>
-                                • Foodies seeking local fare<br>
-                                • LGBTQ+ travelers
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Unique Feature Highlight -->
-                <div style="padding: 0 25px 20px;">
-                    <div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 18px; border-radius: 8px; color: white;">
-                        <div style="font-weight: 600; margin-bottom: 8px;">✨ Why It Stands Out</div>
-                        <div style="font-size: 14px; line-height: 1.6;">
-                            Women-owned mountain tavern with cocktails made from pine syrup harvested from their own trees. The live music plays nightly at a level where you can still enjoy conversation - the perfect balance. A true locals' spot that visitors keep discovering.
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Action Buttons -->
-                <div style="padding: 20px 25px; background: #f8f9fa; border-top: 1px solid #dee2e6;">
-                    <div style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: center;">
-                        <a href="tel:+19705864116" style="background: #27ae60; color: white; padding: 14px 28px; border-radius: 8px; text-decoration: none; font-weight: 600; display: inline-flex; align-items: center; gap: 8px; transition: background 0.3s;">
-                            📞 Call Now
-                        </a>
-                        <a href="https://rockinnestes.com" target="_blank" rel="noopener" style="background: #3498db; color: white; padding: 14px 28px; border-radius: 8px; text-decoration: none; font-weight: 600; display: inline-flex; align-items: center; gap: 8px; transition: background 0.3s;">
-                            🌐 Visit Website
-                        </a>
-                        <a href="https://maps.google.com/?q=1675+CO-66+Estes+Park+CO+80517" target="_blank" rel="noopener" style="background: #1e3a5f; color: white; padding: 14px 28px; border-radius: 8px; text-decoration: none; font-weight: 600; display: inline-flex; align-items: center; gap: 8px; transition: background 0.3s;">
-                            🗺️ Get Directions
-                        </a>
-                    </div>
+                <div class="action-buttons">
+                    <a href="tel:+19705864116" class="btn btn-primary">📞 Call</a>
+                    <a href="https://maps.google.com/?q=1675+CO-66+Estes+Park+CO" target="_blank" rel="noopener" class="btn btn-secondary">🗺️ Directions</a>
+                    <a href="https://rockinnestes.com" target="_blank" rel="noopener" class="btn btn-secondary">🌐 Website</a>
                 </div>
             </div>
 
-            <!-- Menu & Pricing Section -->
-            <div class="article-text" style="margin-top: 30px;">
-                <h2 style="color: #1f2937; margin: 40px 0 20px;">Menu & Pricing</h2>
+            <div class="menu-section">
+                <div class="menu-header">
+                    <h2 class="menu-title">Menu</h2>
+                    <span class="menu-note">Prices as of Dec 2026</span>
+                </div>
 
-                <div style="background: #fff9e6; border-left: 4px solid #f39c12; border-radius: 6px; padding: 20px; margin: 15px 0;">
-                    <h4 style="margin: 15px 0 8px 0; color: #444;">🍸 Home Grown Cocktails ($12-$15)</h4>
-                    <p style="margin: 4px 0 4px 15px; font-size: 14px; color: #666;">• Alpine Manhattan (pine syrup from Rock Inn trees) - $15</p>
-                    <p style="margin: 4px 0 4px 15px; font-size: 14px; color: #666;">• Alpine Old Fashioned (Breckenridge Bourbon, pine syrup) - $15</p>
-                    <p style="margin: 4px 0 4px 15px; font-size: 14px; color: #666;">• Mountain Top Margarita - $14</p>
-                    <p style="margin: 4px 0 4px 15px; font-size: 14px; color: #666;">• Colorado Cosmo (Woody Creek Vodka) - $14</p>
-                    <p style="margin: 4px 0 4px 15px; font-size: 14px; color: #666;">• Espresso Martini - $14</p>
-                    <p style="margin: 4px 0 4px 15px; font-size: 14px; color: #666;">• Mountain Mule (mint-infused rum) - $13</p>
-
-                    <h4 style="margin: 15px 0 8px 0; color: #444;">🥩 Entrees ($26-$46)</h4>
-                    <p style="margin: 4px 0 4px 15px; font-size: 14px; color: #666;">• Pan-Seared Rainbow Trout - $38</p>
-                    <p style="margin: 4px 0 4px 15px; font-size: 14px; color: #666;">• Tarragon Mushroom Filet Mignon (7oz) - $46</p>
-                    <p style="margin: 4px 0 4px 15px; font-size: 14px; color: #666;">• Pineapple Pico Trout - $38</p>
-                    <p style="margin: 4px 0 4px 15px; font-size: 14px; color: #666;">• Beef Stroganoff - ~$28</p>
-                    <p style="margin: 4px 0 4px 15px; font-size: 14px; color: #666;">• NY Strip Steak - ~$38</p>
-                    <p style="margin: 4px 0 4px 15px; font-size: 14px; color: #666;">• Rock Inn Burger - $26</p>
-
-                    <div id="rockMenuExtra" style="display: none;">
-                        <h4 style="margin: 15px 0 8px 0; color: #444;">🍽️ Appetizers ($12-$16)</h4>
-                        <p style="margin: 4px 0 4px 15px; font-size: 14px; color: #666;">• Devils on Horseback (bacon-wrapped dates) - ~$14</p>
-                        <p style="margin: 4px 0 4px 15px; font-size: 14px; color: #666;">• Elk Sausage - ~$14</p>
-                        <p style="margin: 4px 0 4px 15px; font-size: 14px; color: #666;">• Bison Meatballs - ~$14</p>
-                        <p style="margin: 4px 0 4px 15px; font-size: 14px; color: #666;">• Spinach Artichoke Dip - $14</p>
-                        <p style="margin: 4px 0 4px 15px; font-size: 14px; color: #666;">• Spicy Corn Dip - ~$12</p>
-                        <p style="margin: 4px 0 4px 15px; font-size: 14px; color: #666;">• French Bread with Cinnamon Honey Butter - included</p>
-
-                        <h4 style="margin: 15px 0 8px 0; color: #444;">🥗 Salads & Lighter Fare</h4>
-                        <p style="margin: 4px 0 4px 15px; font-size: 14px; color: #666;">• Heritage Salad - ~$14</p>
-                        <p style="margin: 4px 0 4px 15px; font-size: 14px; color: #666;">• Gem Salad - ~$14</p>
-                        <p style="margin: 4px 0 4px 15px; font-size: 14px; color: #666;">• Add Salmon to any salad - ~$12</p>
-                        <p style="margin: 4px 0 4px 15px; font-size: 14px; color: #666;">• Chicken Flatbread - ~$16</p>
-                        <p style="margin: 4px 0 4px 15px; font-size: 14px; color: #666;">• Pizza - ~$18</p>
-
-                        <h4 style="margin: 15px 0 8px 0; color: #444;">🍮 Soups & Sides</h4>
-                        <p style="margin: 4px 0 4px 15px; font-size: 14px; color: #666;">• Baked Potato Soup</p>
-                        <p style="margin: 4px 0 4px 15px; font-size: 14px; color: #666;">• Sweet Potato Chili Lime Soup</p>
-                        <p style="margin: 4px 0 4px 15px; font-size: 14px; color: #666;">• Fries, Mashed Potatoes, Sautéed Vegetables</p>
-
-                        <h4 style="margin: 15px 0 8px 0; color: #444;">🍨 Desserts ($12)</h4>
-                        <p style="margin: 4px 0 4px 15px; font-size: 14px; color: #666;">• Apple Bread Pudding with vanilla bourbon cream</p>
-                        <p style="margin: 4px 0 4px 15px; font-size: 14px; color: #666;">• Brownie Sundae (GF) with vanilla ice cream & caramel</p>
+                <div class="menu-category">
+                    <div class="category-header">
+                        <h3 class="category-name">Home Grown Cocktails</h3>
                     </div>
-
-                    <button id="rockMenuToggle" onclick="toggleMenuSection('rockMenuExtra', 'rockMenuToggle')" style="background: #3498db; color: white; border: none; padding: 12px 24px; border-radius: 6px; font-weight: 600; cursor: pointer; margin-top: 20px; font-size: 14px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); transition: background 0.3s;">
-                        Show More Menu Items ▼
-                    </button>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <span class="item-name">Alpine Manhattan (pine syrup from Rock Inn trees)</span>
+                            <span class="item-price">$15</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Alpine Old Fashioned (Breckenridge Bourbon, pine syrup)</span>
+                            <span class="item-price">$15</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Mountain Top Margarita</span>
+                            <span class="item-price">$14</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Colorado Cosmo (Woody Creek Vodka)</span>
+                            <span class="item-price">$14</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Espresso Martini</span>
+                            <span class="item-price">$14</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Mountain Mule (mint-infused rum)</span>
+                            <span class="item-price">$13</span>
+                        </div>
+                    </div>
                 </div>
 
-                <h2 style="color: #1f2937; margin: 40px 0 20px;">What Makes The Rock Inn Special</h2>
-
-                <p>
-                    The Rock Inn Mountain Tavern is the locals' dinner spot that visitors keep discovering. With 2,159+ reviews averaging 4.6 stars, this women-owned woodsy tavern sits just outside downtown on CO-66 - far enough to escape the tourist crowds, close enough to be an easy drive. The live music plays nightly at the perfect volume: good enough to enjoy, quiet enough for conversation.
-                </p>
-
-                <p>
-                    What sets The Rock Inn apart is the attention to craft. The house cocktails feature pine syrup harvested from trees on the property - you won't find that anywhere else in Estes Park. The Alpine Manhattan and Alpine Old Fashioned are signature drinks that capture the mountain experience in a glass.
-                </p>
-
-                <p>
-                    The atmosphere delivers exactly what you want from a mountain tavern: cozy log cabin vibes, wood-burning stove, outdoor seating, and a welcoming vibe for everyone. Pride flags fly outside - this is an inclusive space that treats all guests like regulars.
-                </p>
-
-                <h2 style="color: #1f2937; margin: 40px 0 20px;">What to Order (Signature Dishes)</h2>
-
-                <p>
-                    <strong>Devils on Horseback</strong> - Bacon-wrapped dates that earn near-universal praise. The sweet-savory combination is addictive. The best version you'll find anywhere.
-                </p>
-
-                <p>
-                    <strong>Pan-Seared Trout ($38)</strong> - Rocky Mountain Rainbow Trout with lemon dill butter, served with your choice of side, vegetables, and warm bread. Very fresh, very well prepared, and excellent value since you get the full trout.
-                </p>
-
-                <p>
-                    <strong>Elk Sausage (~$14)</strong> - A local wild game appetizer that delivers. Well-seasoned and perfectly cooked. Pairs excellently with the bison meatballs if you want to sample both.
-                </p>
-
-                <p>
-                    <strong>Beef Stroganoff (~$28)</strong> - Classic comfort food rarely seen on menus anymore. Tender beef, flavorful sauce, and perfectly cooked mushrooms. A standout that keeps regulars coming back.
-                </p>
-
-                <p>
-                    <strong>French Bread with Cinnamon Honey Butter</strong> - Comes with the meal and deserves specific mention. Warm, fresh bread with house-made cinnamon honey butter that elevates a simple starter to memorable.
-                </p>
-
-                <div style="background: #fff3e0; border-left: 4px solid #f57c00; padding: 15px; margin: 20px 0; border-radius: 4px;">
-                    <p style="margin: 0; font-size: 14px; color: #e65100;"><strong>💡 Pro Tip:</strong> Portions are large enough for two - consider splitting an entree. Try an Alpine cocktail with pine syrup; it's unique to this spot. Music starts at 5pm, so arrive when they open at 4pm to get seated before the entertainment begins.</p>
+                <div class="menu-category">
+                    <div class="category-header">
+                        <h3 class="category-name">Appetizers</h3>
+                    </div>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <span class="item-name">Devils on Horseback (bacon-wrapped dates)</span>
+                            <span class="item-price">$14</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Elk Sausage</span>
+                            <span class="item-price">$14</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Bison Meatballs</span>
+                            <span class="item-price">$14</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Spinach Artichoke Dip <span class="tag tag-v">V</span></span>
+                            <span class="item-price">$14</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Spicy Corn Dip <span class="tag tag-v">V</span></span>
+                            <span class="item-price">$12</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">French Bread with Cinnamon Honey Butter</span>
+                            <span class="item-price">Included</span>
+                        </div>
+                    </div>
                 </div>
 
-                <h2 style="color: #1f2937; margin: 40px 0 20px;">Who It's For (And Who It's Not For)</h2>
+                <div class="menu-category">
+                    <div class="category-header">
+                        <h3 class="category-name">Entrees</h3>
+                    </div>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <span class="item-name">Pan-Seared Rainbow Trout (lemon dill butter) <span class="tag tag-gf">GF</span></span>
+                            <span class="item-price">$38</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Pineapple Pico Trout <span class="tag tag-gf">GF</span></span>
+                            <span class="item-price">$38</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Tarragon Mushroom Filet Mignon (7oz) <span class="tag tag-gf">GF</span></span>
+                            <span class="item-price">$46</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">NY Strip Steak <span class="tag tag-gf">GF</span></span>
+                            <span class="item-price">$38</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Beef Stroganoff</span>
+                            <span class="item-price">$28</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Rock Inn Burger</span>
+                            <span class="item-price">$26</span>
+                        </div>
+                    </div>
+                </div>
 
-                <p>
-                    <strong>Best for:</strong> Date nights wanting dinner with live music, couples and small groups seeking a cozy atmosphere, foodies looking for local wild game and craft cocktails, LGBTQ+ travelers seeking welcoming spaces, and anyone who appreciates a true locals' spot.
-                </p>
+                <div class="menu-category">
+                    <div class="category-header">
+                        <h3 class="category-name">Salads & Lighter Fare</h3>
+                    </div>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <span class="item-name">Heritage Salad <span class="tag tag-v">V</span><span class="tag tag-gf">GF</span></span>
+                            <span class="item-price">$14</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Gem Salad <span class="tag tag-v">V</span><span class="tag tag-gf">GF</span></span>
+                            <span class="item-price">$14</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Add Salmon to any salad</span>
+                            <span class="item-price">+$12</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Chicken Flatbread</span>
+                            <span class="item-price">$16</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Pizza <span class="tag tag-v">V</span></span>
+                            <span class="item-price">$18</span>
+                        </div>
+                    </div>
+                </div>
 
-                <p>
-                    <strong>Skip if:</strong> You want a quick meal (this is a sit-down dinner experience), need to dine before 4pm (dinner only), want a quiet meal without any music, or are looking for budget dining under $20/person.
-                </p>
+                <div class="menu-category">
+                    <div class="category-header">
+                        <h3 class="category-name">Soups & Sides</h3>
+                    </div>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <span class="item-name">Baked Potato Soup <span class="tag tag-v">V</span></span>
+                            <span class="item-price">$8</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Sweet Potato Chili Lime Soup <span class="tag tag-v">V</span></span>
+                            <span class="item-price">$8</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Fries <span class="tag tag-v">V</span></span>
+                            <span class="item-price">$6</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Mashed Potatoes <span class="tag tag-v">V</span><span class="tag tag-gf">GF</span></span>
+                            <span class="item-price">$6</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Sauteed Vegetables <span class="tag tag-v">V</span><span class="tag tag-gf">GF</span></span>
+                            <span class="item-price">$6</span>
+                        </div>
+                    </div>
+                </div>
 
-                <p>
-                    Looking for other dinner options? Check <a href="/estes-park/restaurants/bird-and-jim-restaurant">Bird & Jim</a> for wild game in a cabin setting or <a href="/estes-park/restaurants/hunters-chop-house">Hunters Chop House</a> for upscale steakhouse dining.
-                </p>
+                <div class="menu-category">
+                    <div class="category-header">
+                        <h3 class="category-name">Desserts</h3>
+                    </div>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <span class="item-name">Apple Bread Pudding (vanilla bourbon cream)</span>
+                            <span class="item-price">$12</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Brownie Sundae (vanilla ice cream & caramel) <span class="tag tag-gf">GF</span></span>
+                            <span class="item-price">$12</span>
+                        </div>
+                    </div>
+                </div>
 
-                <h2 style="color: #1f2937; margin: 40px 0 20px;">Practical Information</h2>
-
-                <ul style="list-style: none; padding: 0; margin: 20px 0;">
-                    <li style="margin: 12px 0; padding-left: 24px; position: relative;"><span style="position: absolute; left: 0;">📍</span><strong>Location:</strong> 1675 CO-66, just outside downtown</li>
-                    <li style="margin: 12px 0; padding-left: 24px; position: relative;"><span style="position: absolute; left: 0;">⏰</span><strong>Hours:</strong> Daily 4pm-8pm (dinner only)</li>
-                    <li style="margin: 12px 0; padding-left: 24px; position: relative;"><span style="position: absolute; left: 0;">🎵</span><strong>Live Music:</strong> Nightly starting at 5pm</li>
-                    <li style="margin: 12px 0; padding-left: 24px; position: relative;"><span style="position: absolute; left: 0;">🚗</span><strong>Parking:</strong> Free lot on-site - plenty of spaces</li>
-                    <li style="margin: 12px 0; padding-left: 24px; position: relative;"><span style="position: absolute; left: 0;">📅</span><strong>Reservations:</strong> Walk-ins welcome; line possible at 4pm opening</li>
-                    <li style="margin: 12px 0; padding-left: 24px; position: relative;"><span style="position: absolute; left: 0;">🏳️‍🌈</span><strong>Inclusive:</strong> LGBTQ+ friendly, women-owned</li>
-                    <li style="margin: 12px 0; padding-left: 24px; position: relative;"><span style="position: absolute; left: 0;">🌿</span><strong>Dietary:</strong> Large vegetarian selection, GF desserts available</li>
-                    <li style="margin: 12px 0; padding-left: 24px; position: relative;"><span style="position: absolute; left: 0;">🪑</span><strong>Seating:</strong> Indoor, outdoor patio, bar, booth, counter</li>
-                </ul>
-
-                <div style="background: #fff3e0; border-left: 4px solid #f57c00; padding: 15px; margin: 20px 0; border-radius: 4px;">
-                    <p style="margin: 0; font-size: 14px; color: #e65100;"><strong>💡 Getting There:</strong> The Rock Inn is on CO-66, not downtown. It's about a 5-minute drive from Elkhorn Avenue. Worth the short trip for a completely different atmosphere than downtown restaurants. Neighbors Elk Meadows RV Park.</p>
+                <div class="menu-footer">
+                    <div class="tag-legend">
+                        <span class="tag tag-gf">GF</span> Gluten-Free
+                        <span class="tag tag-v">V</span> Vegetarian
+                    </div>
+                    <p style="margin: 8px 0 0;">Menu information from restaurant. Prices may vary.</p>
                 </div>
             </div>
         </section>
 
-        <!-- FAQ Section -->
-        <section id="faq" class="content-section faq-section">
-            <div class="section-header">
-                <h2>Frequently Asked Questions</h2>
-                <p class="section-subtitle">Common questions about The Rock Inn Mountain Tavern</p>
-            </div>
-
-            <div class="faq-container">
-                <article class="faq-item">
-                    <h3 class="faq-question">How much does dinner cost at The Rock Inn?</h3>
-                    <p class="faq-answer">
-                        Expect $20-30 per person for entrees, though some items run higher. Appetizers are $12-16, cocktails $12-15, and entrees range from $26 (burger) to $46 (filet mignon). The trout at $38 is a strong value since you get the full fish. Portions are large enough to share.
-                    </p>
-                </article>
-
-                <article class="faq-item">
-                    <h3 class="faq-question">Do I need reservations at The Rock Inn?</h3>
-                    <p class="faq-answer">
-                        Walk-ins welcome, but there may be a line when they open at 4pm. Arriving early helps secure seating. Once seated, service is attentive and you can enjoy the evening at your pace.
-                    </p>
-                </article>
-
-                <article class="faq-item">
-                    <h3 class="faq-question">What time does the live music start?</h3>
-                    <p class="faq-answer">
-                        Live music starts at 5pm nightly and typically ends at 8pm when the restaurant closes. The music is folk/bluegrass style and played at a level where you can still have conversation - not overpowering.
-                    </p>
-                </article>
-
-                <article class="faq-item">
-                    <h3 class="faq-question">Is The Rock Inn good for vegetarians?</h3>
-                    <p class="faq-answer">
-                        Yes - there's a large vegetarian selection including salads, flatbread, pizza, and appetizers like the spinach artichoke dip. The menu caters well to vegetarian diners alongside the wild game options.
-                    </p>
-                </article>
-
-                <article class="faq-item">
-                    <h3 class="faq-question">What are Devils on Horseback?</h3>
-                    <p class="faq-answer">
-                        Bacon-wrapped dates - a sweet and savory appetizer and a Rock Inn signature. The combination of crispy bacon with sweet, warm dates is addictive. A must-order for first-time visitors.
-                    </p>
-                </article>
-
-                <article class="faq-item">
-                    <h3 class="faq-question">What makes the cocktails special?</h3>
-                    <p class="faq-answer">
-                        The signature cocktails use pine syrup harvested from trees on the Rock Inn property - completely unique to this location. The Alpine Manhattan and Alpine Old Fashioned showcase this house-made syrup. All cocktails use quality Colorado spirits.
-                    </p>
-                </article>
-
-                <article class="faq-item">
-                    <h3 class="faq-question">Is The Rock Inn LGBTQ+ friendly?</h3>
-                    <p class="faq-answer">
-                        Yes - The Rock Inn is women-owned and proudly displays pride flags. The atmosphere is welcoming to all guests, and the inclusive environment keeps people coming back.
-                    </p>
-                </article>
-
-                <article class="faq-item">
-                    <h3 class="faq-question">Is The Rock Inn worth it?</h3>
-                    <p class="faq-answer">
-                        At 4.6 stars from 2,159+ reviews, absolutely. The combination of live music, unique pine syrup cocktails, quality food, and cozy mountain atmosphere makes this a standout dinner experience. The locals' favorite that visitors discover and remember.
-                    </p>
-                </article>
-            </div>
-        </section>
-
-                <!-- CTA Section -->
         <section class="cta-section">
             <div class="cta-container">
-                <h2>Explore More Estes Park Restaurants</h2>
-                <p>Discover more dining options in Estes Park</p>
+                <h2>More Estes Park Restaurants</h2>
                 <div class="cta-links">
                     <a href="/estes-park/restaurants" class="cta-button">All Restaurants</a>
                     <a href="/estes-park" class="cta-button-secondary">Estes Park Guide</a>
@@ -436,57 +466,37 @@
         </section>
     </main>
 
-    <!-- Footer -->
-        <footer class="site-footer" role="contentinfo">
+    <footer class="site-footer" role="contentinfo">
         <div class="footer-container">
             <div class="footer-content">
                 <div class="footer-section">
                     <h3>Denver Sam</h3>
-                    <p>Your local guide to Colorado. Helping travelers discover the best of the Centennial State.</p>
+                    <p>Your local guide to Colorado.</p>
                 </div>
-
                 <div class="footer-section">
                     <h3>Estes Park</h3>
                     <ul role="list">
-                        <li><a href="/estes-park">Estes Park Guide</a></li>
+                        <li><a href="/estes-park">Guide</a></li>
                         <li><a href="/estes-park/restaurants">Restaurants</a></li>
-                        <li><a href="/estes-park/coffee-shops">Coffee Shops</a></li>
                         <li><a href="/estes-park/attractions">Attractions</a></li>
                     </ul>
                 </div>
-
                 <div class="footer-section">
-                    <h3>Colorado Cities</h3>
+                    <h3>Colorado</h3>
                     <ul role="list">
-                        <li><a href="https://denversam.com/denver/">Denver</a></li>
-                        <li><a href="https://denversam.com/boulder/">Boulder</a></li>
-                        <li><a href="https://denversam.com/fort-collins/">Fort Collins</a></li>
-                        <li><a href="https://denversam.com/colorado-springs/">Colorado Springs</a></li>
+                        <li><a href="/denver">Denver</a></li>
+                        <li><a href="/boulder">Boulder</a></li>
+                        <li><a href="/colorado-springs">Colorado Springs</a></li>
                     </ul>
                 </div>
-
             </div>
-
             <div class="footer-bottom">
-                <p><a href="/terms-of-service">Terms of Service</a> | <a href="/privacy-policy">Privacy Policy</a></p>
+                <p><a href="/terms-of-service">Terms</a> | <a href="/privacy-policy">Privacy</a></p>
                 <p>&copy; 2026 Denver Sam.</p>
             </div>
         </div>
     </footer>
 
     <script src="/script.js"></script>
-    <script>
-        function toggleMenuSection(extraId, toggleId) {
-            var menuExtra = document.getElementById(extraId);
-            var toggleBtn = document.getElementById(toggleId);
-            if (menuExtra.style.display === 'none') {
-                menuExtra.style.display = 'block';
-                toggleBtn.textContent = 'Show Less ▲';
-            } else {
-                menuExtra.style.display = 'none';
-                toggleBtn.textContent = 'Show More Menu Items ▼';
-            }
-        }
-    </script>
 </body>
 </html>
