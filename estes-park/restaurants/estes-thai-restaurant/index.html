@@ -3,30 +3,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Estes Thai Menu &amp; Prices 2026: What to Order in Estes Park</title>
-    <meta name="description" content="Best Thai food in Estes Park with authentic flavors. Estes Thai: 4.6 stars, $10-20. Drunken noodles, yellow curry, Pad Thai. The spice is real - order a level down.">
+    <title>Estes Thai Restaurant - Menu &amp; Prices | Estes Park</title>
+    <meta name="description" content="Estes Thai Restaurant menu and prices. Thai cuisine in Estes Park. 4.6 stars, 621+ reviews. Pad Thai, curries, drunken noodles. $10-20. (970) 577-0032.">
     <link rel="icon" type="image/svg+xml" href="/favicon.svg">
     <link rel="icon" type="image/x-icon" href="/favicon.ico">
-    <link rel="canonical" href="https://denversam.com/estes-park/restaurants/estes-thai-restaurant">
+    <link rel="canonical" href="https://denversam.com/estes-park/restaurants/estes-thai-restaurant/">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/style.css">
 
-    <!-- Google Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-LLL4VPHMHH"></script>
     <script>
         window.dataLayer = window.dataLayer || [];
         function gtag(){dataLayer.push(arguments);}
         gtag('js', new Date());
         gtag('config', 'G-LLL4VPHMHH');
-    </script>
-    <!-- Google Tag Manager -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=GT-5N2922J"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
         gtag('config', 'GT-5N2922J');
     </script>
 
@@ -35,7 +27,6 @@
         "@context": "https://schema.org",
         "@type": "Restaurant",
         "name": "Estes Thai Restaurant",
-        "image": "",
         "address": {
             "@type": "PostalAddress",
             "streetAddress": "401 E Elkhorn Ave",
@@ -46,7 +37,7 @@
         "telephone": "+1-970-577-0032",
         "url": "https://estesthai.com",
         "servesCuisine": "Thai",
-        "priceRange": "$",
+        "priceRange": "$$",
         "aggregateRating": {
             "@type": "AggregateRating",
             "ratingValue": "4.6",
@@ -54,16 +45,233 @@
         }
     }
     </script>
+
+    <style>
+        .restaurant-header {
+            padding: 24px 20px 16px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .breadcrumb {
+            font-size: 0.8rem;
+            color: #64748b;
+            margin-bottom: 12px;
+        }
+        .breadcrumb a {
+            color: #0369a1;
+            text-decoration: none;
+        }
+        .breadcrumb a:hover {
+            text-decoration: underline;
+        }
+        .restaurant-header h1 {
+            font-size: 1.75rem;
+            font-weight: 700;
+            color: #1e293b;
+            margin: 0 0 4px;
+        }
+        .restaurant-subtitle {
+            color: #64748b;
+            font-size: 0.95rem;
+            margin: 0;
+        }
+        .info-card {
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            padding: 20px;
+            margin: 0 20px 24px;
+            max-width: 760px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .rating-row {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 16px;
+            flex-wrap: wrap;
+        }
+        .stars {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .star-icon {
+            color: #f59e0b;
+            font-size: 1.25rem;
+        }
+        .rating-num {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #1e293b;
+        }
+        .review-count {
+            color: #64748b;
+            font-size: 0.875rem;
+        }
+        .price-badge {
+            background: #059669;
+            color: white;
+            padding: 6px 12px;
+            border-radius: 6px;
+            font-weight: 600;
+            font-size: 0.875rem;
+        }
+        .info-grid {
+            display: grid;
+            gap: 12px;
+        }
+        .info-row {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            font-size: 0.9rem;
+        }
+        .info-icon {
+            flex-shrink: 0;
+            width: 20px;
+            text-align: center;
+        }
+        .info-value {
+            color: #1e293b;
+        }
+        .info-value a {
+            color: #0369a1;
+            text-decoration: none;
+        }
+        .info-value a:hover {
+            text-decoration: underline;
+        }
+        .closed-note {
+            color: #dc2626;
+            font-weight: 600;
+        }
+        .actions {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-top: 16px;
+            padding-top: 16px;
+            border-top: 1px solid #e2e8f0;
+        }
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 10px 16px;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 0.875rem;
+            text-decoration: none;
+            transition: opacity 0.2s;
+        }
+        .btn:hover { opacity: 0.85; }
+        .btn-primary {
+            background: #1e3a5f;
+            color: white;
+        }
+        .btn-secondary {
+            background: #e2e8f0;
+            color: #1e293b;
+        }
+        .menu-section {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 20px 32px;
+        }
+        .menu-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+        .menu-title {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: #1e293b;
+            margin: 0;
+        }
+        .menu-note {
+            font-size: 0.75rem;
+            color: #64748b;
+            background: #f1f5f9;
+            padding: 4px 8px;
+            border-radius: 4px;
+        }
+        .menu-category {
+            margin-bottom: 28px;
+        }
+        .category-name {
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: #1e3a5f;
+            margin: 0 0 12px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #1e3a5f;
+        }
+        .menu-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 12px;
+            padding: 10px 0;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        .menu-item:last-child {
+            border-bottom: none;
+        }
+        .item-name {
+            font-weight: 500;
+            color: #1e293b;
+            flex: 1;
+        }
+        .item-desc {
+            font-size: 0.8rem;
+            color: #64748b;
+            font-weight: 400;
+        }
+        .tag {
+            display: inline-block;
+            font-size: 0.6rem;
+            font-weight: 700;
+            padding: 2px 5px;
+            border-radius: 3px;
+            text-transform: uppercase;
+            margin-left: 6px;
+            vertical-align: middle;
+        }
+        .tag-gf { background: #dcfce7; color: #166534; }
+        .tag-v { background: #fef3c7; color: #92400e; }
+        .item-price {
+            font-weight: 600;
+            color: #1e293b;
+            white-space: nowrap;
+        }
+        .page-footer {
+            text-align: center;
+            padding: 24px 20px;
+            color: #64748b;
+            font-size: 0.8rem;
+            border-top: 1px solid #e2e8f0;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .page-footer p {
+            margin: 4px 0;
+        }
+    </style>
 </head>
 <body>
     <a href="#main-content" class="skip-link">Skip to main content</a>
 
-    <!-- Header -->
-        <header class="site-header" role="banner">
+    <header class="site-header" role="banner">
         <div class="header-container">
-            <a href="https://denversam.com" class="site-logo" aria-label="Denver Sam - Home">
-                DENVER SAM
-            </a>
+            <a href="/" class="site-logo" aria-label="Denver Sam - Home">DENVER SAM</a>
             <nav class="main-nav" aria-label="Main navigation">
                 <ul>
                     <li><a href="/estes-park/restaurants">Restaurants</a></li>
@@ -75,368 +283,226 @@
                 <span aria-hidden="true">☰</span>
             </button>
         </div>
-
         <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation" aria-hidden="true">
             <button class="mobile-menu-close" aria-label="Close mobile menu">
                 <span aria-hidden="true">×</span>
             </button>
             <div class="mobile-menu-content">
-                <nav>
-                    <ul role="list">
-                        <li><a href="https://denversam.com/">Colorado Guide</a></li>
-                        <li><a href="/estes-park">Estes Park</a></li>
-                        <li><a href="/estes-park/restaurants">Restaurants</a></li>
-                        <li><a href="/estes-park/coffee-shops">Coffee Shops</a></li>
-                        <li><a href="/estes-park/attractions">Attractions</a></li>
-                    </ul>
-                </nav>
+                <ul role="list">
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/estes-park">Estes Park</a></li>
+                    <li><a href="/estes-park/restaurants">Restaurants</a></li>
+                    <li><a href="/estes-park/attractions">Attractions</a></li>
+                </ul>
             </div>
         </nav>
     </header>
 
     <main id="main-content" class="site-main" role="main">
-        <!-- Hero Section -->
-        <section class="hero-section" style="padding: 60px 20px;">
-            <div class="hero-container">
-                <h1 id="hero-title" class="hero-title" style="font-size: 2.5rem;">Estes Thai Restaurant Review: Menu, Prices & Worth It?</h1>
-                <p class="hero-subtitle">Authentic Thai Flavors on Downtown Elkhorn Avenue</p>
+        <div class="restaurant-header">
+            <div class="breadcrumb">
+                <a href="/estes-park">Estes Park</a> › <a href="/estes-park/restaurants">Restaurants</a>
             </div>
-        </section>
+            <h1>Estes Thai Restaurant</h1>
+            <p class="restaurant-subtitle">Thai Cuisine • Menu & Prices</p>
+        </div>
 
-        <!-- Opening Hook -->
-        <section class="content-section opening-hook" style="padding-top: 40px;">
-            <div class="article-text">
-                <p>Tired of mediocre American food after hiking Rocky Mountain National Park? Estes Thai delivers authentic flavors that even Thai natives call the real deal. The drunken noodles will make your nose run. The yellow curry warms you up on cold mountain days. This is the best Thai in Estes Park - and the spice levels are no joke.</p>
+        <div class="info-card">
+            <div class="rating-row">
+                <div class="stars">
+                    <span class="star-icon">★</span>
+                    <span class="rating-num">4.6</span>
+                </div>
+                <span class="review-count">621 Google Reviews</span>
+                <span class="price-badge">$10–20</span>
             </div>
-        </section>
 
-        <!-- Essential Info Block -->
-        <section class="content-section" style="padding-top: 10px;">
-            <div style="background: white; border-radius: 12px; padding: 0; margin: 20px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.08); overflow: hidden; border: 1px solid #dee2e6;">
-                <!-- Header Section with Rating -->
-                <div style="background: linear-gradient(135deg, #1e3a5f 0%, #2d5a87 50%, #3b7cb8 100%); padding: 25px; border-bottom: 3px solid #3498db;">
-                    <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 15px;">
-                        <div>
-                            <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 8px;">
-                                <span style="font-size: 28px;">⭐</span>
-                                <span style="color: #fbbf24; font-size: 32px; font-weight: 700; line-height: 1;">4.6</span>
-                            </div>
-                            <div style="color: #e0f2fe; font-size: 14px;">621+ Google Reviews</div>
-                        </div>
-                        <div style="background: #27ae60; color: white; padding: 12px 20px; border-radius: 8px; font-weight: 600; box-shadow: 0 2px 8px rgba(39, 174, 96, 0.3);">
-                            💰 $10-20 per person
-                        </div>
-                    </div>
+            <div class="info-grid">
+                <div class="info-row">
+                    <span class="info-icon">📞</span>
+                    <span class="info-value"><a href="tel:+19705770032">(970) 577-0032</a></span>
                 </div>
-
-                <!-- Primary Contact Section -->
-                <div style="padding: 20px 25px; background: #f8f9fa; border-bottom: 1px solid #dee2e6;">
-                    <div style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: space-between; align-items: center;">
-                        <div style="display: flex; align-items: center; gap: 10px;">
-                            <span style="font-size: 20px;">📞</span>
-                            <a href="tel:+19705770032" style="color: #1e3a5f; text-decoration: none; font-weight: 600; font-size: 18px;">(970) 577-0032</a>
-                        </div>
-                        <div style="display: flex; align-items: center; gap: 10px;">
-                            <span style="font-size: 20px;">📍</span>
-                            <span style="color: #495057;">401 E Elkhorn Ave (downtown)</span>
-                        </div>
-                    </div>
+                <div class="info-row">
+                    <span class="info-icon">📍</span>
+                    <span class="info-value">401 E Elkhorn Ave, Estes Park, CO 80517</span>
                 </div>
-
-                <!-- Quick Info Grid -->
-                <div style="padding: 20px 25px;">
-                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px;">
-                        <!-- Hours -->
-                        <div style="background: #f8f9fa; padding: 18px; border-radius: 8px; border-left: 4px solid #2c3e50;">
-                            <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 10px;">
-                                <span style="font-size: 20px;">⏰</span>
-                                <span style="font-weight: 600; color: #1f2937;">Hours</span>
-                            </div>
-                            <div style="font-size: 14px; color: #495057; line-height: 1.6;">
-                                Tue-Fri: 11am-3pm, 4:30-8pm<br>
-                                Sat-Sun: 12-3pm, 4:30-8pm<br>
-                                <strong style="color: #dc2626;">CLOSED MONDAY</strong>
-                            </div>
-                        </div>
-                        <!-- Reservations -->
-                        <div style="background: #f8f9fa; padding: 18px; border-radius: 8px; border-left: 4px solid #3498db;">
-                            <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 10px;">
-                                <span style="font-size: 20px;">📅</span>
-                                <span style="font-weight: 600; color: #1f2937;">Reservations</span>
-                            </div>
-                            <div style="font-size: 14px; color: #495057; line-height: 1.6;">
-                                Walk-ins welcome<br>
-                                Online ordering available<br>
-                                Small space - fills up fast
-                            </div>
-                        </div>
-                        <!-- Parking -->
-                        <div style="background: #f8f9fa; padding: 18px; border-radius: 8px; border-left: 4px solid #27ae60;">
-                            <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 10px;">
-                                <span style="font-size: 20px;">🚗</span>
-                                <span style="font-weight: 600; color: #1f2937;">Parking</span>
-                            </div>
-                            <div style="font-size: 14px; color: #495057; line-height: 1.6;">
-                                Free parking lot<br>
-                                Plenty of spaces available
-                            </div>
-                        </div>
-                    </div>
+                <div class="info-row">
+                    <span class="info-icon">⏰</span>
+                    <span class="info-value">Tue-Fri: 11am-3pm, 4:30-8pm · Sat-Sun: 12-3pm, 4:30-8pm · <span class="closed-note">Closed Mon</span></span>
                 </div>
-
-                <!-- What You Get / Perfect For -->
-                <div style="padding: 0 25px 20px;">
-                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px;">
-                        <div style="background: #e3f2fd; padding: 18px; border-radius: 8px;">
-                            <div style="font-weight: 600; color: #1565c0; margin-bottom: 10px;">🍽️ What You Get</div>
-                            <div style="font-size: 14px; color: #495057; line-height: 1.8;">
-                                • Authentic Thai curries (GF)<br>
-                                • Drunken noodles & Pad Thai<br>
-                                • Tom Kha Gai & Tom Yum soups<br>
-                                • Customizable spice levels
-                            </div>
-                        </div>
-                        <div style="background: #fff3e0; padding: 18px; border-radius: 8px;">
-                            <div style="font-weight: 600; color: #e65100; margin-bottom: 10px;">👥 Perfect For</div>
-                            <div style="font-size: 14px; color: #495057; line-height: 1.8;">
-                                • Post-RMNP warming meal<br>
-                                • Vegetarian/vegan diners<br>
-                                • Spice lovers (real heat)<br>
-                                • Break from American food
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Unique Feature Highlight -->
-                <div style="padding: 0 25px 20px;">
-                    <div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 18px; border-radius: 8px; color: white;">
-                        <div style="font-weight: 600; margin-bottom: 8px;">✨ Why It Stands Out</div>
-                        <div style="font-size: 14px; line-height: 1.6;">
-                            Thai natives say it tastes like home. That's the highest compliment. The spice levels are the real deal - order a notch below what you normally get. Medium here means your nose runs and lips tingle. All curries are gluten-free. Extensive vegetarian options clearly labeled. Best Asian food in the Estes Park area.
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Action Buttons -->
-                <div style="padding: 20px 25px; background: #f8f9fa; border-top: 1px solid #dee2e6;">
-                    <div style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: center;">
-                        <a href="tel:+19705770032" style="background: #27ae60; color: white; padding: 14px 28px; border-radius: 8px; text-decoration: none; font-weight: 600; display: inline-flex; align-items: center; gap: 8px; transition: background 0.3s;">
-                            📞 Call Now
-                        </a>
-                        <a href="https://estesthai.com" target="_blank" rel="noopener" style="background: #3498db; color: white; padding: 14px 28px; border-radius: 8px; text-decoration: none; font-weight: 600; display: inline-flex; align-items: center; gap: 8px; transition: background 0.3s;">
-                            🌐 Visit Website
-                        </a>
-                        <a href="https://maps.google.com/?q=401+E+Elkhorn+Ave+Estes+Park+CO+80517" target="_blank" rel="noopener" style="background: #1e3a5f; color: white; padding: 14px 28px; border-radius: 8px; text-decoration: none; font-weight: 600; display: inline-flex; align-items: center; gap: 8px; transition: background 0.3s;">
-                            🗺️ Get Directions
-                        </a>
-                    </div>
+                <div class="info-row">
+                    <span class="info-icon">🌐</span>
+                    <span class="info-value"><a href="https://estesthai.com" target="_blank" rel="noopener">estesthai.com</a></span>
                 </div>
             </div>
 
-            <!-- Menu & Pricing Section -->
-            <div class="article-text" style="margin-top: 30px;">
-                <h2 style="color: #1f2937; margin: 40px 0 20px;">Menu & Pricing</h2>
+            <div class="actions">
+                <a href="tel:+19705770032" class="btn btn-primary">📞 Call</a>
+                <a href="https://maps.google.com/?q=401+E+Elkhorn+Ave+Estes+Park+CO" target="_blank" rel="noopener" class="btn btn-secondary">🗺️ Directions</a>
+                <a href="https://estesthai.com" target="_blank" rel="noopener" class="btn btn-secondary">🌐 Website</a>
+            </div>
+        </div>
 
-                <div style="background: #fff9e6; border-left: 4px solid #f39c12; border-radius: 6px; padding: 20px; margin: 15px 0;">
-                    <h4 style="margin: 15px 0 8px 0; color: #444;">🍜 Noodles</h4>
-                    <p style="margin: 4px 0 4px 15px; font-size: 14px; color: #666;">• Pad Thai - $15.95 (chicken/pork/tofu) / $17.95 (beef/shrimp)</p>
-                    <p style="margin: 4px 0 4px 15px; font-size: 14px; color: #666;">• Spicy Noodles (Drunken Noodles) - $15.95-$17.95 🌶️</p>
-                    <p style="margin: 4px 0 4px 15px; font-size: 14px; color: #666;">• Pad See Ew - $15.95-$17.95</p>
-                    <p style="margin: 4px 0 4px 15px; font-size: 14px; color: #666;">• Pad Woonsen (Glass Noodles) - $15.95-$17.95</p>
-                    <p style="margin: 4px 0 4px 15px; font-size: 14px; color: #666;">• Rad Nah - $15.95-$17.95</p>
+        <section class="menu-section">
+            <div class="menu-header">
+                <h2 class="menu-title">📋 Menu</h2>
+                <span class="menu-note">Prices as of Dec 2026</span>
+            </div>
 
-                    <h4 style="margin: 15px 0 8px 0; color: #444;">🍛 Thai Curries (All Gluten Free)</h4>
-                    <p style="margin: 4px 0 4px 15px; font-size: 14px; color: #666;">• Yellow Curry - $15.95-$17.95 (potatoes, onions, carrots)</p>
-                    <p style="margin: 4px 0 4px 15px; font-size: 14px; color: #666;">• Green Curry - $15.95-$17.95 (bamboo shoots, zucchini)</p>
-                    <p style="margin: 4px 0 4px 15px; font-size: 14px; color: #666;">• Red Curry - $15.95-$17.95 (bamboo shoots, zucchini)</p>
-                    <p style="margin: 4px 0 4px 15px; font-size: 14px; color: #666;">• Panang Curry - $15.95-$17.95 (crushed peanuts)</p>
-                    <p style="margin: 4px 0 4px 15px; font-size: 14px; color: #666;">• Roasted Duck Curry - $20.95 (pineapple, tomatoes)</p>
-                    <p style="margin: 4px 0 4px 15px; font-size: 14px; color: #666;">• Massamun Curry (Chicken only) - $16.95</p>
-
-                    <div id="estesThaiMenuExtra" style="display: none;">
-                        <h4 style="margin: 15px 0 8px 0; color: #444;">🍚 Fried Rice</h4>
-                        <p style="margin: 4px 0 4px 15px; font-size: 14px; color: #666;">• Thai Fried Rice - $15.95-$17.95</p>
-                        <p style="margin: 4px 0 4px 15px; font-size: 14px; color: #666;">• Spicy Fried Rice - $15.95-$17.95 🌶️</p>
-                        <p style="margin: 4px 0 4px 15px; font-size: 14px; color: #666;">• Pineapple Fried Rice - $16.95-$18.95</p>
-
-                        <h4 style="margin: 15px 0 8px 0; color: #444;">🥟 Appetizers</h4>
-                        <p style="margin: 4px 0 4px 15px; font-size: 14px; color: #666;">• House Special Platter (for 3) - $19.95</p>
-                        <p style="margin: 4px 0 4px 15px; font-size: 14px; color: #666;">• House Special Platter (for 4) - $23.95</p>
-                        <p style="margin: 4px 0 4px 15px; font-size: 14px; color: #666;">• Chicken Satay - $13.95 (with peanut sauce)</p>
-                        <p style="margin: 4px 0 4px 15px; font-size: 14px; color: #666;">• Shrimp Tempura - $13.95</p>
-                        <p style="margin: 4px 0 4px 15px; font-size: 14px; color: #666;">• Crispy Fried Tofu - $10.95</p>
-                        <p style="margin: 4px 0 4px 15px; font-size: 14px; color: #666;">• Steamed Dumpling - $9.95</p>
-                        <p style="margin: 4px 0 4px 15px; font-size: 14px; color: #666;">• Thai Egg Roll - $9.95</p>
-
-                        <h4 style="margin: 15px 0 8px 0; color: #444;">🍲 Soups & Salads</h4>
-                        <p style="margin: 4px 0 4px 15px; font-size: 14px; color: #666;">• Tom Kha Gai - coconut soup with galangal</p>
-                        <p style="margin: 4px 0 4px 15px; font-size: 14px; color: #666;">• Tom Yum - hot & sour soup</p>
-                        <p style="margin: 4px 0 4px 15px; font-size: 14px; color: #666;">• Larb (Beef/Duck/Salmon) - $12.95-$19.95</p>
-                        <p style="margin: 4px 0 4px 15px; font-size: 14px; color: #666;">• Cucumber Salad - $2.00</p>
-
-                        <h4 style="margin: 15px 0 8px 0; color: #444;">🥤 Sides & Extras</h4>
-                        <p style="margin: 4px 0 4px 15px; font-size: 14px; color: #666;">• Steamed Jasmine Rice - $2.00</p>
-                        <p style="margin: 4px 0 4px 15px; font-size: 14px; color: #666;">• Brown Rice - $3.00</p>
-                        <p style="margin: 4px 0 4px 15px; font-size: 14px; color: #666;">• Peanut Sauce - $2.00</p>
-                        <p style="margin: 4px 0 4px 15px; font-size: 14px; color: #666;">• Side Fried Rice - $4.95</p>
-                        <p style="margin: 4px 0 4px 15px; font-size: 14px; color: #666;">• Extra Meat - $3.00 / Extra Shrimp - $5.00</p>
-                    </div>
-
-                    <button id="estesThaiMenuToggle" onclick="toggleMenuSection('estesThaiMenuExtra', 'estesThaiMenuToggle')" style="background: #3498db; color: white; border: none; padding: 12px 24px; border-radius: 6px; font-weight: 600; cursor: pointer; margin-top: 20px; font-size: 14px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); transition: background 0.3s;">
-                        Show More Menu Items ▼
-                    </button>
+            <div class="menu-category">
+                <h3 class="category-name">Noodles</h3>
+                <div class="menu-item">
+                    <span class="item-name">Pad Thai <span class="item-desc">— rice noodles, egg, peanuts, bean sprouts</span></span>
+                    <span class="item-price">$15.95–$17.95</span>
                 </div>
-
-                <h2 style="color: #1f2937; margin: 40px 0 20px;">What Makes Estes Thai Special</h2>
-
-                <p>
-                    Estes Thai is the best Asian restaurant in the Estes Park area - and it's not close. The flavors are authentic enough that Thai natives call it the real deal. After a cold day hiking Rocky Mountain National Park, a bowl of green curry with coconut milk is exactly what you need.
-                </p>
-
-                <p>
-                    The spice levels are genuine. Medium at Estes Thai means your nose runs and your lips tingle. This is a feature, not a bug. Order a notch below what you normally get - mild-plus is a safe bet for most spice lovers. All curries are gluten-free, and vegetarian options are extensive and clearly labeled.
-                </p>
-
-                <p>
-                    Service is fast - you can be in and out in 30 minutes if needed. The space is small and fills up quickly after 5pm, especially on weekends. Unlike <a href="/estes-park/restaurants/himalayan-curry-kebob">Himalayan Curry & Kebob</a> which focuses on Indian/Nepalese, Estes Thai sticks to authentic Thai cuisine done right.
-                </p>
-
-                <h2 style="color: #1f2937; margin: 40px 0 20px;">What to Order (Signature Dishes)</h2>
-
-                <p>
-                    <strong>Drunken Noodles / Spicy Noodles ($15.95-$17.95)</strong> - The most-ordered dish. Wide rice noodles stir-fried with chilies, basil, and bell peppers. This one makes you sweat. Order mild if you're not sure about spice - it still has real heat.
-                </p>
-
-                <p>
-                    <strong>Yellow Curry ($15.95-$17.95)</strong> - Perfect comfort food for cold mountain days. Potatoes, onions, carrots in coconut milk curry. Creamy, warming, and deeply flavorful. The sweet-spicy balance is excellent.
-                </p>
-
-                <p>
-                    <strong>Roasted Duck Curry ($20.95)</strong> - The premium choice. Duck meat absorbs the red curry flavor while the skin stays crispy. Pineapple and tomatoes add sweetness. Worth the extra cost.
-                </p>
-
-                <p>
-                    <strong>Tom Kha Gai</strong> - Coconut soup with galangal that's been called the best in this style. Warm, aromatic, and perfect as a starter or light meal.
-                </p>
-
-                <p>
-                    <strong>Pad Woonsen ($15.95-$17.95)</strong> - Glass noodles stir-fried with egg, onion, cabbage, and mushrooms. Lighter than other noodle dishes, great for those wanting something less heavy.
-                </p>
-
-                <div style="background: #fff3e0; border-left: 4px solid #f57c00; padding: 15px; margin: 20px 0; border-radius: 4px;">
-                    <p style="margin: 0; font-size: 14px; color: #e65100;"><strong>💡 Pro Tip:</strong> Order one spice level below what you normally get. Their medium is most restaurants' hot. If you like spice, mild-plus or medium-minus gives you real heat without overwhelming the flavors.</p>
+                <div class="menu-item">
+                    <span class="item-name">Drunken Noodles (Spicy Noodles) <span class="item-desc">— wide noodles, basil, chilies</span></span>
+                    <span class="item-price">$15.95–$17.95</span>
                 </div>
+                <div class="menu-item">
+                    <span class="item-name">Pad See Ew <span class="item-desc">— wide noodles, broccoli, egg</span></span>
+                    <span class="item-price">$15.95–$17.95</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">Pad Woonsen <span class="item-desc">— glass noodles, egg, vegetables</span></span>
+                    <span class="item-price">$15.95–$17.95</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">Rad Nah <span class="item-desc">— wide noodles, gravy, broccoli</span></span>
+                    <span class="item-price">$15.95–$17.95</span>
+                </div>
+            </div>
 
-                <h2 style="color: #1f2937; margin: 40px 0 20px;">The Honest Take</h2>
+            <div class="menu-category">
+                <h3 class="category-name">Thai Curries</h3>
+                <div class="menu-item">
+                    <span class="item-name">Yellow Curry <span class="tag tag-gf">GF</span> <span class="item-desc">— potatoes, onions, carrots, coconut milk</span></span>
+                    <span class="item-price">$15.95–$17.95</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">Green Curry <span class="tag tag-gf">GF</span> <span class="item-desc">— bamboo shoots, zucchini, basil</span></span>
+                    <span class="item-price">$15.95–$17.95</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">Red Curry <span class="tag tag-gf">GF</span> <span class="item-desc">— bamboo shoots, zucchini, bell pepper</span></span>
+                    <span class="item-price">$15.95–$17.95</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">Panang Curry <span class="tag tag-gf">GF</span> <span class="item-desc">— crushed peanuts, kaffir lime</span></span>
+                    <span class="item-price">$15.95–$17.95</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">Massamun Curry <span class="tag tag-gf">GF</span> <span class="item-desc">— chicken only, potatoes, peanuts</span></span>
+                    <span class="item-price">$16.95</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">Roasted Duck Curry <span class="tag tag-gf">GF</span> <span class="item-desc">— pineapple, tomatoes, basil</span></span>
+                    <span class="item-price">$20.95</span>
+                </div>
+            </div>
 
-                <p>
-                    At 4.6 stars from 621+ reviews, Estes Thai consistently delivers authentic Thai flavors in a tourist town. The food is the star here. Service is friendly and fast. The atmosphere is casual and unpretentious.
-                </p>
+            <div class="menu-category">
+                <h3 class="category-name">Fried Rice</h3>
+                <div class="menu-item">
+                    <span class="item-name">Thai Fried Rice <span class="tag tag-gf">GF</span> <span class="item-desc">— jasmine rice, egg, vegetables</span></span>
+                    <span class="item-price">$15.95–$17.95</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">Spicy Fried Rice <span class="tag tag-gf">GF</span> <span class="item-desc">— with chilies and basil</span></span>
+                    <span class="item-price">$15.95–$17.95</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">Pineapple Fried Rice <span class="tag tag-gf">GF</span> <span class="item-desc">— with cashews, raisins</span></span>
+                    <span class="item-price">$16.95–$18.95</span>
+                </div>
+            </div>
 
-                <p>
-                    The space is small - maybe 10-12 tables. It gets packed after 5pm during dinner service. During peak times, the kitchen can get backed up. Some portions may feel smaller for the price compared to chain restaurants, but the quality is leagues ahead. Takeout quality can be inconsistent - dine in when possible.
-                </p>
+            <div class="menu-category">
+                <h3 class="category-name">Soups</h3>
+                <div class="menu-item">
+                    <span class="item-name">Tom Kha Gai <span class="tag tag-gf">GF</span> <span class="item-desc">— coconut soup, galangal, lemongrass</span></span>
+                    <span class="item-price">$12.95–$14.95</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">Tom Yum <span class="tag tag-gf">GF</span> <span class="item-desc">— hot & sour soup, mushrooms, lime</span></span>
+                    <span class="item-price">$12.95–$14.95</span>
+                </div>
+            </div>
 
-                <h2 style="color: #1f2937; margin: 40px 0 20px;">Who It's For (And Who It's Not For)</h2>
+            <div class="menu-category">
+                <h3 class="category-name">Appetizers</h3>
+                <div class="menu-item">
+                    <span class="item-name">House Special Platter <span class="item-desc">— assorted appetizers for sharing</span></span>
+                    <span class="item-price">$19.95–$23.95</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">Chicken Satay <span class="tag tag-gf">GF</span> <span class="item-desc">— with peanut sauce</span></span>
+                    <span class="item-price">$13.95</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">Shrimp Tempura <span class="item-desc">— lightly battered, fried</span></span>
+                    <span class="item-price">$13.95</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">Crispy Fried Tofu <span class="tag tag-v">V</span> <span class="item-desc">— with sweet chili sauce</span></span>
+                    <span class="item-price">$10.95</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">Steamed Dumplings <span class="item-desc">— pork or vegetable</span></span>
+                    <span class="item-price">$9.95</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">Thai Egg Rolls <span class="item-desc">— vegetable filling</span></span>
+                    <span class="item-price">$9.95</span>
+                </div>
+            </div>
 
-                <p>
-                    <strong>Best for:</strong> Post-hike meals when you need warming comfort food, vegetarians/vegans wanting clearly labeled options, spice lovers who want real heat, and anyone tired of mediocre American tourist food.
-                </p>
+            <div class="menu-category">
+                <h3 class="category-name">Salads</h3>
+                <div class="menu-item">
+                    <span class="item-name">Larb <span class="tag tag-gf">GF</span> <span class="item-desc">— minced meat salad with herbs, lime (beef/duck/salmon)</span></span>
+                    <span class="item-price">$12.95–$19.95</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">Cucumber Salad <span class="tag tag-v">V</span> <span class="tag tag-gf">GF</span></span>
+                    <span class="item-price">$2.00</span>
+                </div>
+            </div>
 
-                <p>
-                    <strong>Skip if:</strong> You can't handle any spice (even mild has kick), need a large group space, or are visiting on Monday when they're closed.
-                </p>
-
-                <h2 style="color: #1f2937; margin: 40px 0 20px;">Practical Information</h2>
-
-                <ul style="list-style: none; padding: 0; margin: 20px 0;">
-                    <li style="margin: 12px 0; padding-left: 24px; position: relative;"><span style="position: absolute; left: 0;">📍</span><strong>Location:</strong> 401 E Elkhorn Ave - east end of downtown, walking distance</li>
-                    <li style="margin: 12px 0; padding-left: 24px; position: relative;"><span style="position: absolute; left: 0;">⏰</span><strong>Hours:</strong> Tue-Fri 11am-3pm & 4:30-8pm; Sat-Sun 12-3pm & 4:30-8pm; CLOSED MONDAY</li>
-                    <li style="margin: 12px 0; padding-left: 24px; position: relative;"><span style="position: absolute; left: 0;">🚗</span><strong>Parking:</strong> Free parking lot with plenty of spaces</li>
-                    <li style="margin: 12px 0; padding-left: 24px; position: relative;"><span style="position: absolute; left: 0;">🐕</span><strong>Dogs:</strong> Allowed if well-behaved (call ahead)</li>
-                    <li style="margin: 12px 0; padding-left: 24px; position: relative;"><span style="position: absolute; left: 0;">♿</span><strong>Accessibility:</strong> Wheelchair accessible</li>
-                    <li style="margin: 12px 0; padding-left: 24px; position: relative;"><span style="position: absolute; left: 0;">🌿</span><strong>Dietary:</strong> Extensive vegetarian/vegan options; all curries GF; clearly labeled</li>
-                    <li style="margin: 12px 0; padding-left: 24px; position: relative;"><span style="position: absolute; left: 0;">📱</span><strong>Online:</strong> Online ordering available at estesthai.com</li>
-                </ul>
-
-                <div style="background: #fff3e0; border-left: 4px solid #f57c00; padding: 15px; margin: 20px 0; border-radius: 4px;">
-                    <p style="margin: 0; font-size: 14px; color: #e65100;"><strong>💡 Money Hack:</strong> The cucumber salad is only $2 and makes a great starter. Add jasmine rice ($2) to stretch your curry into two meals. Lunch portions are the same as dinner - come early and avoid the dinner rush.</p>
+            <div class="menu-category">
+                <h3 class="category-name">Sides & Extras</h3>
+                <div class="menu-item">
+                    <span class="item-name">Steamed Jasmine Rice <span class="tag tag-v">V</span> <span class="tag tag-gf">GF</span></span>
+                    <span class="item-price">$2.00</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">Brown Rice <span class="tag tag-v">V</span> <span class="tag tag-gf">GF</span></span>
+                    <span class="item-price">$3.00</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">Peanut Sauce <span class="tag tag-v">V</span> <span class="tag tag-gf">GF</span></span>
+                    <span class="item-price">$2.00</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">Side Fried Rice</span>
+                    <span class="item-price">$4.95</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">Extra Meat / Extra Shrimp</span>
+                    <span class="item-price">$3.00 / $5.00</span>
                 </div>
             </div>
         </section>
 
-        <!-- FAQ Section -->
-        <section id="faq" class="content-section faq-section">
-            <div class="section-header">
-                <h2>Frequently Asked Questions</h2>
-                <p class="section-subtitle">Common questions about Estes Thai Restaurant</p>
-            </div>
+        <div class="page-footer">
+            <p><strong>GF</strong> = Gluten-Free · <strong>V</strong> = Vegetarian</p>
+            <p>Protein options: Chicken, Pork, Tofu ($15.95) · Beef, Shrimp ($17.95)</p>
+            <p style="margin-top: 12px;">Menu information from restaurant. Prices may vary.</p>
+        </div>
 
-            <div class="faq-container">
-                <article class="faq-item">
-                    <h3 class="faq-question">How spicy is the food at Estes Thai?</h3>
-                    <p class="faq-answer">
-                        Very spicy compared to most American Thai restaurants. Their medium makes your nose run and lips tingle. Order a level below what you normally get - mild-plus is good for spice lovers, mild for average tolerance. The spice levels are authentic Thai heat.
-                    </p>
-                </article>
-
-                <article class="faq-item">
-                    <h3 class="faq-question">What are the best dishes at Estes Thai?</h3>
-                    <p class="faq-answer">
-                        The Drunken Noodles (Spicy Noodles) are the most popular - wide rice noodles with real heat. Yellow curry is perfect for cold days. Roasted Duck Curry ($20.95) is the premium choice. Tom Kha Gai soup and Pad Woonsen are excellent lighter options.
-                    </p>
-                </article>
-
-                <article class="faq-item">
-                    <h3 class="faq-question">Is Estes Thai good for vegetarians?</h3>
-                    <p class="faq-answer">
-                        Excellent. Extensive vegetarian and vegan options are clearly labeled on the menu. All curries can be made with tofu or vegetables. The crispy fried tofu appetizer ($10.95) is popular. Large vegetarian selection throughout the menu.
-                    </p>
-                </article>
-
-                <article class="faq-item">
-                    <h3 class="faq-question">Does Estes Thai have gluten-free options?</h3>
-                    <p class="faq-answer">
-                        Yes - all Thai curries are gluten-free. That includes red, yellow, green, panang, pineapple, massamun, and roasted duck curry. Ask about specific noodle dishes as some contain gluten.
-                    </p>
-                </article>
-
-                <article class="faq-item">
-                    <h3 class="faq-question">When is Estes Thai closed?</h3>
-                    <p class="faq-answer">
-                        Closed every Monday. Open Tuesday through Friday 11am-3pm and 4:30pm-8pm. Saturday and Sunday they open at noon instead of 11am. Note the lunch-dinner gap from 3pm to 4:30pm.
-                    </p>
-                </article>
-
-                <article class="faq-item">
-                    <h3 class="faq-question">Do I need reservations at Estes Thai?</h3>
-                    <p class="faq-answer">
-                        Walk-ins are welcome, but the space is small (10-12 tables). It fills up quickly after 5pm, especially on weekends. For guaranteed seating, arrive right when they open for dinner at 4:30pm or come for lunch instead.
-                    </p>
-                </article>
-
-                <article class="faq-item">
-                    <h3 class="faq-question">Is the food at Estes Thai authentic?</h3>
-                    <p class="faq-answer">
-                        Yes - Thai natives confirm it tastes like home. The flavors are authentic, the spice levels are real, and the cooking techniques are traditional. Best Thai food in Estes Park and the surrounding area.
-                    </p>
-                </article>
-
-                <article class="faq-item">
-                    <h3 class="faq-question">Is Estes Thai worth it?</h3>
-                    <p class="faq-answer">
-                        At 4.6 stars from 621+ reviews with $10-20 pricing, absolutely. It's the best Asian restaurant in Estes Park. Perfect after hiking RMNP when you want warming, flavorful food that's different from typical American fare.
-                    </p>
-                </article>
-            </div>
-        </section>
-
-                <!-- CTA Section -->
         <section class="cta-section">
             <div class="cta-container">
-                <h2>Explore More Estes Park Restaurants</h2>
-                <p>Discover more dining options in Estes Park</p>
+                <h2>More Estes Park Restaurants</h2>
                 <div class="cta-links">
                     <a href="/estes-park/restaurants" class="cta-button">All Restaurants</a>
                     <a href="/estes-park" class="cta-button-secondary">Estes Park Guide</a>
@@ -445,37 +511,30 @@
         </section>
     </main>
 
-    <!-- Footer -->
-        <footer class="site-footer" role="contentinfo">
+    <footer class="site-footer" role="contentinfo">
         <div class="footer-container">
             <div class="footer-content">
                 <div class="footer-section">
                     <h3>Denver Sam</h3>
-                    <p>Your local guide to Colorado. Helping travelers discover the best of the Centennial State.</p>
+                    <p>Your local guide to Colorado.</p>
                 </div>
-
                 <div class="footer-section">
                     <h3>Estes Park</h3>
                     <ul role="list">
                         <li><a href="/estes-park">Estes Park Guide</a></li>
                         <li><a href="/estes-park/restaurants">Restaurants</a></li>
-                        <li><a href="/estes-park/coffee-shops">Coffee Shops</a></li>
                         <li><a href="/estes-park/attractions">Attractions</a></li>
                     </ul>
                 </div>
-
                 <div class="footer-section">
-                    <h3>Colorado Cities</h3>
+                    <h3>Colorado</h3>
                     <ul role="list">
-                        <li><a href="https://denversam.com/denver/">Denver</a></li>
-                        <li><a href="https://denversam.com/boulder/">Boulder</a></li>
-                        <li><a href="https://denversam.com/fort-collins/">Fort Collins</a></li>
-                        <li><a href="https://denversam.com/colorado-springs/">Colorado Springs</a></li>
+                        <li><a href="/denver">Denver</a></li>
+                        <li><a href="/boulder">Boulder</a></li>
+                        <li><a href="/colorado-springs">Colorado Springs</a></li>
                     </ul>
                 </div>
-
             </div>
-
             <div class="footer-bottom">
                 <p><a href="/terms-of-service">Terms of Service</a> | <a href="/privacy-policy">Privacy Policy</a></p>
                 <p>&copy; 2026 Denver Sam.</p>
@@ -484,18 +543,5 @@
     </footer>
 
     <script src="/script.js"></script>
-    <script>
-        function toggleMenuSection(extraId, toggleId) {
-            var menuExtra = document.getElementById(extraId);
-            var toggleBtn = document.getElementById(toggleId);
-            if (menuExtra.style.display === 'none') {
-                menuExtra.style.display = 'block';
-                toggleBtn.textContent = 'Show Less ▲';
-            } else {
-                menuExtra.style.display = 'none';
-                toggleBtn.textContent = 'Show More Menu Items ▼';
-            }
-        }
-    </script>
 </body>
 </html>
