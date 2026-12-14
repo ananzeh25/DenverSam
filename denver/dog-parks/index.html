@@ -24,6 +24,186 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        .park-hero {
+            position: relative;
+            height: 350px;
+            background: linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.55)),
+                        url('https://images.unsplash.com/photo-1601758228041-f3b2795255f1?w=1400&h=600&fit=crop') center/cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+        }
+        .park-hero h1 { font-size: 2.5rem; margin: 0 0 8px; font-weight: 700; }
+        .park-hero p { font-size: 1.1rem; opacity: 0.95; }
+
+        .park-card {
+            background: #fff;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+            margin-bottom: 24px;
+            border: 1px solid #e5e7eb;
+        }
+        .park-card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            padding: 18px 20px;
+            background: #f8fafc;
+            border-top: 4px solid #0369a1;
+            border-bottom: 1px solid #e5e7eb;
+        }
+        .park-card-header h2 {
+            margin: 0;
+            font-size: 1.25rem;
+            color: #1f2937;
+            font-weight: 600;
+        }
+        .park-card-header .location {
+            font-size: 13px;
+            color: #6b7280;
+            margin-top: 4px;
+        }
+        .park-card-header .hours {
+            font-size: 12px;
+            color: #fff;
+            background: #0369a1;
+            padding: 4px 10px;
+            border-radius: 4px;
+            font-weight: 500;
+            white-space: nowrap;
+        }
+        .park-card-body {
+            padding: 18px 20px;
+        }
+        .park-card-body p {
+            color: #4b5563;
+            font-size: 15px;
+            line-height: 1.6;
+            margin: 0 0 16px;
+        }
+        .park-card-body .instagram-embed-container {
+            margin: 16px 0;
+        }
+        .amenities {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 16px;
+        }
+        .amenity {
+            padding: 6px 12px;
+            border-radius: 6px;
+            font-size: 12px;
+            font-weight: 500;
+        }
+        .amenity-good {
+            background: #ecfdf5;
+            color: #047857;
+        }
+        .amenity-bad {
+            background: #fef2f2;
+            color: #b91c1c;
+        }
+        .park-card-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 14px 20px;
+            background: #fafafa;
+            border-top: 1px solid #e5e7eb;
+        }
+        .park-address {
+            font-size: 13px;
+            color: #6b7280;
+        }
+        .directions-btn {
+            background: #0369a1;
+            color: #fff;
+            padding: 10px 16px;
+            border-radius: 6px;
+            font-size: 13px;
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-block;
+            border: 2px solid #0369a1;
+            transition: background 0.2s;
+        }
+        .directions-btn:hover {
+            background: #0284c7;
+            border-color: #0284c7;
+            color: #fff;
+        }
+
+        .tips-section {
+            background: #fffbeb;
+            border: 1px solid #fcd34d;
+            border-radius: 12px;
+            padding: 20px;
+            margin: 32px 0;
+        }
+        .tips-section h2 {
+            color: #92400e;
+            margin: 0 0 12px;
+            font-size: 1.1rem;
+        }
+        .tips-list {
+            margin: 0;
+            padding-left: 18px;
+            font-size: 14px;
+        }
+        .tips-list li {
+            color: #78350f;
+            margin-bottom: 8px;
+            line-height: 1.5;
+        }
+
+        .faq-section {
+            background: #f8fafc;
+            border-radius: 12px;
+            padding: 24px;
+            margin: 32px 0;
+        }
+        .faq-section h2 {
+            margin: 0 0 20px;
+            color: #1f2937;
+            font-size: 1.2rem;
+        }
+        .faq-item {
+            margin-bottom: 16px;
+            padding-bottom: 16px;
+            border-bottom: 1px solid #e5e7eb;
+        }
+        .faq-item:last-child {
+            margin-bottom: 0;
+            padding-bottom: 0;
+            border-bottom: none;
+        }
+        .faq-item h3 {
+            margin: 0 0 8px;
+            color: #1f2937;
+            font-size: 0.95rem;
+            font-weight: 600;
+        }
+        .faq-item p {
+            margin: 0;
+            color: #4b5563;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        @media (max-width: 768px) {
+            .park-hero { height: 280px; }
+            .park-hero h1 { font-size: 1.8rem; }
+            .park-card-header { flex-direction: column; gap: 10px; }
+            .park-card-footer { flex-direction: column; gap: 12px; align-items: stretch; }
+            .park-address { text-align: center; }
+            .directions-btn { text-align: center; width: 100%; }
+        }
+    </style>
 </head>
 <body>
     <a class="skip-link visually-hidden" href="#main-content">Skip to main content</a>
