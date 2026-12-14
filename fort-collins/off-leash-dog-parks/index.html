@@ -4,11 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="description" content="Fort Collins dog parks: Spring Canyon, Soft Gold, Fossil Creek and more. The best off-leash areas for dogs in Fort Collins, Colorado.">
+    <meta name="description" content="Fort Collins dog parks: Spring Canyon, Soft Gold, Fossil Creek and more. Find the best off-leash areas for your dog with photos, amenities, and directions.">
     <link rel="icon" type="image/svg+xml" href="/favicon.svg">
     <link rel="icon" type="image/x-icon" href="/favicon.ico">
     <link rel="canonical" href="https://denversam.com/fort-collins/off-leash-dog-parks/">
-    <title>Fort Collins Dog Parks: Best Off-Leash Areas in Fort Collins</title>
+    <title>Fort Collins Dog Parks: Best Off-Leash Areas (2026 Guide)</title>
 
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-LLL4VPHMHH"></script>
     <script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());gtag('config', 'G-LLL4VPHMHH');gtag('config', 'GT-5N2922J');</script>
@@ -17,6 +17,197 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        .park-hero {
+            position: relative;
+            height: 400px;
+            background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.5)),
+                        url('https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=1400&h=600&fit=crop') center/cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+        }
+        .park-hero h1 { font-size: 2.8rem; margin: 0 0 10px; text-shadow: 0 2px 10px rgba(0,0,0,0.3); }
+        .park-hero p { font-size: 1.2rem; opacity: 0.95; max-width: 600px; margin: 0 auto; }
+
+        .quick-picks {
+            background: #f0fdf4;
+            padding: 30px 20px;
+            border-radius: 12px;
+            margin: 30px 0;
+        }
+        .quick-picks h2 { margin: 0 0 20px; color: #166534; font-size: 1.3rem; }
+        .quick-picks-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+        }
+        .quick-pick {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 4px solid #22c55e;
+        }
+        .quick-pick-label { font-size: 12px; color: #6b7280; text-transform: uppercase; letter-spacing: 0.5px; }
+        .quick-pick-value { font-weight: 600; color: #1f2937; margin-top: 4px; }
+
+        .comparison-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 30px 0;
+            font-size: 14px;
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+        }
+        .comparison-table th {
+            background: #1e3a5f;
+            color: white;
+            padding: 14px 12px;
+            text-align: left;
+            font-weight: 500;
+        }
+        .comparison-table td {
+            padding: 12px;
+            border-bottom: 1px solid #e5e7eb;
+        }
+        .comparison-table tr:last-child td { border-bottom: none; }
+        .comparison-table tr:hover { background: #f9fafb; }
+        .check { color: #22c55e; font-weight: bold; }
+        .dash { color: #d1d5db; }
+
+        .park-card {
+            display: block;
+            text-decoration: none;
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            border: 1px solid #e0e0e0;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .park-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        }
+        .park-card-image {
+            height: 180px;
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+        .park-card-badge {
+            position: absolute;
+            top: 12px;
+            left: 12px;
+            background: rgba(0,0,0,0.7);
+            color: white;
+            padding: 4px 10px;
+            border-radius: 4px;
+            font-size: 11px;
+            font-weight: 500;
+        }
+        .park-card-header {
+            padding: 16px 20px;
+            border-bottom: 1px solid #f0f0f0;
+        }
+        .park-card-header h2 {
+            margin: 0;
+            font-size: 1.25rem;
+            color: #1f2937;
+        }
+        .park-card-header p {
+            margin: 4px 0 0;
+            font-size: 13px;
+            color: #6b7280;
+        }
+        .park-card-body {
+            padding: 16px 20px;
+        }
+        .park-card-body p {
+            color: #495057;
+            font-size: 14px;
+            margin: 0 0 15px;
+            line-height: 1.5;
+        }
+        .park-amenities {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin-bottom: 15px;
+        }
+        .amenity-tag {
+            background: #f3f4f6;
+            color: #374151;
+            padding: 4px 10px;
+            border-radius: 4px;
+            font-size: 12px;
+        }
+        .park-card-footer {
+            padding: 0 20px 16px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .park-address {
+            font-size: 12px;
+            color: #6b7280;
+        }
+        .directions-btn {
+            background: #0369a1;
+            color: white;
+            padding: 8px 14px;
+            border-radius: 6px;
+            font-size: 13px;
+            font-weight: 500;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+        }
+        .park-card:hover .directions-btn {
+            background: #0284c7;
+        }
+
+        .tips-section {
+            background: #fffbeb;
+            border: 1px solid #fcd34d;
+            border-radius: 12px;
+            padding: 25px;
+            margin: 40px 0;
+        }
+        .tips-section h2 {
+            color: #92400e;
+            margin: 0 0 15px;
+            font-size: 1.2rem;
+        }
+        .tips-list {
+            margin: 0;
+            padding-left: 20px;
+        }
+        .tips-list li {
+            color: #78350f;
+            margin-bottom: 8px;
+            line-height: 1.5;
+        }
+
+        .parks-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 768px) {
+            .park-hero { height: 300px; }
+            .park-hero h1 { font-size: 2rem; }
+            .parks-grid { grid-template-columns: 1fr; }
+            .comparison-table { font-size: 12px; }
+            .comparison-table th, .comparison-table td { padding: 8px 6px; }
+        }
+    </style>
 </head>
 <body>
     <a class="skip-link visually-hidden" href="#main-content">Skip to main content</a>
@@ -29,103 +220,256 @@
     </header>
 
     <main class="site-main" id="main-content" role="main">
-        <section class="hero-section">
-            <div class="hero-container">
-                <h1 class="hero-title">Fort Collins Dog Parks</h1>
-                <p class="hero-subtitle">Off-leash adventures for your best friend</p>
+        <div class="park-hero">
+            <div>
+                <h1>Fort Collins Dog Parks</h1>
+                <p>5 off-leash areas where your dog can run free, swim, and make friends</p>
             </div>
-        </section>
+        </div>
 
         <section class="content-section">
             <div class="article-text">
-                <p>Fort Collins is one of Colorado's most dog-friendly cities, with excellent off-leash options ranging from massive natural areas to neighborhood parks. Here are the best places to let your dog run free.</p>
+                <p>Fort Collins is one of Colorado's most dog-friendly cities. Whether your pup loves splashing in water, running trails, or just socializing with other dogs, there's a perfect off-leash spot waiting. Here's everything you need to know about each park.</p>
             </div>
 
-            <style>
-                .dog-park-card { display: block; text-decoration: none; background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.1); border: 1px solid #e0e0e0; transition: transform 0.2s, box-shadow 0.2s; }
-                .dog-park-card:hover { transform: translateY(-4px); box-shadow: 0 8px 25px rgba(0,0,0,0.15); }
-            </style>
-            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 25px; margin-top: 30px;">
-
-                <a href="https://maps.google.com/?q=Spring+Canyon+Dog+Park+Fort+Collins+CO" target="_blank" rel="noopener" class="dog-park-card">
-                    <div style="background: linear-gradient(135deg, #4CAF50 0%, #388E3C 100%); padding: 20px;">
-                        <h2 style="color: white; margin: 0; font-size: 1.4rem;">Spring Canyon Dog Park</h2>
-                        <p style="color: #c8e6c9; margin: 5px 0 0; font-size: 0.9rem;">Fort Collins' Best Dog Park</p>
+            <!-- Quick Picks -->
+            <div class="quick-picks">
+                <h2>🐕 Quick Picks: Which Park Is Right for You?</h2>
+                <div class="quick-picks-grid">
+                    <div class="quick-pick">
+                        <div class="quick-pick-label">Best Overall</div>
+                        <div class="quick-pick-value">Spring Canyon</div>
                     </div>
-                    <div style="padding: 20px;">
-                        <p style="color: #495057; font-size: 14px; margin: 0 0 15px;">Large off-leash area with trails, water features, and mountain views. Part of Spring Canyon Community Park.</p>
-                        <div style="display: flex; gap: 8px; flex-wrap: wrap;">
-                            <span style="background: #e8f5e9; color: #2e7d32; padding: 4px 10px; border-radius: 4px; font-size: 12px;">Large Area</span>
-                            <span style="background: #e3f2fd; color: #1565c0; padding: 4px 10px; border-radius: 4px; font-size: 12px;">Water</span>
+                    <div class="quick-pick">
+                        <div class="quick-pick-label">Best for Small Dogs</div>
+                        <div class="quick-pick-value">Soft Gold Park</div>
+                    </div>
+                    <div class="quick-pick">
+                        <div class="quick-pick-label">Best for Water Dogs</div>
+                        <div class="quick-pick-value">Spring Canyon</div>
+                    </div>
+                    <div class="quick-pick">
+                        <div class="quick-pick-label">Best for Hiking</div>
+                        <div class="quick-pick-value">Horsetooth</div>
+                    </div>
+                    <div class="quick-pick">
+                        <div class="quick-pick-label">Quietest Option</div>
+                        <div class="quick-pick-value">Rossborough</div>
+                    </div>
+                    <div class="quick-pick">
+                        <div class="quick-pick-label">Most Scenic</div>
+                        <div class="quick-pick-value">Horsetooth</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Comparison Table -->
+            <h2 style="margin-top: 40px;">Compare All Parks</h2>
+            <div style="overflow-x: auto;">
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th>Park</th>
+                            <th>Size</th>
+                            <th>Fenced</th>
+                            <th>Water</th>
+                            <th>Small Dog Area</th>
+                            <th>Shade</th>
+                            <th>Parking</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Spring Canyon</strong></td>
+                            <td>Large</td>
+                            <td class="check">✓</td>
+                            <td class="check">✓</td>
+                            <td class="dash">—</td>
+                            <td>Some</td>
+                            <td>Free lot</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Soft Gold</strong></td>
+                            <td>Medium</td>
+                            <td class="check">✓</td>
+                            <td class="dash">—</td>
+                            <td class="check">✓</td>
+                            <td>Limited</td>
+                            <td>Free lot</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Fossil Creek</strong></td>
+                            <td>Medium</td>
+                            <td class="check">✓</td>
+                            <td class="dash">—</td>
+                            <td class="dash">—</td>
+                            <td class="check">✓</td>
+                            <td>Free lot</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Horsetooth</strong></td>
+                            <td>Very Large</td>
+                            <td class="dash">—</td>
+                            <td class="check">✓</td>
+                            <td class="dash">—</td>
+                            <td class="check">✓</td>
+                            <td>$9/vehicle</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Rossborough</strong></td>
+                            <td>Medium</td>
+                            <td class="check">✓</td>
+                            <td class="dash">—</td>
+                            <td class="dash">—</td>
+                            <td>Some</td>
+                            <td>Street</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Park Cards -->
+            <h2 style="margin-top: 40px;">All Fort Collins Dog Parks</h2>
+            <div class="parks-grid">
+
+                <a href="https://maps.google.com/?q=Spring+Canyon+Dog+Park+Fort+Collins+CO" target="_blank" rel="noopener" class="park-card">
+                    <div class="park-card-image" style="background-image: url('https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=600&h=400&fit=crop');">
+                        <span class="park-card-badge">🏆 Best Overall</span>
+                    </div>
+                    <div class="park-card-header">
+                        <h2>Spring Canyon Dog Park</h2>
+                        <p>West Fort Collins • Large off-leash area</p>
+                    </div>
+                    <div class="park-card-body">
+                        <p>The most popular dog park in Fort Collins. Features a large fenced area with trails, a pond for swimming, and stunning mountain views. Part of Spring Canyon Community Park.</p>
+                        <div class="park-amenities">
+                            <span class="amenity-tag">🌊 Water/Pond</span>
+                            <span class="amenity-tag">🏔️ Mountain Views</span>
+                            <span class="amenity-tag">🚶 Trails</span>
+                            <span class="amenity-tag">🅿️ Free Parking</span>
                         </div>
+                    </div>
+                    <div class="park-card-footer">
+                        <span class="park-address">2626 W Horsetooth Rd</span>
+                        <span class="directions-btn">Get Directions →</span>
                     </div>
                 </a>
 
-                <a href="https://maps.google.com/?q=Soft+Gold+Park+Dog+Park+Fort+Collins+CO" target="_blank" rel="noopener" class="dog-park-card">
-                    <div style="background: linear-gradient(135deg, #FFC107 0%, #FFA000 100%); padding: 20px;">
-                        <h2 style="color: white; margin: 0; font-size: 1.4rem;">Soft Gold Park Dog Park</h2>
-                        <p style="color: #fff8e1; margin: 5px 0 0; font-size: 0.9rem;">Southeast Fort Collins</p>
+                <a href="https://maps.google.com/?q=Soft+Gold+Park+Dog+Park+Fort+Collins+CO" target="_blank" rel="noopener" class="park-card">
+                    <div class="park-card-image" style="background-image: url('https://images.unsplash.com/photo-1534361960057-19889db9621e?w=600&h=400&fit=crop');">
+                        <span class="park-card-badge">🐕 Best for Small Dogs</span>
                     </div>
-                    <div style="padding: 20px;">
-                        <p style="color: #495057; font-size: 14px; margin: 0 0 15px;">Popular neighborhood dog park with separate areas for large and small dogs. Well-maintained and busy.</p>
-                        <div style="display: flex; gap: 8px; flex-wrap: wrap;">
-                            <span style="background: #fff8e1; color: #ff8f00; padding: 4px 10px; border-radius: 4px; font-size: 12px;">Separate Areas</span>
-                            <span style="background: #e8f5e9; color: #2e7d32; padding: 4px 10px; border-radius: 4px; font-size: 12px;">Popular</span>
+                    <div class="park-card-header">
+                        <h2>Soft Gold Park Dog Park</h2>
+                        <p>Southeast Fort Collins • Separate dog areas</p>
+                    </div>
+                    <div class="park-card-body">
+                        <p>Perfect for small or shy dogs! Features separate fenced areas for large and small dogs. Well-maintained, popular with locals, and great for socialization.</p>
+                        <div class="park-amenities">
+                            <span class="amenity-tag">🐶 Small Dog Area</span>
+                            <span class="amenity-tag">🔒 Fully Fenced</span>
+                            <span class="amenity-tag">👥 Social</span>
+                            <span class="amenity-tag">🅿️ Free Parking</span>
                         </div>
+                    </div>
+                    <div class="park-card-footer">
+                        <span class="park-address">2500 E Harmony Rd</span>
+                        <span class="directions-btn">Get Directions →</span>
                     </div>
                 </a>
 
-                <a href="https://maps.google.com/?q=Fossil+Creek+Dog+Park+Fort+Collins+CO" target="_blank" rel="noopener" class="dog-park-card">
-                    <div style="background: linear-gradient(135deg, #2196F3 0%, #1976D2 100%); padding: 20px;">
-                        <h2 style="color: white; margin: 0; font-size: 1.4rem;">Fossil Creek Dog Park</h2>
-                        <p style="color: #bbdefb; margin: 5px 0 0; font-size: 0.9rem;">South Fort Collins</p>
+                <a href="https://maps.google.com/?q=Fossil+Creek+Dog+Park+Fort+Collins+CO" target="_blank" rel="noopener" class="park-card">
+                    <div class="park-card-image" style="background-image: url('https://images.unsplash.com/photo-1477884213360-7e9d7dcc1e48?w=600&h=400&fit=crop');">
+                        <span class="park-card-badge">☀️ Best Shade</span>
                     </div>
-                    <div style="padding: 20px;">
-                        <p style="color: #495057; font-size: 14px; margin: 0 0 15px;">Well-designed park with large fenced area, shade structures, and benches. Part of Fossil Creek Community Park.</p>
-                        <div style="display: flex; gap: 8px; flex-wrap: wrap;">
-                            <span style="background: #e3f2fd; color: #1565c0; padding: 4px 10px; border-radius: 4px; font-size: 12px;">Fenced</span>
-                            <span style="background: #fff3e0; color: #e65100; padding: 4px 10px; border-radius: 4px; font-size: 12px;">Shaded</span>
+                    <div class="park-card-header">
+                        <h2>Fossil Creek Dog Park</h2>
+                        <p>South Fort Collins • Shaded & fenced</p>
+                    </div>
+                    <div class="park-card-body">
+                        <p>Well-designed park with shade structures and benches—great for hot summer days. Large fenced area with good ground cover. Part of Fossil Creek Community Park.</p>
+                        <div class="park-amenities">
+                            <span class="amenity-tag">🌳 Shaded Areas</span>
+                            <span class="amenity-tag">🔒 Fully Fenced</span>
+                            <span class="amenity-tag">🪑 Benches</span>
+                            <span class="amenity-tag">🅿️ Free Parking</span>
                         </div>
+                    </div>
+                    <div class="park-card-footer">
+                        <span class="park-address">5821 S Lemay Ave</span>
+                        <span class="directions-btn">Get Directions →</span>
                     </div>
                 </a>
 
-                <a href="https://maps.google.com/?q=Horsetooth+Mountain+Open+Space+Fort+Collins+CO" target="_blank" rel="noopener" class="dog-park-card">
-                    <div style="background: linear-gradient(135deg, #9C27B0 0%, #7B1FA2 100%); padding: 20px;">
-                        <h2 style="color: white; margin: 0; font-size: 1.4rem;">Horsetooth Dog Park</h2>
-                        <p style="color: #e1bee7; margin: 5px 0 0; font-size: 0.9rem;">At Horsetooth Reservoir</p>
+                <a href="https://maps.google.com/?q=Horsetooth+Mountain+Open+Space+Fort+Collins+CO" target="_blank" rel="noopener" class="park-card">
+                    <div class="park-card-image" style="background-image: url('https://images.unsplash.com/photo-1530281700549-e82e7bf110d6?w=600&h=400&fit=crop');">
+                        <span class="park-card-badge">🥾 Best for Hiking</span>
                     </div>
-                    <div style="padding: 20px;">
-                        <p style="color: #495057; font-size: 14px; margin: 0 0 15px;">Off-leash area near Horsetooth Reservoir. Great for combining a hike with dog time in stunning scenery.</p>
-                        <div style="display: flex; gap: 8px; flex-wrap: wrap;">
-                            <span style="background: #f3e5f5; color: #7b1fa2; padding: 4px 10px; border-radius: 4px; font-size: 12px;">Scenic</span>
-                            <span style="background: #e8f5e9; color: #2e7d32; padding: 4px 10px; border-radius: 4px; font-size: 12px;">Trails</span>
+                    <div class="park-card-header">
+                        <h2>Horsetooth Mountain Open Space</h2>
+                        <p>West of Fort Collins • Trails & reservoir</p>
+                    </div>
+                    <div class="park-card-body">
+                        <p>Stunning natural area with miles of trails and reservoir access. Dogs allowed off-leash on designated trails. Combine a hike with swimming in beautiful scenery.</p>
+                        <div class="park-amenities">
+                            <span class="amenity-tag">🥾 Hiking Trails</span>
+                            <span class="amenity-tag">🌊 Reservoir Access</span>
+                            <span class="amenity-tag">🏔️ Scenic Views</span>
+                            <span class="amenity-tag">💵 $9 Parking</span>
                         </div>
+                    </div>
+                    <div class="park-card-footer">
+                        <span class="park-address">6550 W County Road 38E</span>
+                        <span class="directions-btn">Get Directions →</span>
                     </div>
                 </a>
 
-                <a href="https://maps.google.com/?q=Rossborough+Park+Fort+Collins+CO" target="_blank" rel="noopener" class="dog-park-card">
-                    <div style="background: linear-gradient(135deg, #FF5722 0%, #E64A19 100%); padding: 20px;">
-                        <h2 style="color: white; margin: 0; font-size: 1.4rem;">Rossborough Park Dog Park</h2>
-                        <p style="color: #ffccbc; margin: 5px 0 0; font-size: 0.9rem;">North Fort Collins</p>
+                <a href="https://maps.google.com/?q=Rossborough+Park+Fort+Collins+CO" target="_blank" rel="noopener" class="park-card">
+                    <div class="park-card-image" style="background-image: url('https://images.unsplash.com/photo-1601758228041-f3b2795255f1?w=600&h=400&fit=crop');">
+                        <span class="park-card-badge">🤫 Quietest Option</span>
                     </div>
-                    <div style="padding: 20px;">
-                        <p style="color: #495057; font-size: 14px; margin: 0 0 15px;">Neighborhood dog park with good-sized fenced area. Less crowded option in north Fort Collins.</p>
-                        <div style="display: flex; gap: 8px; flex-wrap: wrap;">
-                            <span style="background: #fff3e0; color: #e65100; padding: 4px 10px; border-radius: 4px; font-size: 12px;">Quiet</span>
-                            <span style="background: #e3f2fd; color: #1565c0; padding: 4px 10px; border-radius: 4px; font-size: 12px;">Fenced</span>
+                    <div class="park-card-header">
+                        <h2>Rossborough Park Dog Park</h2>
+                        <p>North Fort Collins • Neighborhood park</p>
+                    </div>
+                    <div class="park-card-body">
+                        <p>A hidden gem for dogs who prefer less chaos. This neighborhood park has a good-sized fenced area and is rarely crowded. Perfect for anxious dogs or quieter play sessions.</p>
+                        <div class="park-amenities">
+                            <span class="amenity-tag">🤫 Less Crowded</span>
+                            <span class="amenity-tag">🔒 Fully Fenced</span>
+                            <span class="amenity-tag">🏘️ Neighborhood</span>
+                            <span class="amenity-tag">🅿️ Street Parking</span>
                         </div>
+                    </div>
+                    <div class="park-card-footer">
+                        <span class="park-address">1341 Kirkwood Dr</span>
+                        <span class="directions-btn">Get Directions →</span>
                     </div>
                 </a>
 
             </div>
+
+            <!-- Tips Section -->
+            <div class="tips-section">
+                <h2>📋 Fort Collins Dog Park Rules & Tips</h2>
+                <ul class="tips-list">
+                    <li><strong>Leash law:</strong> Dogs must be leashed everywhere in Fort Collins except designated off-leash areas</li>
+                    <li><strong>Voice control:</strong> Your dog must respond to voice commands in off-leash areas</li>
+                    <li><strong>Clean up:</strong> Bags are provided at most parks—always pick up after your dog</li>
+                    <li><strong>Best times:</strong> Early morning (before 9am) and evening (after 5pm) are least crowded</li>
+                    <li><strong>Water:</strong> Bring your own water bowl—not all parks have fountains</li>
+                    <li><strong>License required:</strong> All dogs in Fort Collins must be licensed with Larimer Humane Society</li>
+                </ul>
+            </div>
+
         </section>
 
         <section class="cta-section">
             <div class="cta-container">
                 <h2>Explore More of Fort Collins</h2>
                 <div class="cta-links">
-                    <a href="/fort-collins/parks" class="cta-button">Fort Collins Parks</a>
-                    <a href="/fort-collins/walking-trails" class="cta-button-secondary">Hiking Trails</a>
+                    <a href="/fort-collins/walking-trails" class="cta-button">Hiking Trails</a>
+                    <a href="/fort-collins/parks" class="cta-button-secondary">All Parks</a>
                 </div>
             </div>
         </section>
