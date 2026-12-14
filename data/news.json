@@ -1,6 +1,28 @@
 {
   "news": [
     {
+      "id": 44,
+      "title": "Gas Stations Accused of Using AI to Fix Prices in Class Action Lawsuit",
+      "source": "Fortune",
+      "date": "2026-12-13",
+      "category": "national",
+      "thumbnail": "https://images.unsplash.com/photo-1611117775350-ac3950990985?w=400&h=280&fit=crop",
+      "link": "https://fortune.com/2026/12/13/kalibrate-ai-gas-price-fixing-lawsuit-wawa-speedway/",
+      "type": "editor",
+      "addedAt": "2026-12-14T12:00:00.000Z"
+    },
+    {
+      "id": 43,
+      "title": "Banks Scramble to Block Credit Card Rate Cap as Washington Eyes Crackdown",
+      "source": "Yahoo Finance",
+      "date": "2026-12-13",
+      "category": "national",
+      "thumbnail": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=400&h=280&fit=crop",
+      "link": "https://finance.yahoo.com/economy/policy/articles/banks-scramble-block-credit-card-125156848.html",
+      "type": "editor",
+      "addedAt": "2026-12-14T11:30:00.000Z"
+    },
+    {
       "id": 42,
       "title": "Uber Hit With Antitrust Class Action Over Drivers' Insurance",
       "source": "Reuters",
