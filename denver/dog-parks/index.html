@@ -4,13 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="description" content="Denver&#x27;s vast outdoor spaces offer plenty of options for your four-legged friends to run, socialize, and play. Whether you&#x27;re looking for a sandy terrain, agili...">
+    <meta name="description" content="Best dog parks in Denver: Greenway, Lowry, Berkeley, Kennedy and more. Find off-leash areas with photos, amenities, hours and directions.">
     <link rel="canonical" href="https://denversam.com/denver/dog-parks/">
     <link rel="icon" type="image/svg+xml" href="/favicon.svg">
     <link rel="icon" type="image/x-icon" href="/favicon.ico">
-    <title>Top Best Dog Parks Around Denver, Colorado | Denver Sam</title>
+    <title>Best Dog Parks in Denver, Colorado (2026 Guide) | Denver Sam</title>
 
-    <!-- Google Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-LLL4VPHMHH"></script>
     <script>
         window.dataLayer = window.dataLayer || [];
@@ -24,596 +23,564 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        .park-hero {
+            position: relative;
+            height: 400px;
+            background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.5)),
+                        url('https://images.unsplash.com/photo-1601758228041-f3b2795255f1?w=1400&h=600&fit=crop') center/cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+        }
+        .park-hero h1 { font-size: 2.8rem; margin: 0 0 10px; text-shadow: 0 2px 10px rgba(0,0,0,0.3); }
+        .park-hero p { font-size: 1.2rem; opacity: 0.95; max-width: 600px; margin: 0 auto; }
+
+        .park-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+            border: 1px solid #e5e7eb;
+        }
+        .park-card-header {
+            background: linear-gradient(135deg, #1e3a5f 0%, #2d5a87 100%);
+            padding: 20px 24px;
+            color: white;
+        }
+        .park-card-header h2 {
+            margin: 0 0 8px;
+            font-size: 1.5rem;
+        }
+        .park-card-header p {
+            margin: 0;
+            opacity: 0.9;
+            font-size: 0.95rem;
+        }
+        .park-card-info {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 20px 24px;
+            background: #f8fafc;
+            border-bottom: 1px solid #e5e7eb;
+            align-items: center;
+        }
+        .park-card-info .info-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 14px;
+            color: #374151;
+        }
+        .park-card-info .info-item strong {
+            color: #1f2937;
+        }
+        .directions-btn {
+            background: #0369a1;
+            color: white;
+            padding: 10px 18px;
+            border-radius: 6px;
+            font-size: 14px;
+            font-weight: 500;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            margin-left: auto;
+            transition: background 0.2s;
+        }
+        .directions-btn:hover {
+            background: #0284c7;
+            color: white;
+        }
+        .park-card-body {
+            padding: 24px;
+        }
+        .park-card-body p {
+            color: #374151;
+            line-height: 1.7;
+            margin: 0 0 20px;
+        }
+        .park-card-body .instagram-embed-container {
+            margin: 20px 0;
+        }
+        .amenities {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 20px;
+        }
+        .amenity {
+            padding: 8px 14px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 500;
+        }
+        .amenity-good {
+            background: #dcfce7;
+            color: #166534;
+            border: 1px solid #bbf7d0;
+        }
+        .amenity-bad {
+            background: #fee2e2;
+            color: #991b1b;
+            border: 1px solid #fecaca;
+        }
+
+        .tips-section {
+            background: #fffbeb;
+            border: 1px solid #fcd34d;
+            border-radius: 12px;
+            padding: 25px;
+            margin: 40px 0;
+        }
+        .tips-section h2 {
+            color: #92400e;
+            margin: 0 0 15px;
+            font-size: 1.3rem;
+        }
+        .tips-list {
+            margin: 0;
+            padding-left: 20px;
+        }
+        .tips-list li {
+            color: #78350f;
+            margin-bottom: 10px;
+            line-height: 1.6;
+        }
+
+        .faq-section {
+            background: #f8fafc;
+            border-radius: 12px;
+            padding: 30px;
+            margin: 40px 0;
+        }
+        .faq-section h2 {
+            margin: 0 0 25px;
+            color: #1e3a5f;
+            font-size: 1.4rem;
+        }
+        .faq-item {
+            margin-bottom: 20px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #e5e7eb;
+        }
+        .faq-item:last-child {
+            margin-bottom: 0;
+            padding-bottom: 0;
+            border-bottom: none;
+        }
+        .faq-item h3 {
+            margin: 0 0 10px;
+            color: #1f2937;
+            font-size: 1.05rem;
+        }
+        .faq-item p {
+            margin: 0;
+            color: #4b5563;
+            line-height: 1.6;
+        }
+
+        @media (max-width: 768px) {
+            .park-hero { height: 300px; }
+            .park-hero h1 { font-size: 2rem; }
+            .park-card-info { flex-direction: column; align-items: flex-start; }
+            .directions-btn { margin-left: 0; margin-top: 10px; }
+        }
+    </style>
 </head>
 <body>
     <a class="skip-link visually-hidden" href="#main-content">Skip to main content</a>
 
     <header class="site-header" role="banner">
         <div class="header-container">
-            <a href="/" class="site-logo" aria-label="Denver Sam - Home">
-                DENVER SAM
-            </a>
-            <nav class="main-nav" aria-label="Main navigation">
+            <a href="/" class="site-logo">DENVER SAM</a>
+            <nav class="main-nav">
                 <ul>
                     <li><a href="/denver">Denver</a></li>
-                    <li><a href="/estes-park">Estes Park</a></li>
-                    <li><a href="/boulder">Boulder</a></li>
-                    <li><a href="/cities">All Cities</a></li>
+                    <li><a href="/colorado">Colorado</a></li>
                 </ul>
             </nav>
-            <button class="mobile-menu-toggle" aria-label="Open mobile menu" aria-expanded="false" aria-controls="mobile-menu">
-                <span aria-hidden="true">☰</span>
-            </button>
+            <button class="mobile-menu-toggle" aria-label="Open mobile menu"><span>☰</span></button>
         </div>
-
-        <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation" aria-hidden="true">
-            <button class="mobile-menu-close" aria-label="Close mobile menu">
-                <span aria-hidden="true">×</span>
-            </button>
-            <div class="mobile-menu-content">
-                <nav>
-                    <ul role="list">
-                        <li><a href="/">Home</a></li>
-                        <li><a href="/denver">Denver</a></li>
-                        <li><a href="/estes-park">Estes Park</a></li>
-                        <li><a href="/boulder">Boulder</a></li>
-                        <li><a href="/colorado-springs">Colorado Springs</a></li>
-                        <li><a href="/vail">Vail</a></li>
-                    </ul>
-                </nav>
-            </div>
-        </nav>
     </header>
 
     <main class="site-main" id="main-content" role="main">
-        <!-- Hero Section -->
-        <section class="hero-section" style="padding: 60px 20px;">
-            <div class="hero-container">
-                <h1 class="hero-title">Top Best Dog Parks Around Denver, Colorado</h1>
+        <div class="park-hero">
+            <div>
+                <h1>Best Dog Parks in Denver</h1>
+                <p>11 off-leash areas where your pup can run, play, and make friends</p>
             </div>
-        </section>
+        </div>
 
-        <!-- Content Section -->
         <section class="content-section">
             <div class="article-content">
                 <div class="article-text">
-                    <div class="quick-answer">
-<p><strong>What are the best dog parks in Denver?</strong> Top picks: Greenway Off Leash (large sand field, 24hrs), Lowry Dog Park (agility course, separate energy areas), Fuller Dog Park (shaded benches, sandy surface), and Berkeley Dog Park (gravel surface, separate areas).</p>
-</div>
-
-<p>Denver's vast outdoor spaces offer plenty of options for your four-legged friends to run, socialize, and play. Whether you're looking for a sandy terrain, agility courses, or separate areas for different energy levels, the Mile High City has something for every pup.</p>
-
-<h2 ><strong><em>Greenway Off Leash Dog Park</em></strong></h2>
-
-<div style="margin-bottom: 20px;">
-<strong>2002 Spruce St, Denver, CO 80238</strong> 
-<span style="color: #3366ff; cursor: pointer; text-decoration: underline;" onclick="toggleInfo1()">Show more</span>
-<div id="moreInfo1" style="display: none; background-color: #e6f4ff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); margin-top: 15px;">
-<strong>Hours:</strong> Open 24 hours<br><br>
-<strong>Location:</strong> 2002 Spruce St, Denver, CO 80238<br><br>
-<a href="https://maps.google.com/?q=Greenway+Off+Leash+Dog+Park+Denver" style="display: inline-block; background-color: #3366ff; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; margin-top: 10px;">Get Directions</a>
-</div>
-</div>
-<script>
-function toggleInfo1() {
-    var info = document.getElementById("moreInfo1");
-    var trigger = event.target;
-    if (info.style.display === "none") {
-        info.style.display = "block";
-        trigger.textContent = "Show less";
-    } else {
-        info.style.display = "none";
-        trigger.textContent = "Show more";
-    }
-}
-</script>
-
-<p>Greenway Off Leash Dog Park is a massive, open sand field that gives dogs plenty of space to run, play, and socialize. Despite being about 20 minutes away for some visitors, regulars insist it's completely worth the drive. The park is immaculately maintained with clean grounds and always has a good number of friendly dogs to interact with.</p>
-
-<p>There are water fountains for both humans and dogs, though they aren't always operational year-round. The park features several benches scattered throughout, and there are plenty of tennis balls and toys lying around for communal use. Regular visitors appreciate the well-behaved dogs and attentive owners.</p>
-
-<div style="display: flex; flex-wrap: wrap; margin: 30px 0; justify-content: center;">
-<span style="background-color: #e6f7e6; border: 1px solid #b8e0b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🌊 Water Fountains</span>
-<span style="background-color: #e6f7e6; border: 1px solid #b8e0b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🪑 Benches</span>
-<span style="background-color: #e6f7e6; border: 1px solid #b8e0b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🔒 Has Fences</span>
-<span style="background-color: #e6f7e6; border: 1px solid #b8e0b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🏃 Large Space To Run</span>
-<span style="background-color: #e6f7e6; border: 1px solid #b8e0b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">☀️ Outdoor Park</span>
-<span style="background-color: #ffecec; border: 1px solid #ffb8b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🌿 No Grass</span>
-<span style="background-color: #ffecec; border: 1px solid #ffb8b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🚽 No Restrooms</span>
-<span style="background-color: #ffecec; border: 1px solid #ffb8b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🅿️ Street Parking Only</span>
-</div>
-
-<h2 ><strong><em>Lowry Dog Park</em></strong></h2>
-
-<div style="margin-bottom: 20px;">
-<strong>Yosemite Way & E 4th Pl, Denver, CO 80230</strong> 
-<span style="color: #3366ff; cursor: pointer; text-decoration: underline;" onclick="toggleInfo2()">Show more</span>
-<div id="moreInfo2" style="display: none; background-color: #e6f4ff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); margin-top: 15px;">
-<strong>Hours:</strong> Mon-Sun: 6AM-10PM<br><br>
-<strong>Location:</strong> Yosemite Way & E 4th Pl, Denver, CO 80230<br><br>
-<a href="https://maps.google.com/?q=Lowry+Dog+Park+Denver" style="display: inline-block; background-color: #3366ff; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; margin-top: 10px;">Get Directions</a>
-</div>
-</div>
-<script>
-function toggleInfo2() {
-    var info = document.getElementById("moreInfo2");
-    var trigger = event.target;
-    if (info.style.display === "none") {
-        info.style.display = "block";
-        trigger.textContent = "Show less";
-    } else {
-        info.style.display = "none";
-        trigger.textContent = "Show more";
-    }
-}
-</script>
-
-<p>Lowry Dog Park stands out for its thoughtful layout with separate areas based on dog energy levels rather than just size. There's a high-energy section for active dogs, a low-energy area for calmer pups, and an agility course where dogs can test their skills on various obstacles.</p>
-
-<div class="instagram-embed-container">
-    <blockquote class="instagram-media" style="width:100%; max-width:100%;" data-instgrm-permalink="https://www.instagram.com/p/BsVrKgDBeyj/" data-instgrm-version="14"></blockquote>
-</div>
-
-<p>The park offers beautiful views of the mountains and has trails outside the off-leash area for walking. Water bowls are provided throughout the park, though you'll need to bring your own water as fountains aren't always available. The park tends to get busy during peak hours.</p>
-
-<div style="display: flex; flex-wrap: wrap; margin: 30px 0; justify-content: center;">
-<span style="background-color: #e6f7e6; border: 1px solid #b8e0b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🏃 Large Space To Run</span>
-<span style="background-color: #e6f7e6; border: 1px solid #b8e0b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🔒 Has Fences</span>
-<span style="background-color: #e6f7e6; border: 1px solid #b8e0b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🐕 Separate Energy Areas</span>
-<span style="background-color: #e6f7e6; border: 1px solid #b8e0b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🏋️ Agility Course</span>
-<span style="background-color: #e6f7e6; border: 1px solid #b8e0b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🥾 Hiking Trails Nearby</span>
-<span style="background-color: #ffecec; border: 1px solid #ffb8b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🌳 Limited Shade</span>
-<span style="background-color: #ffecec; border: 1px solid #ffb8b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🚿 No Water Fountains</span>
-<span style="background-color: #ffecec; border: 1px solid #ffb8b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🧻 No Restrooms</span>
-</div>
-
-<h2 ><strong><em>Fuller Dog Park</em></strong></h2>
-
-<div style="margin-bottom: 20px;">
-<strong>E 29th Ave & Franklin St, Denver, CO</strong> 
-<span style="color: #3366ff; cursor: pointer; text-decoration: underline;" onclick="toggleInfo3()">Show more</span>
-<div id="moreInfo3" style="display: none; background-color: #e6f4ff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); margin-top: 15px;">
-<strong>Hours:</strong> Mon-Sun: 5AM-10PM<br><br>
-<strong>Location:</strong> E 29th Ave & Franklin St, Denver, CO<br><br>
-<a href="https://maps.google.com/?q=Fuller+Dog+Park+Denver" style="display: inline-block; background-color: #3366ff; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; margin-top: 10px;">Get Directions</a>
-</div>
-</div>
-<script>
-function toggleInfo3() {
-    var info = document.getElementById("moreInfo3");
-    var trigger = event.target;
-    if (info.style.display === "none") {
-        info.style.display = "block";
-        trigger.textContent = "Show less";
-    } else {
-        info.style.display = "none";
-        trigger.textContent = "Show more";
-    }
-}
-</script>
-
-<p>Fuller Dog Park features a smart design with separate areas for high-energy and low-energy dogs, rather than dividing by size alone. The sandy surface keeps things cleaner than mud or dirt parks, and there are plenty of tennis balls scattered throughout for communal play.</p>
-
-<div class="instagram-embed-container">
-    <blockquote class="instagram-media" style="width:100%; max-width:100%;" data-instgrm-permalink="https://www.instagram.com/p/DHdw5kaMtTd/" data-instgrm-version="14"></blockquote>
-</div>
-
-<p>Regular visitors appreciate the benches and shade structures that provide comfortable seating for humans while their furry friends play. There's a friendly community of dog owners who are attentive to their pets, creating a pleasant social atmosphere for both humans and dogs.</p>
-
-<div style="display: flex; flex-wrap: wrap; margin: 30px 0; justify-content: center;">
-<span style="background-color: #e6f7e6; border: 1px solid #b8e0b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🪑 Benches</span>
-<span style="background-color: #e6f7e6; border: 1px solid #b8e0b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🌳 Some Shade</span>
-<span style="background-color: #e6f7e6; border: 1px solid #b8e0b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🔒 Has Fences</span>
-<span style="background-color: #e6f7e6; border: 1px solid #b8e0b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🐕 Separate Energy Areas</span>
-<span style="background-color: #e6f7e6; border: 1px solid #b8e0b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🧹 Cleanup Supplies</span>
-<span style="background-color: #e6f7e6; border: 1px solid #b8e0b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🅿️ Street Parking</span>
-<span style="background-color: #ffecec; border: 1px solid #ffb8b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🌿 No Grass (Dirt/Gravel)</span>
-<span style="background-color: #ffecec; border: 1px solid #ffb8b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🚿 Water Bowls But No Fountains</span>
-</div>
-
-<h2 ><strong><em>Willow Bark Park - Dog Park</em></strong></h2>
-
-<div style="margin-bottom: 20px;">
-<strong>54th Pl, Denver, CO 80238</strong> 
-<span style="color: #3366ff; cursor: pointer; text-decoration: underline;" onclick="toggleInfo4()">Show more</span>
-<div id="moreInfo4" style="display: none; background-color: #e6f4ff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); margin-top: 15px;">
-<strong>Hours:</strong><br>
-Monday: 6AM-10PM<br>
-Tuesday: 6AM-10PM<br>
-Wednesday: 6AM-10PM<br>
-Thursday: 6AM-10PM<br>
-Friday: 6AM-10PM<br>
-Saturday: 6AM-10PM<br>
-Sunday: 6AM-10PM<br><br>
-<strong>Location:</strong> 54th Pl, Denver, CO 80238<br><br>
-<a href="https://maps.google.com/?q=Willow+Bark+Park+Dog+Park+Denver" style="display: inline-block; background-color: #3366ff; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; margin-top: 10px;">Get Directions</a>
-</div>
-</div>
-<script>
-function toggleInfo4() {
-    var info = document.getElementById("moreInfo4");
-    var trigger = event.target;
-    if (info.style.display === "none") {
-        info.style.display = "block";
-        trigger.textContent = "Show less";
-    } else {
-        info.style.display = "none";
-        trigger.textContent = "Show more";
-    }
-}
-</script>
-
-<p>Willow Bark Park in Denver features separate areas for high and low energy dogs, making it versatile for different temperaments. The sandy terrain can get muddy in winter months, but generally provides good footing for running pups. The park offers decent space for dogs to exercise and play.</p>
-
-<div class="instagram-embed-container">
-    <blockquote class="instagram-media" style="width:100%; max-width:100%;" data-instgrm-permalink="https://www.instagram.com/p/CSqPrHeMDHy/" data-instgrm-version="14"></blockquote>
-</div>
-
-<p>Regular visitors appreciate the friendly community atmosphere, where both dogs and owners tend to be sociable and welcoming. Amenities like waste bags and water fountains are available but can be inconsistently maintained, so it's wise to bring your own supplies.</p>
-
-<div style="display: flex; flex-wrap: wrap; margin: 30px 0; justify-content: center;">
-<span style="background-color: #e6f7e6; border: 1px solid #b8e0b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🪑 Benches</span>
-<span style="background-color: #e6f7e6; border: 1px solid #b8e0b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">☀️ Outdoor Park</span>
-<span style="background-color: #e6f7e6; border: 1px solid #b8e0b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🔒 Has Fences</span>
-<span style="background-color: #e6f7e6; border: 1px solid #b8e0b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🏃 Large Space To Run</span>
-<span style="background-color: #e6f7e6; border: 1px solid #b8e0b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🐕 Separate Small & Large Dog Area</span>
-<span style="background-color: #e6f7e6; border: 1px solid #b8e0b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🐶 Puppy-Friendly</span>
-<span style="background-color: #ffecec; border: 1px solid #ffb8b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🌳 No Shade</span>
-<span style="background-color: #ffecec; border: 1px solid #ffb8b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">💼 No Bags</span>
-<span style="background-color: #ffecec; border: 1px solid #ffb8b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🚿 No Water Fountains</span>
-<span style="background-color: #ffecec; border: 1px solid #ffb8b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🚽 No Restrooms</span>
-<span style="background-color: #ffecec; border: 1px solid #ffb8b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🗑️ No Trash Cans</span>
-<span style="background-color: #ffecec; border: 1px solid #ffb8b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🅿️ No Parking Lot</span>
-<span style="background-color: #ffecec; border: 1px solid #ffb8b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🌿 No Grass</span>
-</div>
-
-<h2 ><strong><em>Carla Madison Dog Park</em></strong></h2>
-
-<div style="margin-bottom: 20px;">
-<strong>2405 E Colfax Ave, Denver, CO 80206</strong> 
-<span style="color: #3366ff; cursor: pointer; text-decoration: underline;" onclick="toggleInfo5()">Show more</span>
-<div id="moreInfo5" style="display: none; background-color: #e6f4ff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); margin-top: 15px;">
-<strong>Hours:</strong> Mon-Sun: 5AM-11PM<br><br>
-<strong>Location:</strong> 2405 E Colfax Ave, Denver, CO 80206<br><br>
-<a href="https://maps.google.com/?q=Carla+Madison+Dog+Park+Denver" style="display: inline-block; background-color: #3366ff; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; margin-top: 10px;">Get Directions</a>
-</div>
-</div>
-<script>
-function toggleInfo5() {
-    var info = document.getElementById("moreInfo5");
-    var trigger = event.target;
-    if (info.style.display === "none") {
-        info.style.display = "block";
-        trigger.textContent = "Show less";
-    } else {
-        info.style.display = "none";
-        trigger.textContent = "Show more";
-    }
-}
-</script>
-
-<p>Carla Madison Dog Park is a compact but functional space in the heart of the city, featuring a sand-pebble base that helps keep the area from becoming muddy. This neighborhood favorite is convenient for quick visits and offers a fenced enclosure where dogs can socialize safely.</p>
-
-<div class="instagram-embed-container">
-    <blockquote class="instagram-media" style="width:100%; max-width:100%;" data-instgrm-permalink="https://www.instagram.com/p/BvX3pKCFbzk/" data-instgrm-version="14"></blockquote>
-</div>
-
-<p>While relatively small compared to other Denver dog parks, it's perfectly sized for urban dogs to get some exercise and play. Some visitors note that the pebble surface can be hard on sensitive paws, and there's limited shade available during hot summer days.</p>
-
-<div style="display: flex; flex-wrap: wrap; margin: 30px 0; justify-content: center;">
-<span style="background-color: #e6f7e6; border: 1px solid #b8e0b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🔒 Has Fences</span>
-<span style="background-color: #e6f7e6; border: 1px solid #b8e0b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">☀️ Outdoor Park</span>
-<span style="background-color: #e6f7e6; border: 1px solid #b8e0b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🏙️ Central Location</span>
-<span style="background-color: #e6f7e6; border: 1px solid #b8e0b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🅿️ Street Parking</span>
-<span style="background-color: #ffecec; border: 1px solid #ffb8b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🌳 Limited Shade</span>
-<span style="background-color: #ffecec; border: 1px solid #ffb8b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🌿 No Grass (Pebbles)</span>
-<span style="background-color: #ffecec; border: 1px solid #ffb8b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🚿 No Water Fountains</span>
-<span style="background-color: #ffecec; border: 1px solid #ffb8b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🪑 Few Benches</span>
-</div>
-
-<h2 ><strong><em>Rail Yard Dog Park</em></strong></h2>
-
-<div style="margin-bottom: 20px;">
-<strong>2005 19th St, Denver, CO 80202</strong> 
-<span style="color: #3366ff; cursor: pointer; text-decoration: underline;" onclick="toggleInfo6()">Show more</span>
-<div id="moreInfo6" style="display: none; background-color: #e6f4ff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); margin-top: 15px;">
-<strong>Hours:</strong> Mon-Sun: 5AM-11PM<br><br>
-<strong>Location:</strong> 2005 19th St, Denver, CO 80202<br><br>
-<a href="https://maps.google.com/?q=Rail+Yard+Dog+Park+Denver" style="display: inline-block; background-color: #3366ff; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; margin-top: 10px;">Get Directions</a>
-</div>
-</div>
-<script>
-function toggleInfo6() {
-    var info = document.getElementById("moreInfo6");
-    var trigger = event.target;
-    if (info.style.display === "none") {
-        info.style.display = "block";
-        trigger.textContent = "Show less";
-    } else {
-        info.style.display = "none";
-        trigger.textContent = "Show more";
-    }
-}
-</script>
-
-<p>Rail Yard Dog Park offers a gravel-based surface that works well in all seasons, preventing mud while giving dogs plenty of room to play. The park features separate areas for high and low energy dogs, making it suitable for pups of different temperaments and sizes.</p>
-
-<div class="instagram-embed-container">
-    <blockquote class="instagram-media" style="width:100%; max-width:100%;" data-instgrm-permalink="https://www.instagram.com/p/BDUt_hojeuy/" data-instgrm-version="14"></blockquote>
-</div>
-
-<p>The park is regularly frequented by respectful owners who supervise their pets and maintain a clean environment. Some dogs may find the pebble surface uncomfortable on their paws, particularly when it gets hot in direct sunlight.</p>
-
-<div style="display: flex; flex-wrap: wrap; margin: 30px 0; justify-content: center;">
-<span style="background-color: #e6f7e6; border: 1px solid #b8e0b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🔒 Has Fences</span>
-<span style="background-color: #e6f7e6; border: 1px solid #b8e0b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🏃 Good Running Space</span>
-<span style="background-color: #e6f7e6; border: 1px solid #b8e0b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🐕 Separate Energy Areas</span>
-<span style="background-color: #e6f7e6; border: 1px solid #b8e0b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🏙️ Downtown Location</span>
-<span style="background-color: #ffecec; border: 1px solid #ffb8b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🌳 No Shade</span>
-<span style="background-color: #ffecec; border: 1px solid #ffb8b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🌿 No Grass (Gravel)</span>
-<span style="background-color: #ffecec; border: 1px solid #ffb8b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🚿 No Water Fountains</span>
-<span style="background-color: #ffecec; border: 1px solid #ffb8b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🪑 Limited Seating</span>
-</div>
-
-<h2 ><strong><em>Barnum Dog Park</em></strong></h2>
-
-<div style="margin-bottom: 20px;">
-<strong>360 Hooker St, Denver, CO 80204</strong> 
-<span style="color: #3366ff; cursor: pointer; text-decoration: underline;" onclick="toggleInfo7()">Show more</span>
-<div id="moreInfo7" style="display: none; background-color: #e6f4ff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); margin-top: 15px;">
-<strong>Hours:</strong> Mon-Sun: 5AM-11PM<br><br>
-<strong>Location:</strong> 360 Hooker St, Denver, CO 80204<br><br>
-<a href="https://maps.google.com/?q=Barnum+Dog+Park+Denver" style="display: inline-block; background-color: #3366ff; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; margin-top: 10px;">Get Directions</a>
-</div>
-</div>
-<script>
-function toggleInfo7() {
-    var info = document.getElementById("moreInfo7");
-    var trigger = event.target;
-    if (info.style.display === "none") {
-        info.style.display = "block";
-        trigger.textContent = "Show less";
-    } else {
-        info.style.display = "none";
-        trigger.textContent = "Show more";
-    }
-}
-</script>
-
-<p>Barnum Dog Park features a spacious gravel area that gives dogs plenty of room to run and play. Many visitors appreciate that the park has two separate sections for different energy levels, making it versatile for all types of dogs.</p>
-
-<div class="instagram-embed-container">
-    <blockquote class="instagram-media" style="width:100%; max-width:100%;" data-instgrm-permalink="https://www.instagram.com/p/BB8nhLoGjUn/" data-instgrm-version="14"></blockquote>
-</div>
-
-<p>The park offers beautiful views of the city and is situated within the larger Barnum Recreation Center, providing additional amenities nearby. Regular visitors note the park tends to be well-maintained and clean, with a friendly community of dog owners.</p>
-
-<div style="display: flex; flex-wrap: wrap; margin: 30px 0; justify-content: center;">
-<span style="background-color: #e6f7e6; border: 1px solid #b8e0b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🔒 Has Fences</span>
-<span style="background-color: #e6f7e6; border: 1px solid #b8e0b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🏃 Large Space To Run</span>
-<span style="background-color: #e6f7e6; border: 1px solid #b8e0b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🐕 Separate Energy Areas</span>
-<span style="background-color: #e6f7e6; border: 1px solid #b8e0b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🏞️ City Views</span>
-<span style="background-color: #e6f7e6; border: 1px solid #b8e0b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🅿️ Parking Available</span>
-<span style="background-color: #ffecec; border: 1px solid #ffb8b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🌳 No Shade</span>
-<span style="background-color: #ffecec; border: 1px solid #ffb8b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🌿 No Grass (Gravel)</span>
-<span style="background-color: #ffecec; border: 1px solid #ffb8b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🚿 No Water Fountains</span>
-</div>
-
-<h2 ><strong><em>Cheesman Park</em></strong></h2>
-
-<div style="margin-bottom: 20px;">
-<strong>Denver, CO 80218</strong> 
-<span style="color: #3366ff; cursor: pointer; text-decoration: underline;" onclick="toggleInfo8()">Show more</span>
-<div id="moreInfo8" style="display: none; background-color: #e6f4ff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); margin-top: 15px;">
-<strong>Hours:</strong> Mon-Sun: 5AM-11PM<br><br>
-<strong>Location:</strong> Denver, CO 80218<br><br>
-<a href="https://maps.google.com/?q=Cheesman+Park+Denver" style="display: inline-block; background-color: #3366ff; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; margin-top: 10px;">Get Directions</a>
-</div>
-</div>
-<script>
-function toggleInfo8() {
-    var info = document.getElementById("moreInfo8");
-    var trigger = event.target;
-    if (info.style.display === "none") {
-        info.style.display = "block";
-        trigger.textContent = "Show less";
-    } else {
-        info.style.display = "none";
-        trigger.textContent = "Show more";
-    }
-}
-</script>
-
-<p>While not strictly a dog park, Cheesman Park is a beloved Denver green space where leashed dogs are welcome to enjoy the expansive grounds. The park offers beautiful walking paths under mature trees, providing ample shade on hot days.</p>
-
-<div class="instagram-embed-container">
-    <blockquote class="instagram-media" style="width:100%; max-width:100%;" data-instgrm-permalink="https://www.instagram.com/p/DBzZjUIR8rO/" data-instgrm-version="14"></blockquote>
-</div>
-
-<p>Dog owners appreciate the well-maintained grounds, picturesque pavilion, and stunning mountain views that make walks here especially pleasant. The park attracts a friendly community of regular visitors and their pets, creating opportunities for socialization.</p>
-
-<div style="display: flex; flex-wrap: wrap; margin: 30px 0; justify-content: center;">
-<span style="background-color: #e6f7e6; border: 1px solid #b8e0b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🌳 Plenty of Shade</span>
-<span style="background-color: #e6f7e6; border: 1px solid #b8e0b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🌿 Beautiful Grass Areas</span>
-<span style="background-color: #e6f7e6; border: 1px solid #b8e0b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🏞️ Mountain Views</span>
-<span style="background-color: #e6f7e6; border: 1px solid #b8e0b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🚶 Walking Paths</span>
-<span style="background-color: #e6f7e6; border: 1px solid #b8e0b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">⛲ Pavilion & Fountain</span>
-<span style="background-color: #e6f7e6; border: 1px solid #b8e0b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🅿️ Street Parking</span>
-<span style="background-color: #ffecec; border: 1px solid #ffb8b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🔓 No Off-Leash Area</span>
-<span style="background-color: #ffecec; border: 1px solid #ffb8b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🚿 Limited Water Access</span>
-</div>
-
-<h2 ><strong><em>Berkeley Dog Park</em></strong></h2>
-
-<div style="margin-bottom: 20px;">
-<strong>1700 Tennyson St, Denver, CO 80212</strong> 
-<span style="color: #3366ff; cursor: pointer; text-decoration: underline;" onclick="toggleInfo9()">Show more</span>
-<div id="moreInfo9" style="display: none; background-color: #e6f4ff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); margin-top: 15px;">
-<strong>Hours:</strong> Mon-Sun: 5AM-11PM<br><br>
-<strong>Location:</strong> 1700 Tennyson St, Denver, CO 80212<br><br>
-<a href="https://maps.google.com/?q=Berkeley+Dog+Park+Denver" style="display: inline-block; background-color: #3366ff; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; margin-top: 10px;">Get Directions</a>
-</div>
-</div>
-<script>
-function toggleInfo9() {
-    var info = document.getElementById("moreInfo9");
-    var trigger = event.target;
-    if (info.style.display === "none") {
-        info.style.display = "block";
-        trigger.textContent = "Show less";
-    } else {
-        info.style.display = "none";
-        trigger.textContent = "Show more";
-    }
-}
-</script>
-
-<p>Berkeley Dog Park features a gravel surface that's practical in all seasons, preventing muddy conditions while giving dogs plenty of room to play. The park is divided into two distinct areas - a larger space for active dogs and a smaller section for those with lower energy levels.</p>
-
-<div class="instagram-embed-container">
-    <blockquote class="instagram-media" style="width:100%; max-width:100%;" data-instgrm-permalink="https://www.instagram.com/p/CwwIq2aNZlp/" data-instgrm-version="14"></blockquote>
-</div>
-
-<p>While the park has ample space, some dog owners note that the pebble surface can be uncomfortable for certain dogs, especially in hot weather when the rocks heat up. The limited shade is also a consideration during summer months.</p>
-
-<div style="display: flex; flex-wrap: wrap; margin: 30px 0; justify-content: center;">
-<span style="background-color: #e6f7e6; border: 1px solid #b8e0b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🔒 Has Fences</span>
-<span style="background-color: #e6f7e6; border: 1px solid #b8e0b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🏃 Good Running Space</span>
-<span style="background-color: #e6f7e6; border: 1px solid #b8e0b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🐕 Separate Energy Areas</span>
-<span style="background-color: #e6f7e6; border: 1px solid #b8e0b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🅿️ Street Parking</span>
-<span style="background-color: #ffecec; border: 1px solid #ffb8b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🌳 Limited Shade</span>
-<span style="background-color: #ffecec; border: 1px solid #ffb8b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🌿 No Grass (Gravel)</span>
-<span style="background-color: #ffecec; border: 1px solid #ffb8b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🚿 Seasonal Water Access</span>
-<span style="background-color: #ffecec; border: 1px solid #ffb8b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🐾 Rough on Paws</span>
-</div>
-
-<h2 ><strong><em>City Park Dog Park</em></strong></h2>
-
-<div style="margin-bottom: 20px;">
-<strong>2101 E 23rd Ave, Denver, CO 80205</strong> 
-<span style="color: #3366ff; cursor: pointer; text-decoration: underline;" onclick="toggleInfo10()">Show more</span>
-<div id="moreInfo10" style="display: none; background-color: #e6f4ff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); margin-top: 15px;">
-<strong>Hours:</strong> Mon-Sun: 5AM-11PM<br><br>
-<strong>Location:</strong> 2101 E 23rd Ave, Denver, CO 80205<br><br>
-<a href="https://maps.google.com/?q=City+Park+Dog+Park+Denver" style="display: inline-block; background-color: #3366ff; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; margin-top: 10px;">Get Directions</a>
-</div>
-</div>
-<script>
-function toggleInfo10() {
-    var info = document.getElementById("moreInfo10");
-    var trigger = event.target;
-    if (info.style.display === "none") {
-        info.style.display = "block";
-        trigger.textContent = "Show less";
-    } else {
-        info.style.display = "none";
-        trigger.textContent = "Show more";
-    }
-}
-</script>
-
-<p>City Park Dog Park offers a triangular fenced area where dogs can socialize off-leash in one of Denver's most iconic parks. The space features a mix of pebble and sand surfaces that help keep the area clean and prevent muddy conditions even after rain.</p>
-
-<div class="instagram-embed-container">
-    <blockquote class="instagram-media" style="width:100%; max-width:100%;" data-instgrm-permalink="https://www.instagram.com/p/DP_fz9tjtTm/" data-instgrm-version="14"></blockquote>
-</div>
-
-<p>While the dedicated off-leash area is relatively small, the surrounding City Park provides beautiful walking paths for leashed dogs and their owners. The dog park itself has limited shade, so visits during hot summer days can be challenging.</p>
-
-<div style="display: flex; flex-wrap: wrap; margin: 30px 0; justify-content: center;">
-<span style="background-color: #e6f7e6; border: 1px solid #b8e0b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🔒 Has Fences</span>
-<span style="background-color: #e6f7e6; border: 1px solid #b8e0b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🏙️ Central Location</span>
-<span style="background-color: #e6f7e6; border: 1px solid #b8e0b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🧹 Well-Maintained</span>
-<span style="background-color: #e6f7e6; border: 1px solid #b8e0b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🚶 Walking Paths Nearby</span>
-<span style="background-color: #e6f7e6; border: 1px solid #b8e0b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🅿️ Parking Available</span>
-<span style="background-color: #ffecec; border: 1px solid #ffb8b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🌳 Limited Shade</span>
-<span style="background-color: #ffecec; border: 1px solid #ffb8b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🌿 No Grass (Pebbles)</span>
-<span style="background-color: #ffecec; border: 1px solid #ffb8b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🚿 Seasonal Water</span>
-</div>
-
-<h2 ><strong><em>Kennedy Dog Park</em></strong></h2>
-
-<div style="margin-bottom: 20px;">
-<strong>9700 E Hampden Ave, Denver, CO 80231</strong> 
-<span style="color: #3366ff; cursor: pointer; text-decoration: underline;" onclick="toggleInfo11()">Show more</span>
-<div id="moreInfo11" style="display: none; background-color: #e6f4ff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); margin-top: 15px;">
-<strong>Hours:</strong> Mon-Sun: 5AM-11PM<br><br>
-<strong>Location:</strong> 9700 E Hampden Ave, Denver, CO 80231<br><br>
-<a href="https://maps.google.com/?q=Kennedy+Dog+Park+Denver" style="display: inline-block; background-color: #3366ff; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; margin-top: 10px;">Get Directions</a>
-</div>
-</div>
-<script>
-function toggleInfo11() {
-    var info = document.getElementById("moreInfo11");
-    var trigger = event.target;
-    if (info.style.display === "none") {
-        info.style.display = "block";
-        trigger.textContent = "Show less";
-    } else {
-        info.style.display = "none";
-        trigger.textContent = "Show more";
-    }
-}
-</script>
-
-<p>Kennedy Dog Park stands out for its generous size and thoughtful layout that includes separate areas for high-energy and low-energy dogs. The gravel surface prevents muddy conditions in wet weather, though some visitors note it can be tough on certain dogs' paws.</p>
-
-<div class="instagram-embed-container">
-    <blockquote class="instagram-media" style="width:100%; max-width:100%;" data-instgrm-permalink="https://www.instagram.com/p/CqlTFLUr5yp/" data-instgrm-version="14"></blockquote>
-</div>
-
-<p>The park's spaciousness makes it ideal for active dogs who need room to run and play. Regular visitors appreciate the friendly community atmosphere where owners tend to be attentive and responsible. While the park offers some seating options, shade is limited.</p>
-
-<div style="display: flex; flex-wrap: wrap; margin: 30px 0; justify-content: center;">
-<span style="background-color: #e6f7e6; border: 1px solid #b8e0b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🔒 Has Fences</span>
-<span style="background-color: #e6f7e6; border: 1px solid #b8e0b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🏃 Large Space To Run</span>
-<span style="background-color: #e6f7e6; border: 1px solid #b8e0b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🐕 Separate Energy Areas</span>
-<span style="background-color: #e6f7e6; border: 1px solid #b8e0b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🚪 Multiple Entrances</span>
-<span style="background-color: #e6f7e6; border: 1px solid #b8e0b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🅿️ Parking Available</span>
-<span style="background-color: #e6f7e6; border: 1px solid #b8e0b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🪑 Some Seating</span>
-<span style="background-color: #ffecec; border: 1px solid #ffb8b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🌳 Limited Shade</span>
-<span style="background-color: #ffecec; border: 1px solid #ffb8b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🌿 No Grass (Gravel)</span>
-<span style="background-color: #ffecec; border: 1px solid #ffb8b8; padding: 10px 18px; margin: 5px; border-radius: 50px; display: inline-block;">🚿 Bring Your Water</span>
-</div>
-
-<div class="faq-section">
-<h3>Frequently Asked Questions</h3>
-<div class="faq-item">
-<h4>What are the best dog parks in Denver?</h4>
-<p>Top picks include Greenway Off Leash Dog Park (large sand field, open 24 hours), Lowry Dog Park (agility course, separate energy areas), Fuller Dog Park (sandy surface with shade), and Kennedy Dog Park (spacious with multiple entrances).</p>
-</div>
-<div class="faq-item">
-<h4>Are Denver dog parks fenced?</h4>
-<p>Most Denver dog parks are fully fenced including Greenway, Lowry, Fuller, Berkeley, Kennedy, and Rail Yard. Cheesman Park welcomes leashed dogs but has no off-leash area.</p>
-</div>
-<div class="faq-item">
-<h4>Do Denver dog parks have separate areas for small dogs?</h4>
-<p>Many parks divide by energy level rather than size. Lowry, Fuller, Barnum, Berkeley, and Kennedy all have separate areas for high-energy and low-energy dogs, which works better for different temperaments.</p>
-</div>
-<div class="faq-item">
-<h4>What are the hours for Denver dog parks?</h4>
-<p>Most Denver dog parks are open 5AM-11PM daily. Greenway Off Leash Dog Park is unique in being open 24 hours. Lowry Dog Park hours are 6AM-10PM.</p>
-</div>
-<div class="faq-item">
-<h4>Do Denver dog parks have water fountains?</h4>
-<p>Water access varies and is often seasonal or unreliable. Greenway has fountains but they're not always working. It's best to bring your own water and portable bowl to any dog park.</p>
-</div>
-<div class="faq-item">
-<h4>Which Denver dog park has grass?</h4>
-<p>Most Denver dog parks use sand, gravel, or pebble surfaces to prevent mud. Cheesman Park has grass but requires leashes. For grassy off-leash areas, consider parks outside Denver city limits.</p>
-</div>
-</div>
-
-<div class="related-articles">
-<h3>Related Articles</h3>
-<ul>
-<li><a href="/boulder/dog-parks/">Dog Parks in Boulder</a></li>
-<li><a href="/denver/outdoor-activities/">Denver Outdoor Activities</a></li>
-<li><a href="/denver/free-outdoor-activities/">Free Outdoor Activities in Denver</a></li>
-<li><a href="/denver/cherry-creek-trail-guide/">Cherry Creek Trail Guide</a></li>
-<li><a href="/denver/with-kids/">Denver with Kids</a></li>
-</ul>
-</div>
+                    <p>Denver's vast outdoor spaces offer plenty of options for your four-legged friends to run, socialize, and play. Whether you're looking for a sandy terrain, agility courses, or separate areas for different energy levels, the Mile High City has something for every pup.</p>
+
+                    <!-- Park 1: Greenway -->
+                    <div class="park-card">
+                        <div class="park-card-header">
+                            <h2>Greenway Off Leash Dog Park</h2>
+                            <p>Stapleton • Open 24 Hours</p>
+                        </div>
+                        <div class="park-card-info">
+                            <div class="info-item">📍 <strong>2002 Spruce St, Denver, CO 80238</strong></div>
+                            <div class="info-item">🕐 <strong>24 hours</strong></div>
+                            <a href="https://maps.google.com/?q=Greenway+Off+Leash+Dog+Park+Denver" target="_blank" rel="noopener" class="directions-btn">Get Directions →</a>
+                        </div>
+                        <div class="park-card-body">
+                            <p>Greenway Off Leash Dog Park is a massive, open sand field that gives dogs plenty of space to run, play, and socialize. Despite being about 20 minutes away for some visitors, regulars insist it's completely worth the drive. The park is immaculately maintained with clean grounds and always has a good number of friendly dogs to interact with.</p>
+                            <p>There are water fountains for both humans and dogs, though they aren't always operational year-round. The park features several benches scattered throughout, and there are plenty of tennis balls and toys lying around for communal use.</p>
+                            <div class="instagram-embed-container">
+                                <blockquote class="instagram-media" style="width:100%; max-width:100%;" data-instgrm-permalink="https://www.instagram.com/p/C5JQKJ_Lz0Y/" data-instgrm-version="14"></blockquote>
+                            </div>
+                            <div class="amenities">
+                                <span class="amenity amenity-good">🔒 Fenced</span>
+                                <span class="amenity amenity-good">🌊 Water Fountains</span>
+                                <span class="amenity amenity-good">🏃 Large Space</span>
+                                <span class="amenity amenity-bad">🌿 No Grass (Sand)</span>
+                                <span class="amenity amenity-bad">🅿️ Street Parking Only</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Park 2: Lowry -->
+                    <div class="park-card">
+                        <div class="park-card-header">
+                            <h2>Lowry Dog Park</h2>
+                            <p>Lowry • Agility Course Available</p>
+                        </div>
+                        <div class="park-card-info">
+                            <div class="info-item">📍 <strong>Yosemite Way & E 4th Pl, Denver, CO 80230</strong></div>
+                            <div class="info-item">🕐 <strong>6AM - 10PM</strong></div>
+                            <a href="https://maps.google.com/?q=Lowry+Dog+Park+Denver" target="_blank" rel="noopener" class="directions-btn">Get Directions →</a>
+                        </div>
+                        <div class="park-card-body">
+                            <p>Lowry Dog Park stands out for its thoughtful layout with separate areas based on dog energy levels rather than just size. There's a high-energy section for active dogs, a low-energy area for calmer pups, and an agility course where dogs can test their skills on various obstacles.</p>
+                            <p>The park offers beautiful views of the mountains and has trails outside the off-leash area for walking. Water bowls are provided throughout the park, though you'll need to bring your own water as fountains aren't always available.</p>
+                            <div class="instagram-embed-container">
+                                <blockquote class="instagram-media" style="width:100%; max-width:100%;" data-instgrm-permalink="https://www.instagram.com/p/BsVrKgDBeyj/" data-instgrm-version="14"></blockquote>
+                            </div>
+                            <div class="amenities">
+                                <span class="amenity amenity-good">🔒 Fenced</span>
+                                <span class="amenity amenity-good">🐕 Separate Energy Areas</span>
+                                <span class="amenity amenity-good">🏋️ Agility Course</span>
+                                <span class="amenity amenity-good">🏔️ Mountain Views</span>
+                                <span class="amenity amenity-bad">🌳 Limited Shade</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Park 3: Fuller -->
+                    <div class="park-card">
+                        <div class="park-card-header">
+                            <h2>Fuller Dog Park</h2>
+                            <p>Park Hill • Shaded Seating</p>
+                        </div>
+                        <div class="park-card-info">
+                            <div class="info-item">📍 <strong>E 29th Ave & Franklin St, Denver, CO</strong></div>
+                            <div class="info-item">🕐 <strong>5AM - 10PM</strong></div>
+                            <a href="https://maps.google.com/?q=Fuller+Dog+Park+Denver" target="_blank" rel="noopener" class="directions-btn">Get Directions →</a>
+                        </div>
+                        <div class="park-card-body">
+                            <p>Fuller Dog Park features a smart design with separate areas for high-energy and low-energy dogs, rather than dividing by size alone. The sandy surface keeps things cleaner than mud or dirt parks, and there are plenty of tennis balls scattered throughout for communal play.</p>
+                            <p>Regular visitors appreciate the benches and shade structures that provide comfortable seating for humans while their furry friends play. There's a friendly community of dog owners who are attentive to their pets.</p>
+                            <div class="instagram-embed-container">
+                                <blockquote class="instagram-media" style="width:100%; max-width:100%;" data-instgrm-permalink="https://www.instagram.com/p/DHdw5kaMtTd/" data-instgrm-version="14"></blockquote>
+                            </div>
+                            <div class="amenities">
+                                <span class="amenity amenity-good">🔒 Fenced</span>
+                                <span class="amenity amenity-good">🐕 Separate Energy Areas</span>
+                                <span class="amenity amenity-good">🌳 Shaded Seating</span>
+                                <span class="amenity amenity-good">🅿️ Street Parking</span>
+                                <span class="amenity amenity-bad">🌿 No Grass (Sand)</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Park 4: Willow Bark -->
+                    <div class="park-card">
+                        <div class="park-card-header">
+                            <h2>Willow Bark Park</h2>
+                            <p>Central Park • Puppy Friendly</p>
+                        </div>
+                        <div class="park-card-info">
+                            <div class="info-item">📍 <strong>54th Pl, Denver, CO 80238</strong></div>
+                            <div class="info-item">🕐 <strong>6AM - 10PM</strong></div>
+                            <a href="https://maps.google.com/?q=Willow+Bark+Park+Dog+Park+Denver" target="_blank" rel="noopener" class="directions-btn">Get Directions →</a>
+                        </div>
+                        <div class="park-card-body">
+                            <p>Willow Bark Park features separate areas for high and low energy dogs, making it versatile for different temperaments. The sandy terrain can get muddy in winter months, but generally provides good footing for running pups.</p>
+                            <p>Regular visitors appreciate the friendly community atmosphere, where both dogs and owners tend to be sociable and welcoming. Amenities like waste bags and water fountains are available but can be inconsistently maintained, so it's wise to bring your own supplies.</p>
+                            <div class="instagram-embed-container">
+                                <blockquote class="instagram-media" style="width:100%; max-width:100%;" data-instgrm-permalink="https://www.instagram.com/p/CSqPrHeMDHy/" data-instgrm-version="14"></blockquote>
+                            </div>
+                            <div class="amenities">
+                                <span class="amenity amenity-good">🔒 Fenced</span>
+                                <span class="amenity amenity-good">🐕 Separate Areas</span>
+                                <span class="amenity amenity-good">🐶 Puppy Friendly</span>
+                                <span class="amenity amenity-bad">🌳 No Shade</span>
+                                <span class="amenity amenity-bad">💧 Bring Your Water</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Park 5: Carla Madison -->
+                    <div class="park-card">
+                        <div class="park-card-header">
+                            <h2>Carla Madison Dog Park</h2>
+                            <p>City Park West • Central Location</p>
+                        </div>
+                        <div class="park-card-info">
+                            <div class="info-item">📍 <strong>2405 E Colfax Ave, Denver, CO 80206</strong></div>
+                            <div class="info-item">🕐 <strong>5AM - 11PM</strong></div>
+                            <a href="https://maps.google.com/?q=Carla+Madison+Dog+Park+Denver" target="_blank" rel="noopener" class="directions-btn">Get Directions →</a>
+                        </div>
+                        <div class="park-card-body">
+                            <p>Carla Madison Dog Park is a compact but functional space in the heart of the city, featuring a sand-pebble base that helps keep the area from becoming muddy. This neighborhood favorite is convenient for quick visits and offers a fenced enclosure where dogs can socialize safely.</p>
+                            <p>While relatively small compared to other Denver dog parks, it's perfectly sized for urban dogs to get some exercise and play. Some visitors note that the pebble surface can be hard on sensitive paws.</p>
+                            <div class="instagram-embed-container">
+                                <blockquote class="instagram-media" style="width:100%; max-width:100%;" data-instgrm-permalink="https://www.instagram.com/p/BvX3pKCFbzk/" data-instgrm-version="14"></blockquote>
+                            </div>
+                            <div class="amenities">
+                                <span class="amenity amenity-good">🔒 Fenced</span>
+                                <span class="amenity amenity-good">🏙️ Central Location</span>
+                                <span class="amenity amenity-bad">📐 Smaller Size</span>
+                                <span class="amenity amenity-bad">🌳 Limited Shade</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Park 6: Rail Yard -->
+                    <div class="park-card">
+                        <div class="park-card-header">
+                            <h2>Rail Yard Dog Park</h2>
+                            <p>Downtown • Urban Location</p>
+                        </div>
+                        <div class="park-card-info">
+                            <div class="info-item">📍 <strong>2005 19th St, Denver, CO 80202</strong></div>
+                            <div class="info-item">🕐 <strong>5AM - 11PM</strong></div>
+                            <a href="https://maps.google.com/?q=Rail+Yard+Dog+Park+Denver" target="_blank" rel="noopener" class="directions-btn">Get Directions →</a>
+                        </div>
+                        <div class="park-card-body">
+                            <p>Rail Yard Dog Park offers a gravel-based surface that works well in all seasons, preventing mud while giving dogs plenty of room to play. The park features separate areas for high and low energy dogs, making it suitable for pups of different temperaments and sizes.</p>
+                            <p>The park is regularly frequented by respectful owners who supervise their pets and maintain a clean environment. Some dogs may find the pebble surface uncomfortable on their paws, particularly when it gets hot in direct sunlight.</p>
+                            <div class="instagram-embed-container">
+                                <blockquote class="instagram-media" style="width:100%; max-width:100%;" data-instgrm-permalink="https://www.instagram.com/p/BDUt_hojeuy/" data-instgrm-version="14"></blockquote>
+                            </div>
+                            <div class="amenities">
+                                <span class="amenity amenity-good">🔒 Fenced</span>
+                                <span class="amenity amenity-good">🐕 Separate Energy Areas</span>
+                                <span class="amenity amenity-good">🏙️ Downtown Location</span>
+                                <span class="amenity amenity-bad">🌳 No Shade</span>
+                                <span class="amenity amenity-bad">🐾 Gravel Surface</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Park 7: Barnum -->
+                    <div class="park-card">
+                        <div class="park-card-header">
+                            <h2>Barnum Dog Park</h2>
+                            <p>West Denver • City Views</p>
+                        </div>
+                        <div class="park-card-info">
+                            <div class="info-item">📍 <strong>360 Hooker St, Denver, CO 80204</strong></div>
+                            <div class="info-item">🕐 <strong>5AM - 11PM</strong></div>
+                            <a href="https://maps.google.com/?q=Barnum+Dog+Park+Denver" target="_blank" rel="noopener" class="directions-btn">Get Directions →</a>
+                        </div>
+                        <div class="park-card-body">
+                            <p>Barnum Dog Park features a spacious gravel area that gives dogs plenty of room to run and play. Many visitors appreciate that the park has two separate sections for different energy levels, making it versatile for all types of dogs.</p>
+                            <p>The park offers beautiful views of the city and is situated within the larger Barnum Recreation Center, providing additional amenities nearby. Regular visitors note the park tends to be well-maintained and clean.</p>
+                            <div class="instagram-embed-container">
+                                <blockquote class="instagram-media" style="width:100%; max-width:100%;" data-instgrm-permalink="https://www.instagram.com/p/BB8nhLoGjUn/" data-instgrm-version="14"></blockquote>
+                            </div>
+                            <div class="amenities">
+                                <span class="amenity amenity-good">🔒 Fenced</span>
+                                <span class="amenity amenity-good">🏃 Large Space</span>
+                                <span class="amenity amenity-good">🏞️ City Views</span>
+                                <span class="amenity amenity-good">🅿️ Parking Lot</span>
+                                <span class="amenity amenity-bad">🌳 No Shade</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Park 8: Cheesman -->
+                    <div class="park-card">
+                        <div class="park-card-header">
+                            <h2>Cheesman Park</h2>
+                            <p>Capitol Hill • Leash Required</p>
+                        </div>
+                        <div class="park-card-info">
+                            <div class="info-item">📍 <strong>Denver, CO 80218</strong></div>
+                            <div class="info-item">🕐 <strong>5AM - 11PM</strong></div>
+                            <a href="https://maps.google.com/?q=Cheesman+Park+Denver" target="_blank" rel="noopener" class="directions-btn">Get Directions →</a>
+                        </div>
+                        <div class="park-card-body">
+                            <p>While not strictly a dog park, Cheesman Park is a beloved Denver green space where leashed dogs are welcome to enjoy the expansive grounds. The park offers beautiful walking paths under mature trees, providing ample shade on hot days.</p>
+                            <p>Dog owners appreciate the well-maintained grounds, picturesque pavilion, and stunning mountain views that make walks here especially pleasant. The park attracts a friendly community of regular visitors and their pets.</p>
+                            <div class="instagram-embed-container">
+                                <blockquote class="instagram-media" style="width:100%; max-width:100%;" data-instgrm-permalink="https://www.instagram.com/p/DBzZjUIR8rO/" data-instgrm-version="14"></blockquote>
+                            </div>
+                            <div class="amenities">
+                                <span class="amenity amenity-good">🌳 Plenty of Shade</span>
+                                <span class="amenity amenity-good">🌿 Beautiful Grass</span>
+                                <span class="amenity amenity-good">🏔️ Mountain Views</span>
+                                <span class="amenity amenity-bad">🔓 No Off-Leash Area</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Park 9: Berkeley -->
+                    <div class="park-card">
+                        <div class="park-card-header">
+                            <h2>Berkeley Dog Park</h2>
+                            <p>Berkeley • Near Tennyson St</p>
+                        </div>
+                        <div class="park-card-info">
+                            <div class="info-item">📍 <strong>1700 Tennyson St, Denver, CO 80212</strong></div>
+                            <div class="info-item">🕐 <strong>5AM - 11PM</strong></div>
+                            <a href="https://maps.google.com/?q=Berkeley+Dog+Park+Denver" target="_blank" rel="noopener" class="directions-btn">Get Directions →</a>
+                        </div>
+                        <div class="park-card-body">
+                            <p>Berkeley Dog Park features a gravel surface that's practical in all seasons, preventing muddy conditions while giving dogs plenty of room to play. The park is divided into two distinct areas - a larger space for active dogs and a smaller section for those with lower energy levels.</p>
+                            <p>While the park has ample space, some dog owners note that the pebble surface can be uncomfortable for certain dogs, especially in hot weather when the rocks heat up.</p>
+                            <div class="instagram-embed-container">
+                                <blockquote class="instagram-media" style="width:100%; max-width:100%;" data-instgrm-permalink="https://www.instagram.com/p/CwwIq2aNZlp/" data-instgrm-version="14"></blockquote>
+                            </div>
+                            <div class="amenities">
+                                <span class="amenity amenity-good">🔒 Fenced</span>
+                                <span class="amenity amenity-good">🐕 Separate Energy Areas</span>
+                                <span class="amenity amenity-good">🏃 Good Space</span>
+                                <span class="amenity amenity-bad">🌳 Limited Shade</span>
+                                <span class="amenity amenity-bad">🐾 Gravel Surface</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Park 10: City Park -->
+                    <div class="park-card">
+                        <div class="park-card-header">
+                            <h2>City Park Dog Park</h2>
+                            <p>City Park • Central Denver</p>
+                        </div>
+                        <div class="park-card-info">
+                            <div class="info-item">📍 <strong>2101 E 23rd Ave, Denver, CO 80205</strong></div>
+                            <div class="info-item">🕐 <strong>5AM - 11PM</strong></div>
+                            <a href="https://maps.google.com/?q=City+Park+Dog+Park+Denver" target="_blank" rel="noopener" class="directions-btn">Get Directions →</a>
+                        </div>
+                        <div class="park-card-body">
+                            <p>City Park Dog Park offers a triangular fenced area where dogs can socialize off-leash in one of Denver's most iconic parks. The space features a mix of pebble and sand surfaces that help keep the area clean and prevent muddy conditions even after rain.</p>
+                            <p>While the dedicated off-leash area is relatively small, the surrounding City Park provides beautiful walking paths for leashed dogs and their owners.</p>
+                            <div class="instagram-embed-container">
+                                <blockquote class="instagram-media" style="width:100%; max-width:100%;" data-instgrm-permalink="https://www.instagram.com/p/DP_fz9tjtTm/" data-instgrm-version="14"></blockquote>
+                            </div>
+                            <div class="amenities">
+                                <span class="amenity amenity-good">🔒 Fenced</span>
+                                <span class="amenity amenity-good">🏙️ Central Location</span>
+                                <span class="amenity amenity-good">🚶 Walking Paths Nearby</span>
+                                <span class="amenity amenity-bad">📐 Smaller Size</span>
+                                <span class="amenity amenity-bad">🌳 Limited Shade</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Park 11: Kennedy -->
+                    <div class="park-card">
+                        <div class="park-card-header">
+                            <h2>Kennedy Dog Park</h2>
+                            <p>Southeast Denver • Spacious</p>
+                        </div>
+                        <div class="park-card-info">
+                            <div class="info-item">📍 <strong>9700 E Hampden Ave, Denver, CO 80231</strong></div>
+                            <div class="info-item">🕐 <strong>5AM - 11PM</strong></div>
+                            <a href="https://maps.google.com/?q=Kennedy+Dog+Park+Denver" target="_blank" rel="noopener" class="directions-btn">Get Directions →</a>
+                        </div>
+                        <div class="park-card-body">
+                            <p>Kennedy Dog Park stands out for its generous size and thoughtful layout that includes separate areas for high-energy and low-energy dogs. The gravel surface prevents muddy conditions in wet weather, though some visitors note it can be tough on certain dogs' paws.</p>
+                            <p>The park's spaciousness makes it ideal for active dogs who need room to run and play. Regular visitors appreciate the friendly community atmosphere where owners tend to be attentive and responsible.</p>
+                            <div class="instagram-embed-container">
+                                <blockquote class="instagram-media" style="width:100%; max-width:100%;" data-instgrm-permalink="https://www.instagram.com/p/CqlTFLUr5yp/" data-instgrm-version="14"></blockquote>
+                            </div>
+                            <div class="amenities">
+                                <span class="amenity amenity-good">🔒 Fenced</span>
+                                <span class="amenity amenity-good">🏃 Large Space</span>
+                                <span class="amenity amenity-good">🐕 Separate Energy Areas</span>
+                                <span class="amenity amenity-good">🅿️ Parking Available</span>
+                                <span class="amenity amenity-bad">🌳 Limited Shade</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tips Section -->
+                    <div class="tips-section">
+                        <h2>📋 Denver Dog Park Tips & Rules</h2>
+                        <ul class="tips-list">
+                            <li><strong>Leash law:</strong> Dogs must be leashed everywhere in Denver except designated off-leash areas</li>
+                            <li><strong>License required:</strong> All dogs must be licensed with Denver Animal Protection ($15/year for spayed/neutered)</li>
+                            <li><strong>Vaccinations:</strong> Dogs must be current on rabies vaccinations to use city dog parks</li>
+                            <li><strong>Best times:</strong> Early morning (before 9am) and evening (after 5pm) are typically less crowded</li>
+                            <li><strong>Summer heat:</strong> Gravel and sand surfaces can get hot—test with your hand before letting your dog run</li>
+                            <li><strong>Bring water:</strong> Not all parks have working fountains—always bring a portable bowl and fresh water</li>
+                            <li><strong>Clean up:</strong> Bags are provided at most parks, but bring your own just in case</li>
+                        </ul>
+                    </div>
+
+                    <!-- FAQ Section -->
+                    <div class="faq-section">
+                        <h2>Frequently Asked Questions</h2>
+
+                        <div class="faq-item">
+                            <h3>What are the best dog parks in Denver?</h3>
+                            <p>Top picks include Greenway Off Leash Dog Park (large sand field, open 24 hours), Lowry Dog Park (agility course, separate energy areas), Fuller Dog Park (sandy surface with shade), and Kennedy Dog Park (spacious with multiple entrances).</p>
+                        </div>
+
+                        <div class="faq-item">
+                            <h3>Are Denver dog parks fenced?</h3>
+                            <p>Most Denver dog parks are fully fenced including Greenway, Lowry, Fuller, Berkeley, Kennedy, and Rail Yard. Cheesman Park welcomes leashed dogs but has no off-leash area.</p>
+                        </div>
+
+                        <div class="faq-item">
+                            <h3>Do Denver dog parks have separate areas for small dogs?</h3>
+                            <p>Many parks divide by energy level rather than size. Lowry, Fuller, Barnum, Berkeley, and Kennedy all have separate areas for high-energy and low-energy dogs, which works better for different temperaments.</p>
+                        </div>
+
+                        <div class="faq-item">
+                            <h3>What are the hours for Denver dog parks?</h3>
+                            <p>Most Denver dog parks are open 5AM-11PM daily. Greenway Off Leash Dog Park is unique in being open 24 hours. Lowry Dog Park hours are 6AM-10PM.</p>
+                        </div>
+
+                        <div class="faq-item">
+                            <h3>Do Denver dog parks have water fountains?</h3>
+                            <p>Water access varies and is often seasonal or unreliable. Greenway has fountains but they're not always working. It's best to bring your own water and portable bowl to any dog park.</p>
+                        </div>
+
+                        <div class="faq-item">
+                            <h3>Which Denver dog park has grass?</h3>
+                            <p>Most Denver dog parks use sand, gravel, or pebble surfaces to prevent mud. Cheesman Park has grass but requires leashes. For grassy off-leash areas, consider Cherry Creek State Park (day pass required).</p>
+                        </div>
+
+                        <div class="faq-item">
+                            <h3>Can I bring my puppy to Denver dog parks?</h3>
+                            <p>Puppies must be at least 4 months old and have completed their core vaccinations before visiting dog parks. Willow Bark Park is known for being particularly puppy-friendly.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section">
+            <div class="cta-container">
+                <h2>Explore More of Denver</h2>
+                <div class="cta-links">
+                    <a href="/denver/outdoor-activities" class="cta-button">Outdoor Activities</a>
+                    <a href="/denver/walking-trails" class="cta-button-secondary">Walking Trails</a>
                 </div>
             </div>
         </section>
@@ -624,22 +591,17 @@ function toggleInfo11() {
             <div class="footer-content">
                 <div class="footer-section">
                     <h3>Denver Sam</h3>
-                    <p>Your local guide to Colorado. Helping travelers discover the best of the Centennial State.</p>
+                    <p>Your local guide to Colorado.</p>
                 </div>
-
                 <div class="footer-section">
-                    <h3>Popular Cities</h3>
-                    <ul role="list">
-                        <li><a href="/denver">Denver</a></li>
-                        <li><a href="/estes-park">Estes Park</a></li>
-                        <li><a href="/boulder">Boulder</a></li>
-                        <li><a href="/colorado-springs">Colorado Springs</a></li>
-                        <li><a href="/vail">Vail</a></li>
+                    <h3>Denver</h3>
+                    <ul>
+                        <li><a href="/denver/dog-parks">Dog Parks</a></li>
+                        <li><a href="/denver/parks">Parks</a></li>
+                        <li><a href="/denver/walking-trails">Walking Trails</a></li>
                     </ul>
                 </div>
-
             </div>
-
             <div class="footer-bottom">
                 <p><a href="/terms-of-service">Terms of Service</a> | <a href="/privacy-policy">Privacy Policy</a></p>
                 <p>&copy; 2026 Denver Sam.</p>
