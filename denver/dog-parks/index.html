@@ -35,9 +35,8 @@
     <style>
         .park-hero {
             position: relative;
-            height: 350px;
-            background: linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.55)),
-                        url('https://images.unsplash.com/photo-1601758228041-f3b2795255f1?w=1400&h=600&fit=crop') center/cover;
+            padding: 60px 20px;
+            background: linear-gradient(135deg, #1e3a5f 0%, #2d5a87 100%);
             display: flex;
             align-items: center;
             justify-content: center;
@@ -45,7 +44,7 @@
             color: white;
         }
         .park-hero h1 { font-size: 2.5rem; margin: 0 0 8px; font-weight: 700; }
-        .park-hero p { font-size: 1.1rem; opacity: 0.95; }
+        .park-hero p { font-size: 1.1rem; opacity: 0.9; }
 
         .park-card {
             background: #fff;
@@ -216,7 +215,7 @@
         }
 
         @media (max-width: 768px) {
-            .park-hero { height: 280px; }
+            .park-hero { padding: 40px 16px; }
             .park-hero h1 { font-size: 1.8rem; }
             .park-card-header { flex-direction: column; gap: 10px; }
             .park-card-footer { flex-direction: column; gap: 12px; align-items: stretch; }
