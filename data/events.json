@@ -1,6 +1,226 @@
 {
   "events": [
     {
+      "id": 80,
+      "title": "Denver NYE Fireworks",
+      "description": "Countdown at 16th Street Mall with fireworks at midnight, free",
+      "location": "16th Street Mall, Downtown Denver",
+      "date": "2026-12-31",
+      "category": "free",
+      "link": "https://www.denver.org/holidays/"
+    },
+    {
+      "id": 79,
+      "title": "Resolution Run 5K",
+      "description": "Start the new year running, 10 AM race through City Park",
+      "location": "City Park, Denver",
+      "date": "2027-01-01",
+      "category": "outdoor",
+      "link": "https://www.rundenver.com/"
+    },
+    {
+      "id": 78,
+      "title": "Avalanche vs Wild",
+      "description": "NHL hockey at Ball Arena, 7 PM puck drop",
+      "location": "Ball Arena, Denver",
+      "date": "2026-12-28",
+      "category": "sports",
+      "link": "https://www.nhl.com/avalanche/"
+    },
+    {
+      "id": 77,
+      "title": "Nuggets vs Warriors",
+      "description": "NBA basketball at Ball Arena, 6 PM tipoff",
+      "location": "Ball Arena, Denver",
+      "date": "2026-12-27",
+      "category": "sports",
+      "link": "https://www.nba.com/nuggets/"
+    },
+    {
+      "id": 76,
+      "title": "Broncos vs Chargers",
+      "description": "AFC West matchup, 2:25 PM kickoff",
+      "location": "Empower Field at Mile High",
+      "date": "2026-12-27",
+      "category": "sports",
+      "link": "https://www.denverbroncos.com/"
+    },
+    {
+      "id": 75,
+      "title": "NYE at The Brown Palace",
+      "description": "Black-tie gala with dinner, dancing & champagne toast, $350",
+      "location": "Brown Palace Hotel, Denver",
+      "date": "2026-12-31",
+      "category": "nightlife",
+      "link": "https://www.brownpalace.com/"
+    },
+    {
+      "id": 74,
+      "title": "First Night Boulder",
+      "description": "Family-friendly NYE celebration with live music, art & early fireworks",
+      "location": "Downtown Boulder",
+      "date": "2026-12-31",
+      "category": "family",
+      "link": "https://www.bouldercolorado.gov/"
+    },
+    {
+      "id": 73,
+      "title": "Decadence NYE",
+      "description": "Two-night EDM festival with top DJs, 7 PM - 2 AM",
+      "location": "Colorado Convention Center",
+      "date": "2026-12-30",
+      "endDate": "2026-12-31",
+      "category": "concert",
+      "link": "https://www.decadencenye.com/"
+    },
+    {
+      "id": 72,
+      "title": "Comedy Works NYE",
+      "description": "Stand-up comedy with champagne toast, multiple shows",
+      "location": "Comedy Works Downtown, Denver",
+      "date": "2026-12-31",
+      "category": "nightlife",
+      "link": "https://www.comedyworks.com/"
+    },
+    {
+      "id": 71,
+      "title": "Polar Bear Plunge",
+      "description": "New Year's Day dive into Boulder Reservoir, 11 AM",
+      "location": "Boulder Reservoir",
+      "date": "2027-01-01",
+      "category": "outdoor",
+      "link": "https://www.bouldercolorado.gov/"
+    },
+    {
+      "id": 70,
+      "title": "Ice Castles",
+      "description": "Walk-through frozen wonderland with LED-lit ice sculptures",
+      "location": "Dillon, CO",
+      "date": "2026-12-20",
+      "endDate": "2027-02-28",
+      "category": "family",
+      "link": "https://icecastles.com/colorado"
+    },
+    {
+      "id": 69,
+      "title": "Keystone Kidtopia",
+      "description": "Free kids activities, snow forts, face painting & characters",
+      "location": "River Run Village, Keystone",
+      "date": "2026-12-19",
+      "endDate": "2027-01-03",
+      "category": "family",
+      "link": "https://www.keystoneresort.com/"
+    },
+    {
+      "id": 68,
+      "title": "Torchlight Parade - Vail",
+      "description": "Ski instructors descend with torches, followed by fireworks",
+      "location": "Vail Mountain",
+      "date": "2026-12-24",
+      "category": "holiday",
+      "link": "https://www.vail.com/"
+    },
+    {
+      "id": 67,
+      "title": "Christmas Eve Candlelight Service",
+      "description": "Free community service with carols at historic cathedral",
+      "location": "Cathedral Basilica, Denver",
+      "date": "2026-12-24",
+      "category": "free",
+      "link": "https://www.denvercathedral.org/"
+    },
+    {
+      "id": 66,
+      "title": "Nuggets vs Suns",
+      "description": "NBA basketball at Ball Arena, 7 PM tipoff",
+      "location": "Ball Arena, Denver",
+      "date": "2026-12-21",
+      "category": "sports",
+      "link": "https://www.nba.com/nuggets/"
+    },
+    {
+      "id": 65,
+      "title": "Avalanche vs Blues",
+      "description": "NHL hockey at Ball Arena, 1 PM matinee",
+      "location": "Ball Arena, Denver",
+      "date": "2026-12-23",
+      "category": "sports",
+      "link": "https://www.nhl.com/avalanche/"
+    },
+    {
+      "id": 64,
+      "title": "Winter Solstice Celebration",
+      "description": "Sunrise yoga, bonfires & hot cocoa at Red Rocks",
+      "location": "Red Rocks Amphitheatre",
+      "date": "2026-12-21",
+      "category": "outdoor",
+      "link": "https://www.redrocksonline.com/"
+    },
+    {
+      "id": 63,
+      "title": "Meow Wolf Late Night",
+      "description": "21+ after-hours access with DJ & bar, 9 PM - midnight",
+      "location": "Meow Wolf Denver",
+      "date": "2026-12-19",
+      "category": "nightlife",
+      "link": "https://meowwolf.com/visit/denver"
+    },
+    {
+      "id": 62,
+      "title": "Holiday High Note",
+      "description": "Colorado Symphony Chorus performs seasonal favorites",
+      "location": "Boettcher Concert Hall",
+      "date": "2026-12-19",
+      "category": "concert",
+      "link": "https://coloradosymphony.org/"
+    },
+    {
+      "id": 61,
+      "title": "Ugly Sweater Run",
+      "description": "5K fun run in festive attire, hot cocoa at finish",
+      "location": "Washington Park, Denver",
+      "date": "2026-12-20",
+      "category": "outdoor",
+      "link": "https://www.rundenver.com/"
+    },
+    {
+      "id": 60,
+      "title": "Breakfast with Santa",
+      "description": "Pancakes, photos & gifts at historic Oxford Hotel",
+      "location": "Oxford Hotel, Denver",
+      "date": "2026-12-21",
+      "category": "family",
+      "link": "https://www.theoxfordhotel.com/"
+    },
+    {
+      "id": 59,
+      "title": "Denver Brass Holiday Concert",
+      "description": "Free brass ensemble performs holiday classics, 2 PM",
+      "location": "Newman Center, DU",
+      "date": "2026-12-18",
+      "category": "free",
+      "link": "https://newmancenterpresents.com/"
+    },
+    {
+      "id": 58,
+      "title": "Winter Beer Fest",
+      "description": "50+ Colorado breweries, unlimited tastings, $55",
+      "location": "Wings Over the Rockies Museum",
+      "date": "2026-12-19",
+      "category": "food",
+      "link": "https://www.coloradobrewers.com/"
+    },
+    {
+      "id": 57,
+      "title": "Miracle on 7th Street",
+      "description": "Holiday pop-up bar with themed cocktails & decor",
+      "location": "Death & Co, Denver",
+      "date": "2026-12-14",
+      "endDate": "2026-12-31",
+      "category": "nightlife",
+      "link": "https://www.miraclepopup.com/"
+    },
+    {
       "id": 56,
       "title": "Nuggets vs Lakers",
       "description": "NBA basketball at Ball Arena, 7 PM tipoff",
