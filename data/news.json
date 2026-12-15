@@ -1,6 +1,17 @@
 {
   "news": [
     {
+      "id": 50,
+      "title": "Water Concerns Raised at Immigration Detention Center in Dilley, Texas",
+      "source": "AP News",
+      "date": "2026-12-15",
+      "category": "national",
+      "thumbnail": "https://images.unsplash.com/photo-1548839140-29a749e1cf4d?w=400&h=280&fit=crop",
+      "link": "https://apnews.com/article/dilley-texas-immigration-detention-water-b9cb20e9bb941255974e330752d1f89d",
+      "type": "editor",
+      "addedAt": "2026-12-15T09:15:00.000Z"
+    },
+    {
       "id": 49,
       "title": "Walmart Sued for Allegedly Keeping $3B in Tariff Refunds From Customers",
       "source": "New York Post",
