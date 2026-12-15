@@ -1,6 +1,17 @@
 {
   "news": [
     {
+      "id": 45,
+      "title": "Texas Grid Faces Surge in Demand as AI Data Centers Multiply",
+      "source": "CNBC",
+      "date": "2026-12-14",
+      "category": "national",
+      "thumbnail": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=400&h=280&fit=crop",
+      "link": "https://www.cnbc.com/amp/2026/12/14/texas-ai-articial-intelligence-data-center-electric-grid-demand.html",
+      "type": "editor",
+      "addedAt": "2026-12-15T08:00:00.000Z"
+    },
+    {
       "id": 44,
       "title": "Gas Stations Accused of Using AI to Fix Prices in Class Action Lawsuit",
       "source": "Fortune",
