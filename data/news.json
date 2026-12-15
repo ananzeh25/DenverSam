@@ -1,6 +1,17 @@
 {
   "news": [
     {
+      "id": 49,
+      "title": "Walmart Sued for Allegedly Keeping $3B in Tariff Refunds From Customers",
+      "source": "New York Post",
+      "date": "2026-12-14",
+      "category": "national",
+      "thumbnail": "https://nypost.com/wp-content/uploads/sites/2/2026/12/152138939.jpg?quality=75&strip=all&w=1200",
+      "link": "https://nypost.com/2026/12/14/business/walmart-sued-for-allegedly-keeping-3b-in-tariff-refunds-from-customers/",
+      "type": "editor",
+      "addedAt": "2026-12-15T09:00:00.000Z"
+    },
+    {
       "id": 48,
       "title": "IRS Says Veteran Owes Thousands for DoorDash Work She Says She Never Did",
       "source": "WSB-TV",
