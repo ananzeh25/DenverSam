@@ -1,6 +1,17 @@
 {
   "news": [
     {
+      "id": 48,
+      "title": "IRS Says Veteran Owes Thousands for DoorDash Work She Says She Never Did",
+      "source": "WSB-TV",
+      "date": "2026-12-15",
+      "category": "national",
+      "thumbnail": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=400&h=280&fit=crop",
+      "link": "https://www.wsbtv.com/news/local/irs-says-veteran-owes-thousands-working-doordash-she-says-she-never-drove-them/UEHWM7RSDNDKLKH6VCTYB2GXWY/",
+      "type": "editor",
+      "addedAt": "2026-12-15T08:45:00.000Z"
+    },
+    {
       "id": 47,
       "title": "Children's Place Files for Bankruptcy, Gymboree Gift Cards May Be Worthless",
       "source": "The Independent",
