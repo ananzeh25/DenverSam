@@ -1,6 +1,17 @@
 {
   "news": [
     {
+      "id": 47,
+      "title": "Children's Place Files for Bankruptcy, Gymboree Gift Cards May Be Worthless",
+      "source": "The Independent",
+      "date": "2026-12-15",
+      "category": "national",
+      "thumbnail": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=400&h=280&fit=crop",
+      "link": "https://www.independent.co.uk/us/money/childrens-place-closing-gymboree-gift-cards-bankruptcy-usa-b3102551.html",
+      "type": "editor",
+      "addedAt": "2026-12-15T08:30:00.000Z"
+    },
+    {
       "id": 46,
       "title": "Chipotle to Remove Nonstick Cooking Surface After Online Backlash",
       "source": "CNBC",
