@@ -32,39 +32,16 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <style>
-        .page-hero {
+        .transport-hero {
             background: linear-gradient(135deg, #1e3a5f 0%, #2d5a87 100%);
-            padding: 48px 24px;
+            padding: 60px 20px;
             text-align: center;
             color: white;
         }
-        .page-hero h1 { font-size: 2rem; margin-bottom: 8px; }
-        .page-hero p { opacity: 0.9; }
+        .transport-hero h1 { font-size: 2.2rem; margin-bottom: 8px; }
+        .transport-hero p { opacity: 0.9; font-size: 1.1rem; }
 
-        .page-container { max-width: 750px; margin: 0 auto; padding: 32px 24px; }
-
-        .article-image {
-            width: 100%;
-            height: 200px;
-            object-fit: cover;
-            object-position: center 30%;
-            border-radius: 12px;
-            margin-bottom: 20px;
-            display: block;
-        }
-        @media (max-width: 768px) {
-            .article-image {
-                height: 150px;
-            }
-        }
-        .section-image {
-            width: 100%;
-            border-radius: 8px;
-            margin: 12px 0 16px;
-            display: block;
-        }
-
-        .intro {
+        .intro-text {
             font-size: 17px;
             color: #374151;
             margin-bottom: 24px;
@@ -77,17 +54,18 @@
             background: #f8fafc;
             border-radius: 8px;
             padding: 20px;
-            margin-bottom: 32px;
+            margin-bottom: 24px;
         }
-        .quick-facts h2 { font-size: 1rem; margin-bottom: 12px; color: #1f2937; }
+        .quick-facts h2 { font-size: 1.1rem; margin-bottom: 12px; color: #1f2937; }
         .quick-facts ul { list-style: none; margin: 0; padding: 0; }
         .quick-facts li { padding: 6px 0; font-size: 15px; color: #4b5563; }
         .quick-facts li strong { color: #1f2937; }
+        .quick-facts img { width: 100%; border-radius: 8px; margin-top: 16px; }
 
         .price-table {
             width: 100%;
             border-collapse: collapse;
-            margin-bottom: 32px;
+            margin-bottom: 24px;
             font-size: 14px;
         }
         .price-table th {
@@ -105,20 +83,19 @@
         .price-table a { color: #0369a1; text-decoration: none; font-weight: 500; }
         .price-table a:hover { text-decoration: underline; }
 
-        .article-block {
-            margin-bottom: 24px;
-        }
-        .article-block h2 {
-            font-size: 1.3rem;
-            margin-bottom: 16px;
+        .article-text h2 {
+            font-size: 1.4rem;
+            margin: 32px 0 16px;
             padding-bottom: 8px;
             border-bottom: 2px solid #e5e7eb;
             color: #1f2937;
         }
-        .article-block h3 { font-size: 1rem; margin: 20px 0 10px; color: #1f2937; }
-        .article-block p { margin-bottom: 12px; color: #4b5563; line-height: 1.7; }
-        .article-block ul { margin-left: 20px; margin-bottom: 16px; }
-        .article-block li { margin-bottom: 8px; color: #4b5563; line-height: 1.6; }
+        .article-text h2:first-of-type { margin-top: 0; }
+        .article-text h3 { font-size: 1rem; margin: 20px 0 10px; color: #1f2937; }
+        .article-text p { margin-bottom: 12px; color: #4b5563; line-height: 1.7; }
+        .article-text ul { margin-left: 20px; margin-bottom: 16px; }
+        .article-text li { margin-bottom: 8px; color: #4b5563; line-height: 1.6; }
+        .article-text img { width: 100%; border-radius: 8px; margin: 16px 0; }
 
         .callout {
             background: #fef3c7;
@@ -145,18 +122,13 @@
         .faq-item p { margin: 0; font-size: 14px; color: #4b5563; line-height: 1.6; }
 
         @media (max-width: 768px) {
-            .page-hero { padding: 36px 20px; }
-            .page-hero h1 { font-size: 1.6rem; }
-            .page-container { padding: 16px; }
-            .intro { margin-bottom: 16px; }
-            .quick-facts { margin-bottom: 16px; padding: 16px; }
-            .price-table { margin-bottom: 16px; font-size: 13px; }
+            .transport-hero { padding: 40px 20px; }
+            .transport-hero h1 { font-size: 1.8rem; }
+            .quick-facts { padding: 16px; }
+            .price-table { font-size: 13px; }
             .price-table th, .price-table td { padding: 10px 8px; }
-            .article-block { margin-bottom: 16px; }
-            .article-block h2 { margin-bottom: 10px; padding-bottom: 6px; }
-            .section-image { margin: 8px 0 12px; }
-            .callout { margin: 12px 0; padding: 12px; }
-            .faq-item { padding: 14px 16px; margin-bottom: 10px; }
+            .article-text h2 { margin-top: 24px; }
+            .faq-item { padding: 14px 16px; }
         }
     </style>
 </head>
@@ -177,164 +149,162 @@
     </header>
 
     <main class="site-main" id="main-content" role="main">
-        <div class="page-hero">
+        <div class="transport-hero">
             <h1>Denver Airport to Winter Park</h1>
             <p>Take the Train—A Unique Colorado Experience</p>
         </div>
 
-        <div class="page-container">
+        <section class="content-section">
+            <div class="article-content">
+                <div class="article-text">
 
-            <p class="intro">
-                Winter Park is Denver's closest major ski resort—just 80 miles away. What makes this route special? The Winter Park Express, the only ski train in North America.
-            </p>
+                    <p class="intro-text">
+                        Winter Park is Denver's closest major ski resort—just 80 miles away. What makes this route special? The Winter Park Express, the only ski train in North America.
+                    </p>
 
-            <div class="quick-facts">
-                <h2>Quick Facts: DIA to Winter Park</h2>
-                <ul>
-                    <li><strong>Distance:</strong> 80 miles via I-70 and Highway 40</li>
-                    <li><strong>Drive Time:</strong> 1.5-2 hours (longer with traffic)</li>
-                    <li><strong>Unique Option:</strong> Winter Park Express train from Denver Union Station</li>
-                </ul>
-                <img src="/media/uploads/light-rail.jpg" alt="Denver RTD light rail to Union Station" class="section-image">
+                    <div class="quick-facts">
+                        <h2>Quick Facts: DIA to Winter Park</h2>
+                        <ul>
+                            <li><strong>Distance:</strong> 80 miles via I-70 and Highway 40</li>
+                            <li><strong>Drive Time:</strong> 1.5-2 hours (longer with traffic)</li>
+                            <li><strong>Unique Option:</strong> Winter Park Express train from Denver Union Station</li>
+                        </ul>
+                        <img src="/media/uploads/light-rail.jpg" alt="Denver RTD light rail to Union Station">
+                    </div>
+
+                    <table class="price-table">
+                        <tr>
+                            <th>Option</th>
+                            <th>Price</th>
+                            <th>Notes</th>
+                        </tr>
+                        <tr>
+                            <td><a href="https://www.winterparkresort.com/plan-your-trip/getting-here/winter-park-express" target="_blank" rel="noopener">Winter Park Express (train)</a></td>
+                            <td>$29-59 RT</td>
+                            <td>Weekends only, scenic route</td>
+                        </tr>
+                        <tr>
+                            <td>Shared Shuttle</td>
+                            <td>$60-80/person</td>
+                            <td>Direct from DIA</td>
+                        </tr>
+                        <tr>
+                            <td>Private SUV</td>
+                            <td>$300-400</td>
+                            <td>Groups, door-to-door</td>
+                        </tr>
+                        <tr>
+                            <td>Rental Car</td>
+                            <td>$70-120/day</td>
+                            <td>Flexibility, Berthoud Pass drive</td>
+                        </tr>
+                    </table>
+
+                    <h2>The Winter Park Express Train</h2>
+                    <img src="/media/uploads/tunnel.jpg" alt="Train tunnel on the Winter Park Express route">
+                    <p>
+                        The Winter Park Express is a ski train that runs from Denver Union Station directly to the Winter Park Resort base. It's the only passenger train service to a ski resort in North America—and it's an experience in itself.
+                    </p>
+
+                    <h3>How It Works</h3>
+                    <ul>
+                        <li><strong>Route:</strong> Denver Union Station to Winter Park base area</li>
+                        <li><strong>Duration:</strong> About 2 hours each way</li>
+                        <li><strong>Scenery:</strong> Travels through 29 tunnels including the 6.2-mile Moffat Tunnel</li>
+                        <li><strong>Schedule:</strong> Weekends and some holidays during ski season</li>
+                        <li><strong>Price:</strong> $29-59 round trip (varies by date)</li>
+                    </ul>
+
+                    <h3>Getting to Union Station from DIA</h3>
+                    <p>The train departs from Denver Union Station, not DIA. You'll need to get downtown first:</p>
+                    <ul>
+                        <li><strong>RTD A Line:</strong> 37 minutes, $10.50 from DIA to Union Station</li>
+                        <li><strong>Uber/Lyft:</strong> 35-45 minutes, $35-50</li>
+                    </ul>
+
+                    <div class="callout">
+                        <p><strong>Pro Tip:</strong> Stay in Denver the night before and catch the 7am train—you'll be on the slopes by 10am and skip all traffic.</p>
+                    </div>
+
+                    <h3>Best For</h3>
+                    <ul>
+                        <li>Day trippers from Denver</li>
+                        <li>Travelers who arrive in Denver the night before</li>
+                        <li>Anyone wanting to avoid I-70 traffic entirely</li>
+                        <li>Those who want a scenic, relaxing journey</li>
+                    </ul>
+
+                    <h3>Considerations</h3>
+                    <ul>
+                        <li>Weekends only—not available midweek</li>
+                        <li>Fixed schedule—must catch the return train</li>
+                        <li>Sells out—book in advance</li>
+                        <li>Drops you at resort base, not lodging elsewhere in town</li>
+                    </ul>
+
+                    <h2>Other Transportation Options</h2>
+                    <img src="/media/uploads/mountain-bus.jpg" alt="Mountain shuttle bus to ski resorts">
+
+                    <h3>Shared Shuttles ($60-80/person)</h3>
+                    <p>Direct service from DIA to Winter Park. Good option for those arriving on days when the train doesn't run.</p>
+                    <ul>
+                        <li>Home James Transportation, Peak 1 Express</li>
+                        <li>About 2 hours from DIA</li>
+                        <li>Door-to-door service to lodging</li>
+                        <li>Book in advance during ski season</li>
+                    </ul>
+
+                    <h3>Private Car/SUV ($300-400)</h3>
+                    <p>Direct service for groups. Makes sense for 4+ passengers.</p>
+                    <ul>
+                        <li>Flexible scheduling</li>
+                        <li>Drop-off at any Winter Park location</li>
+                        <li>Per-person cost drops significantly with groups</li>
+                    </ul>
+
+                    <h3>Rental Car</h3>
+                    <p>The drive goes over Berthoud Pass (11,315 feet)—beautiful but requires winter driving skills.</p>
+                    <ul>
+                        <li>AWD strongly recommended November-April</li>
+                        <li>Avoids I-70 tunnel traffic (different route)</li>
+                        <li>Good if you want to explore Fraser Valley</li>
+                        <li>Free town shuttle in Winter Park/Fraser</li>
+                    </ul>
+
+                    <div class="callout">
+                        <p><strong>The Route:</strong> Unlike I-70 resorts, the Winter Park route exits I-70 at Empire and goes over Berthoud Pass on Highway 40. This avoids the Eisenhower Tunnel traffic but requires driving a mountain pass.</p>
+                    </div>
+
+                    <h2>Frequently Asked Questions</h2>
+
+                    <div class="faq-item">
+                        <h3>Can I take the train from DIA to Winter Park?</h3>
+                        <p>Not directly. The Winter Park Express departs from Denver Union Station. Take the RTD A Line from DIA to Union Station (37 min, $10.50), then catch the ski train.</p>
+                    </div>
+
+                    <div class="faq-item">
+                        <h3>When does the Winter Park Express run?</h3>
+                        <p>Weekends and select holidays during ski season (typically January through March). Check the schedule and book in advance—it sells out.</p>
+                    </div>
+
+                    <div class="faq-item">
+                        <h3>How long is the drive from DIA to Winter Park?</h3>
+                        <p>About 1.5-2 hours via Berthoud Pass. This route avoids I-70 tunnel traffic but requires driving over an 11,315-foot pass.</p>
+                    </div>
+
+                    <div class="faq-item">
+                        <h3>Is Winter Park the closest ski resort to Denver?</h3>
+                        <p>It's the closest major resort—about 80 miles. Loveland Ski Area is technically closer (60 miles) but smaller. Winter Park offers the best combination of proximity and terrain.</p>
+                    </div>
+
+                    <div class="faq-item">
+                        <h3>Should I take the train or shuttle?</h3>
+                        <p>Train for the experience, especially day trips. Shuttle for convenience if arriving late, midweek, or staying at lodging away from the resort base.</p>
+                    </div>
+
+                </div>
             </div>
-
-            <table class="price-table">
-                <tr>
-                    <th>Option</th>
-                    <th>Price</th>
-                    <th>Notes</th>
-                </tr>
-                <tr>
-                    <td><a href="https://www.winterparkresort.com/plan-your-trip/getting-here/winter-park-express" target="_blank" rel="noopener">Winter Park Express (train)</a></td>
-                    <td>$29-59 RT</td>
-                    <td>Weekends only, scenic route</td>
-                </tr>
-                <tr>
-                    <td>Shared Shuttle</td>
-                    <td>$60-80/person</td>
-                    <td>Direct from DIA</td>
-                </tr>
-                <tr>
-                    <td>Private SUV</td>
-                    <td>$300-400</td>
-                    <td>Groups, door-to-door</td>
-                </tr>
-                <tr>
-                    <td>Rental Car</td>
-                    <td>$70-120/day</td>
-                    <td>Flexibility, Berthoud Pass drive</td>
-                </tr>
-            </table>
-
-            <div class="article-block">
-                <h2>The Winter Park Express Train</h2>
-                <img src="/media/uploads/tunnel.jpg" alt="Train tunnel on the Winter Park Express route" class="section-image">
-                <p>
-                    The Winter Park Express is a ski train that runs from Denver Union Station directly to the Winter Park Resort base. It's the only passenger train service to a ski resort in North America—and it's an experience in itself.
-                </p>
-
-                <h3>How It Works</h3>
-                <ul>
-                    <li><strong>Route:</strong> Denver Union Station to Winter Park base area</li>
-                    <li><strong>Duration:</strong> About 2 hours each way</li>
-                    <li><strong>Scenery:</strong> Travels through 29 tunnels including the 6.2-mile Moffat Tunnel</li>
-                    <li><strong>Schedule:</strong> Weekends and some holidays during ski season</li>
-                    <li><strong>Price:</strong> $29-59 round trip (varies by date)</li>
-                </ul>
-
-                <h3>Getting to Union Station from DIA</h3>
-                <p>The train departs from Denver Union Station, not DIA. You'll need to get downtown first:</p>
-                <ul>
-                    <li><strong>RTD A Line:</strong> 37 minutes, $10.50 from DIA to Union Station</li>
-                    <li><strong>Uber/Lyft:</strong> 35-45 minutes, $35-50</li>
-                </ul>
-
-                <div class="callout">
-                    <p><strong>Pro Tip:</strong> Stay in Denver the night before and catch the 7am train—you'll be on the slopes by 10am and skip all traffic.</p>
-                </div>
-
-                <h3>Best For</h3>
-                <ul>
-                    <li>Day trippers from Denver</li>
-                    <li>Travelers who arrive in Denver the night before</li>
-                    <li>Anyone wanting to avoid I-70 traffic entirely</li>
-                    <li>Those who want a scenic, relaxing journey</li>
-                </ul>
-
-                <h3>Considerations</h3>
-                <ul>
-                    <li>Weekends only—not available midweek</li>
-                    <li>Fixed schedule—must catch the return train</li>
-                    <li>Sells out—book in advance</li>
-                    <li>Drops you at resort base, not lodging elsewhere in town</li>
-                </ul>
-            </div>
-
-            <div class="article-block">
-                <h2>Other Transportation Options</h2>
-                <img src="/media/uploads/mountain-bus.jpg" alt="Mountain shuttle bus to ski resorts" class="section-image">
-
-                <h3>Shared Shuttles ($60-80/person)</h3>
-                <p>Direct service from DIA to Winter Park. Good option for those arriving on days when the train doesn't run.</p>
-                <ul>
-                    <li>Home James Transportation, Peak 1 Express</li>
-                    <li>About 2 hours from DIA</li>
-                    <li>Door-to-door service to lodging</li>
-                    <li>Book in advance during ski season</li>
-                </ul>
-
-                <h3>Private Car/SUV ($300-400)</h3>
-                <p>Direct service for groups. Makes sense for 4+ passengers.</p>
-                <ul>
-                    <li>Flexible scheduling</li>
-                    <li>Drop-off at any Winter Park location</li>
-                    <li>Per-person cost drops significantly with groups</li>
-                </ul>
-
-                <h3>Rental Car</h3>
-                <p>The drive goes over Berthoud Pass (11,315 feet)—beautiful but requires winter driving skills.</p>
-                <ul>
-                    <li>AWD strongly recommended November-April</li>
-                    <li>Avoids I-70 tunnel traffic (different route)</li>
-                    <li>Good if you want to explore Fraser Valley</li>
-                    <li>Free town shuttle in Winter Park/Fraser</li>
-                </ul>
-
-                <div class="callout">
-                    <p><strong>The Route:</strong> Unlike I-70 resorts, the Winter Park route exits I-70 at Empire and goes over Berthoud Pass on Highway 40. This avoids the Eisenhower Tunnel traffic but requires driving a mountain pass.</p>
-                </div>
-            </div>
-
-            <div class="article-block">
-                <h2>Frequently Asked Questions</h2>
-
-                <div class="faq-item">
-                    <h3>Can I take the train from DIA to Winter Park?</h3>
-                    <p>Not directly. The Winter Park Express departs from Denver Union Station. Take the RTD A Line from DIA to Union Station (37 min, $10.50), then catch the ski train.</p>
-                </div>
-
-                <div class="faq-item">
-                    <h3>When does the Winter Park Express run?</h3>
-                    <p>Weekends and select holidays during ski season (typically January through March). Check the schedule and book in advance—it sells out.</p>
-                </div>
-
-                <div class="faq-item">
-                    <h3>How long is the drive from DIA to Winter Park?</h3>
-                    <p>About 1.5-2 hours via Berthoud Pass. This route avoids I-70 tunnel traffic but requires driving over an 11,315-foot pass.</p>
-                </div>
-
-                <div class="faq-item">
-                    <h3>Is Winter Park the closest ski resort to Denver?</h3>
-                    <p>It's the closest major resort—about 80 miles. Loveland Ski Area is technically closer (60 miles) but smaller. Winter Park offers the best combination of proximity and terrain.</p>
-                </div>
-
-                <div class="faq-item">
-                    <h3>Should I take the train or shuttle?</h3>
-                    <p>Train for the experience, especially day trips. Shuttle for convenience if arriving late, midweek, or staying at lodging away from the resort base.</p>
-                </div>
-            </div>
-
-        </div>
+        </section>
 
         <section class="cta-section">
             <div class="cta-container">
