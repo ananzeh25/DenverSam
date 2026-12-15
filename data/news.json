@@ -1,6 +1,17 @@
 {
   "news": [
     {
+      "id": 46,
+      "title": "Chipotle to Remove Nonstick Cooking Surface After Online Backlash",
+      "source": "CNBC",
+      "date": "2026-12-14",
+      "category": "national",
+      "thumbnail": "https://images.unsplash.com/photo-1562059390-a761a084768e?w=400&h=280&fit=crop",
+      "link": "https://www.cnbc.com/amp/2026/12/14/chipotle-to-remove-nonstick-cooking-surface-after-online-backlash.html",
+      "type": "editor",
+      "addedAt": "2026-12-15T08:15:00.000Z"
+    },
+    {
       "id": 45,
       "title": "Texas Grid Faces Surge in Demand as AI Data Centers Multiply",
       "source": "CNBC",
