@@ -102,6 +102,52 @@
             border-radius: 8px;
             display: block;
         }
+        .intro-section {
+            max-width: 800px;
+            margin: 0 auto 24px;
+            padding: 24px;
+            background: #fff;
+            border-radius: 12px;
+            border: 1px solid #e5e7eb;
+        }
+        .intro-text {
+            color: #4b5563;
+            font-size: 16px;
+            line-height: 1.7;
+            margin-bottom: 20px;
+        }
+        .hot-picks-label {
+            font-size: 12px;
+            color: #6b7280;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 12px;
+            font-weight: 600;
+        }
+        .tags-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .hot-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 8px 14px;
+            background: #f0f9ff;
+            border: 1px solid #bae6fd;
+            border-radius: 20px;
+            color: #0369a1;
+            font-size: 13px;
+            font-weight: 500;
+            text-decoration: none;
+            transition: all 0.2s;
+        }
+        .hot-tag:hover {
+            background: #0369a1;
+            color: #fff;
+            border-color: #0369a1;
+        }
         .amenities {
             display: flex;
             flex-wrap: wrap;
@@ -252,8 +298,22 @@
             <div class="article-content">
                 <div class="article-text">
 
+                    <!-- Intro Section -->
+                    <div class="intro-section">
+                        <p class="intro-text">Denver has over 10 off-leash dog parks across the city—from massive sand fields in Stapleton to shaded spots near downtown. Most are fully fenced with separate areas for high and low energy dogs.</p>
+                        <div class="hot-picks-label">🔥 Quick Picks</div>
+                        <div class="tags-row">
+                            <a href="#greenway" class="hot-tag">🌙 Open 24 Hours</a>
+                            <a href="#lowry" class="hot-tag">🏃 Agility Course</a>
+                            <a href="#fuller" class="hot-tag">🌳 Shaded</a>
+                            <a href="#kennedy" class="hot-tag">📐 Largest</a>
+                            <a href="#rail-yard" class="hot-tag">🏙️ Downtown</a>
+                            <a href="#cheesman" class="hot-tag">🌿 Real Grass</a>
+                        </div>
+                    </div>
+
                     <!-- Park 1: Greenway -->
-                    <div class="park-card">
+                    <div class="park-card" id="greenway">
                         <div class="park-card-header">
                             <div>
                                 <h2>Greenway Off Leash Dog Park</h2>
@@ -280,7 +340,7 @@
                     </div>
 
                     <!-- Park 2: Lowry -->
-                    <div class="park-card">
+                    <div class="park-card" id="lowry">
                         <div class="park-card-header">
                             <div>
                                 <h2>Lowry Dog Park</h2>
@@ -307,7 +367,7 @@
                     </div>
 
                     <!-- Park 3: Fuller -->
-                    <div class="park-card">
+                    <div class="park-card" id="fuller">
                         <div class="park-card-header">
                             <div>
                                 <h2>Fuller Dog Park</h2>
@@ -386,7 +446,7 @@
                     </div>
 
                     <!-- Park 6: Rail Yard -->
-                    <div class="park-card">
+                    <div class="park-card" id="rail-yard">
                         <div class="park-card-header">
                             <div>
                                 <h2>Rail Yard Dog Park</h2>
@@ -440,7 +500,7 @@
                     </div>
 
                     <!-- Park 8: Cheesman -->
-                    <div class="park-card">
+                    <div class="park-card" id="cheesman">
                         <div class="park-card-header">
                             <div>
                                 <h2>Cheesman Park</h2>
@@ -520,7 +580,7 @@
                     </div>
 
                     <!-- Park 11: Kennedy -->
-                    <div class="park-card">
+                    <div class="park-card" id="kennedy">
                         <div class="park-card-header">
                             <div>
                                 <h2>Kennedy Dog Park</h2>
